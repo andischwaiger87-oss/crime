@@ -1,13 +1,15 @@
+import {collection} from './collection.js'
 // Portrait index, name, role, background and testimony. The last two
 // strings in each file are shown only after a verdict has been submitted.
 export const files={
+ ...Object.fromEntries(collection.map(c=>[c.id,{people:c.people,ending:c.ending,story:c.resolution}])),
  bakery:{
   people:[
    [0,'Mia','Rosas Nichte','Sie hat ihrer besten Freundin das erste Stück versprochen.','Ich habe nur die Erdbeeren ausgesucht. Fragt am Markt nach!'],
    [1,'Ben','Lieferhelfer','Er soll für eine Hochzeit eine Torte abholen. Die beiden Bestellungen sehen fast gleich aus.','Ich habe heute nur den Brotkorb getragen. Da hatte die Uhr schon geschlagen.'],
    [2,'Opa Theo','Bäcker im Ruhestand','Er hält nichts von der neuen Kuchentheke am sonnigen Fenster. Gestern ist dort schon ein Eis geschmolzen.','Bei dem Wetter muss man auf Sahne gut aufpassen.']
   ],
-  ending:'Das Geheimnis der blauen Schleife',
+  ending:'Der Stern auf der Tortenplatte',
   story:[
    'Kurz nach drei fiel die Sonne auf die Erdbeertorte. Theo wollte die Sahne retten. Im Kühlschrank war kein Platz mehr. Also hob er die Torte samt Pappscheibe in die rosa Schachtel und stellte sie auf den schattigen Stuhl. Dabei riss ein Stück vom blauen Stern ab.',
    'Theo schrieb schnell ins Rezeptbuch, wo Rosa beim Backen immer nachsieht. Doch Rosa schaute um Viertel nach drei zuerst durchs Fenster und schlug Alarm. Zu diesem Zeitpunkt half Mia noch am Obststand. Ben war mit seinem Vater unterwegs. Keines der beiden Kinder konnte die Torte fortgetragen haben.',

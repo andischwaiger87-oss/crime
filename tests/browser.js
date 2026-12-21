@@ -17,6 +17,9 @@ try {
   const checkWidth=async()=>{
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Overflow at '+width+' '+page.url())
   }
+  await page.addInitScript(()=>{
+    if(!localStorage.getItem('crime-v1'))localStorage.setItem('tatspur-v1',JSON.stringify({games:{},best:{},sound:true,bookmarks:[]}))
+  })
   await page.goto(url)
   await page.locator('.intro').waitFor()
   await page.evaluate(()=>document.fonts.ready)
@@ -31,7 +34,7 @@ try {
   await click('nav a[href="#archiv"]')
   await page.locator('.hero').waitFor()
   await page.selectOption('[data-filter=age]','10')
-  assert.equal(await page.locator('.card').count(),3)
+  assert.equal(await page.locator('.card').count(),4)
   await page.selectOption('[data-filter=level]','3')
   await click('[data-act=clear]')
   await click('.intro .primary')
@@ -39,6 +42,17 @@ try {
   await page.evaluate(()=>document.querySelector('.scene img').decode())
   await checkWidth()
   await page.screenshot({path:'test-results/villa-'+width+'.png',fullPage:true})
+  assert.equal(await page.locator('.brand').innerText(),'Crime')
+  assert.equal(await page.locator('.brief p').count(),4)
+  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('crime-v1')).sound),true)
+  const screen='[data-act=fullscreen]'
+  await click(screen)
+  await page.locator('html.immersive').waitFor()
+  await checkWidth()
+  assert.equal(await page.locator('header').isVisible(),false)
+  await page.screenshot({path:'test-results/fullscreen-'+width+'.png'})
+  await click(screen)
+  await page.locator('header').waitFor()
   await click('.faces')
   await click('details:first-child summary')
   await checkWidth()
@@ -76,6 +90,32 @@ try {
    await click('[data-act=reset]')
    await click('[data-act=restart]')
    assert.equal(await page.locator('.seen').count(),0)
+  }
+  if(width===390||width===1440){
+    await page.route('**/audio/catalog.json',route=>route.fulfill({json:{'garden-scene':{sha256:'abc123'}}}))
+    await page.addInitScript(()=>{
+      window.Audio=class{
+        constructor(src){window.testTrack=src}
+        play(){this.onplaying();return Promise.resolve()}
+        pause(){}
+        load(){}
+        removeAttribute(){}
+      }
+    })
+    await page.goto(url+'?audio#fall/garden')
+    await page.waitForLoadState('networkidle')
+    const reader='[data-track="garden-scene"]'
+    await click(reader)
+    assert.equal(await page.locator(reader).innerText(),'Pause')
+    assert.match(await page.evaluate(()=>window.testTrack),/garden-scene.mp3/)
+    await click(reader)
+    assert.equal(await page.locator(reader).innerText(),'Fortsetzen')
+    await click(reader)
+    await click('.reading [data-act=stop]')
+    assert.equal(await page.locator(reader).innerText(),'Anhören')
+    await click('[data-act=fullscreen]')
+    await click('.crumbs a')
+    await page.locator('header').waitFor()
   }
   await page.close()
   console.log('Passed width',width)

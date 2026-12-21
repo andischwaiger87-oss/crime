@@ -9,13 +9,13 @@ export function score(file, game){
 export function load(){
   const blank = {games:{}, bookmarks:[], best:{}, sound:false}
   try {
-    const data=JSON.parse(localStorage.getItem('tatspur-v1'))
+    const data=JSON.parse(localStorage.getItem('crime-v1') ?? localStorage.getItem('tatspur-v1'))
     if(data?.games && data.best && Array.isArray(data.bookmarks)) return data
   } catch { /* Storage may be disabled. */ }
   return blank
 }
 export function save(state){
-  try { localStorage.setItem('tatspur-v1', JSON.stringify(state)) }
+  try { localStorage.setItem('crime-v1', JSON.stringify(state)) }
   catch { document.querySelector('#status').textContent='Speichern nicht möglich. Dein Fortschritt bleibt nur bis zum Neuladen erhalten.' }
 }
 

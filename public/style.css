@@ -134,7 +134,7 @@ details+details{border-top:1px solid var(--line)}
 summary{cursor:pointer;font-weight:bold;gap:12px;line-height:1.35;padding:9px 0}
 summary::-webkit-details-marker{display:none}
 summary svg{margin-left:auto}
-details[open] svg{transform:rotate(180deg)}
+details[open] summary svg{transform:rotate(180deg)}
 summary small{display:block}
 blockquote{border-left:3px solid var(--gold);padding-left:12px;margin:12px 0}
 .restart{margin:24px auto;color:var(--sub);font-size:14px;padding:9px}
@@ -228,3 +228,55 @@ input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
 .hero[hidden]{display:none}
 .hero[hidden]+.shelf{margin-top:5px}
 .heading{scroll-margin:20px}
+
+/* Investigation tools and narration */
+.face.second{background-image:url(art/people2.webp);background-size:400%}
+.crumbs [data-act=fullscreen]{padding:9px 14px;border:1px solid var(--line);border-radius:24px;background:white}
+.crumbs [data-act=fullscreen]:hover,.reader button:hover{background:#ffedc5;color:var(--ink)}
+.immersive,.immersive body{background:var(--paper);min-height:100dvh}
+.immersive header{display:none}
+.immersive main.wrap{width:min(calc(100% - 32px),1560px);padding-top:0;padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
+.immersive .crumbs{position:sticky;top:0;z-index:5;background:var(--paper);padding:calc(6px + env(safe-area-inset-top)) 0 6px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.immersive .crumbs [data-act=fullscreen]{color:white;background:#143738}
+.immersive .board h1{font-size:clamp(28px,3vw,38px)}
+.immersive .investigation{margin-top:16px}
+.immersive .scene,.immersive aside{scroll-margin-top:70px}
+.reader,.reading{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.reader{margin:12px 0}
+.reader button{background:#e8f3ef;color:#135b50;font-weight:bold;font-size:14px;min-height:38px;border-radius:26px;padding:7px 14px}
+.reader button[hidden]{display:none}
+.reader [data-act=stop]{width:38px;padding:0}
+.reader small{color:var(--sub);font-size:13px;font-weight:400}
+.reader small:empty{display:none}
+.reading{justify-content:space-between;margin-bottom:14px}
+.reading .reader{margin:0}
+.reading a{display:none;font-size:14px;color:var(--green)}
+.brief p+p{margin-top:14px}
+.brief{line-height:1.6}
+@media(min-width:901px){
+ .investigation{grid-template-columns:minmax(0,1fr) minmax(345px,36%)}
+ .evidence{position:sticky;top:14px}
+ .immersive .evidence{top:68px}
+}
+@media(max-width:900px){
+ .reading a{display:flex}
+ .reading{gap:12px}
+ .scene{scroll-margin-top:14px}
+}
+@media(max-width:540px){
+ .crumbs [data-act=notes] span{display:none}
+ .crumbs [data-act=notes]{width:34px;height:40px}
+ .crumbs [data-act=fullscreen]{padding:8px 11px;gap:6px}
+ .crumbs>div{gap:6px}
+ .crumbs a{gap:4px}
+}
+@media(max-width:365px){
+ .crumbs,.crumbs [data-act=fullscreen]{font-size:13px}
+ .crumbs>div{gap:3px}
+ .crumbs [data-act=fullscreen]{padding-inline:7px}
+ .crumbs .round{width:34px;height:34px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .immersive .crumbs{position:static}
+ .immersive .scene{scroll-margin-top:0;max-width:175dvh;margin-inline:auto}
+}

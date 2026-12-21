@@ -10,9 +10,9 @@ const answer=(id,i)=>{
  const [,options,key]=find(id).questions[i]
  return options[key]
 }
-test('Seven playable cases, complete assets, distinct portraits and solutions',()=>{
- assert.equal(new Set(cases.map(c=>c.id)).size,7)
- assert.equal(new Set(cases.flatMap(c=>files[c.id].people.map(p=>p[0]))).size,22)
+test('Eleven playable cases, complete assets, distinct portraits and solutions',()=>{
+ assert.equal(new Set(cases.map(c=>c.id)).size,11)
+ assert.equal(new Set(cases.flatMap(c=>files[c.id].people.map(p=>p[0]))).size,38)
  for(const c of cases){
   assert.equal(c.questions.length,3)
   assert.equal(c.clues.length,8)
@@ -88,4 +88,50 @@ test('Observatory: exactly one solution among 576 combinations',()=>{
   }
  }
  assert.deepEqual(possibilities,[[0,1,2].map(i=>answer('stars',i))])
+})
+
+test('Garden and ship: distinct marks and verified alibis',()=>{
+ const stars=['Emil','Lotte'], small=['Finn','Lotte']
+ assert.deepEqual(small.filter(n=>stars.includes(n)),[answer('garden',0)])
+ const targets={132:'Salzpier',321:'Nebelbucht',312:'Möwenkai'}
+ const code=['Anker','Welle','Stern'].map(s=>['','Stern','Welle','Anker'].indexOf(s)).join('')
+ assert.equal(targets[code],answer('ship',0))
+ const minute=2*5
+ const away={Mats:[0,12],Holm:[9,30],Ada:[8,13]}
+ const possible=find('ship').questions[1][1].filter(n=>!away[n]||minute<away[n][0]||minute>away[n][1])
+ assert.deepEqual(possible,[answer('ship',1)])
+})
+test('Alps: room constraints and both witnessed exchanges',()=>{
+ const valid=permutations([11,12,13,14]).filter(([s,m,n,d])=>s===m+1&&d%2===0&&Math.abs(d-n)>1)
+ assert.equal(valid.length,1)
+ const keys=valid[0],who=['Sepp','Mira','Nils','Dora']
+ const trace=2*5+3
+ assert.equal(who[keys.indexOf(trace)],answer('alps',0))
+ const swap=(i,j)=>{[keys[i],keys[j]]=[keys[j],keys[i]]}
+ swap(keys.indexOf(11),keys.indexOf(14))
+ swap(0,3)
+ assert.equal(who[keys.indexOf(trace)],answer('alps',1))
+})
+test('Radio: enumerate durations, walking time and camera constraints',()=>{
+ const durations={Wind:4,Glas:3,Flut:6,Nacht:5}
+ const valid=[]
+ for(const tracks of permutations(Object.keys(durations))){
+  const i=x=>tracks.indexOf(x)
+  if(i('Nacht')<i('Wind')||i('Glas')===0||i('Flut')!==i('Glas')+1)continue
+  let t=0
+  const crime=tracks.find(song=>{const start=t;t+=durations[song];return start<=8&&t>=12})
+  if(!crime)continue
+  for(const people of permutations(['Theo','Luz','Otto','Ellen'])){
+   const j=x=>people.indexOf(x)
+   if(!['Wind','Nacht'].includes(tracks[j('Otto')])||j('Ellen')>j('Theo')||j('Luz')!==j('Theo')+1||j('Otto')>j('Luz'))continue
+   valid.push([tracks.join(' · '),people[i(crime)],crime])
+  }
+ }
+ assert.deepEqual(valid,[[answer('radio',0),answer('radio',1),'Flut']])
+})
+test('Every case has a substantial four-paragraph opening',()=>{
+ for(const c of cases){
+  assert.ok(c.story.split(/\s+/).length>=140)
+  assert.equal(c.story.split('\n\n').length,4)
+ }
 })

@@ -1,4 +1,4 @@
-name: Test Tatspur
+name: Test Crime
 on:
   push:
     branches: [main]

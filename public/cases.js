@@ -1,10 +1,11 @@
+import {collection} from './collection.js'
 // Coordinates are percentages of each scene. Question indices are zero-based.
 export const levels = ['Leicht', 'Mittel', 'Schwer', 'Experte']
 export const cases = [
 {
  id:'bakery', title:'Die verschwundene Torte', level:0, age:8, time:10,
  teaser:'Kurz vor dem Sommerfest ist die Erdbeertorte weg. Auf der Platte liegen nur noch rosa Krümel.',
- story:'In zehn Minuten beginnt das Sommerfest. Bäckerin Rosa sucht ihre große Erdbeertorte. Um drei stand sie noch auf der Platte. Seitdem waren nur Mia, Ben und Opa Theo in der Backstube. Genau eine Person hat die ganze Torte weggebracht. Findest du sie rechtzeitig?',
+ story:"Schon von der Straße aus riecht es nach warmem Brot. Auf dem Platz vor der Konditorei Rosenrot hängen bunte Wimpel. In zehn Minuten beginnt das Sommerfest. Wer als Erstes am Kuchenstand ist, darf die große Erdbeertorte anschneiden. Aber als Bäckerin Rosa die Tür zur Backstube aufstößt, findet sie nur ein paar rosa Krümel.\n\nUm drei Uhr hat Rosa selbst die letzte Erdbeere auf die Torte gesetzt. Dann ist sie nach draußen gegangen, um die Tische zu decken. Die Uhr über dem Ofen geht genau. Man hört sie sogar draußen auf dem Platz.\n\nHeute helfen Mia, Ben und Opa Theo. Mia hat ihrer Freundin ein großes Versprechen gegeben. Ben muss noch eine andere Torte abholen. Und Theo hat sich heute schon zweimal mit Rosa über den neuen Platz für die Kuchen gestritten.\n\nSeit drei Uhr konnte nur einer dieser drei Helfer die Torte wegtragen. Sie ist noch ganz und irgendwo in der Backstube. Findet ihr sie vor dem ersten Festlied?",
  place:'Konditorei Rosenrot', alt:'Sonnige Backstube mit leerer Tortenplatte, rosa Schachtel, Kühlschrank und Brotkorb.',
  clues:[
  [36,63,'Tortenplatte','Neben den Krümeln klebt ein Stück Papier mit einem blauen Stern. Rosa erklärt dir, dass sie unter jede Torte eine Pappscheibe mit einem anderen Zeichen legt. Der blaue Stern gehört zur Festtorte.'],
@@ -26,7 +27,7 @@ export const cases = [
 {
  id:'light', title:'Das falsche Signal', level:1, age:10, time:15,
  teaser:'Ein Funkspruch lockt das Rettungsboot in den Sturm. Doch draußen auf See fehlt jede Spur eines Schiffs.',
- story:'Um 18 Uhr meldet sich der Kutter Möwe über Funk. Er brauche Hilfe an der Westklippe. Als das Rettungsboot dort ankommt, ist die Bucht leer. Der echte Kutter liegt seit Tagen im Trockendock. Eine von drei Personen hat den Ruf allein abgesetzt – von einem der drei festen Sender der Insel. Welches Boot sollte unbemerkt bleiben?',
+ story:"Der erste Notruf geht um 18 Uhr ein. „Hier ist die Möwe! Wir treiben auf die Westklippe zu!“ Dann bricht die Verbindung ab. Das Rettungsboot verlässt seinen Posten an der Zollbucht im Osten. An der Klippe finden die Retter nur Treibholz. Der echte Kutter Möwe liegt seit Tagen ohne Motor im Trockendock.\n\nDie Küstenwache kann den Ruf auf einen der drei festen Inselsender eingrenzen. Sie stehen im Hafen, auf der Mole und oben im Leuchtturm. Jedes Gerät schickt beim Einschalten automatisch eine kurze Kennung mit. Die Stimme auf der Aufnahme ist im Rauschen kaum zu verstehen.\n\nHeute haben Hafenmeisterin Nele, Funkwart Tom und Bootsbauerin Jule Dienst. Alle drei kennen die Insel gut. Alle drei hätten einem Händler einen Gefallen tun können. Nur eine dieser Personen hat den Funkspruch abgesetzt, ohne fremde Hilfe.\n\nWährend die Retter nach Westen fuhren, war die Zufahrt im Osten unbewacht. Für welches Boot hat sich dieses Ablenkungsmanöver gelohnt?",
  place:'Leuchtturm Nordkap', alt:'Wachraum am Meer mit Funkgerät, Seekarte, Schiffsmodell und rotem Mantel.',
  clues:[
  [8,48,'Sturmlaterne','Das Glas ist gesprungen. Die alte Laterne dient nur bei Stromausfall als Leselicht. Das eigentliche Leuchtfeuer war den ganzen Abend in Betrieb.'],
@@ -40,7 +41,7 @@ export const cases = [
  ],
  hint:'Ordne die drei Pulse der Seekarte zu. Zeichne dann den Dienstplan vor und nach dem Tausch auf.',
  questions:[
- ['Von wo kam der falsche Ruf?',['Von der Mole','Vom Hafen','Vom Leuchtturm'],2,'Nur der Turmsender erzeugt die fest eingestellte Folge lang, kurz, kurz. Der angebliche Schiffsname ist frei erfunden.'],
+ ['Von wo kam der falsche Ruf?',['Von der Mole','Vom Hafen','Vom Leuchtturm'],2,'Nur der Turmsender erzeugt die fest eingestellte Folge lang, kurz, kurz. Der Ruf benutzte den Namen eines echten Kutters, der im Dock lag.'],
  ['Wer hat gefunkt?',['Tom','Jule','Nele'],0,'Vor dem Tausch stand Jule für den Turm im Plan. Nach dem Tausch war Tom dort allein, während Jule an der Mole und Nele im Hafen blieb.'],
  ['Welches Boot sollte am Zoll vorbeikommen?',['Pfeil','Tanne','Blitz'],1,'Die Abmachung beschreibt genau das Zeitfenster nach der Abfahrt des Rettungsboots. Nur die grüne Tanne des Händlers fuhr dann in die Zollbucht.']
  ]
@@ -48,7 +49,7 @@ export const cases = [
 {
  id:'train', title:'Tod im Alpenexpress', level:2, age:16, time:25,
  teaser:'Ein Geiger stirbt zwischen zwei Bahnhöfen. Drei Gäste waren in seinem Abteil, doch ihre Uhren gehen auseinander.',
- story:'Solist Anton Kern wird nach der Ankunft tot aus Abteil 6 geborgen. Während der Fahrt besuchten ihn nur seine Agentin Ida, sein Rivale Leo und die Kritikerin Ruth, immer einzeln. Eine dieser Personen tötete ihn während ihres Besuchs. Die Bahn protokolliert in Bahnhofszeit. Doch in jedem Wagen gehen die Uhren anders.',
+ story:"Der Alpenexpress rollt in den Bahnhof ein. Am Bahnsteig warten Reporter auf den Geiger Anton Kern. Am nächsten Morgen will er der Presse Unterlagen über den Konzertbetrieb übergeben. Doch aus Abteil 6 steigt niemand. Auf dem Sitz liegt Kern, die Hand über der Brusttasche. Der Arzt stellt seinen Tod fest.\n\nKern hatte sich nach dem Essen zum Üben zurückgezogen. Er zeichnete seine Proben gewöhnlich auf. Der Schaffner saß während der gesamten Fahrt durch den Pass vor der einzigen Abteiltür. Er kannte die Gäste aus dem Speisewagen, allerdings nur anhand ihrer Platznummern.\n\nDrei Menschen waren nacheinander allein bei Kern. Seine Agentin Ida fürchtete um ihren Vertrag. Leo hätte heute an Kerns Stelle auf der Bühne stehen können. Die Kritikerin Ruth hatte kurz zuvor vergeblich versucht, Kerns Pressegespräch absagen zu lassen. Eine dieser Personen tötete ihn während ihres Besuchs.\n\nDie Bahn rechnet in Bahnhofszeit. Nach einem Stromausfall zeigen die Uhren an Bord allerdings unterschiedliche Zeiten an. Die Abweichungen blieben während der Fahrt konstant.",
  place:'Alpenexpress · Abteil 6', alt:'Leeres Zugabteil mit Geigenkasten, Koffer, Teetasse, Billets und Schaffnermütze.',
  clues:[
  [79,13,'Abteiluhr','Ein Prüfzettel der Bahn vermerkt konstante Abweichungen. Die Uhren im Musikwagen gehen sieben Minuten vor. Die Uhr des Schaffners geht drei Minuten nach. Die Uhr im Speisewagen stimmt. Abteil 6 liegt im Schlafwagen.'],
@@ -70,7 +71,7 @@ export const cases = [
 {
  id:'villa', title:'Die Villa im Nebel', level:1, age:12, time:20,
  teaser:'Ein verschwundenes Collier, eine zerbrochene Scheibe und drei Gäste, die etwas verschweigen.',
- story:'Auf dem Maskenball der Familie Falk zeigt die Baronin um 21 Uhr ihr Smaragdcollier und lässt es im Etui zurück. Um 21.20 Uhr ist es fort. Draußen liegen Scherben. Ein Gast hat es allein aus der Bibliothek genommen. Nur Livia, Bruno und Vera durften den Westflügel betreten. Die Wache hat jede Person beim Betreten und Verlassen des Flügels erfasst.',
+ story:"Punkt neun verstummt das Quartett in der Villa Falk. Die Baronin öffnet vor ihren maskierten Gästen ein Samtetui. Zum letzten Mal, sagt sie, zeige sie das Smaragdcollier in Familienbesitz. Morgen soll es versteigert werden. Dann lässt sie das Schmuckstück im Etui in der Bibliothek zurück und führt die Gäste in den Ballsaal.\n\nUm 21.20 Uhr kommt die Baronin mit dem Auktionator wieder. Das Etui ist leer. An der Terrassentür zieht kalte Luft durch ein Loch in der Scheibe. Im Licht der Gartenlaternen glitzern draußen Scherben. Auf dem Teppich zeichnen sich nasse Sohlen ab.\n\nWährend des Balls führte der einzige Gang zum Westflügel an einer Wache vorbei. Sie notierte lückenlos jeden Eintritt und jeden Ausgang. Nur drei Gäste waren dort. Livia wollte das Erbstück in der Familie halten. Bruno hatte bereits einen Käufer. Vera bat am Nachmittag vergeblich um einen Vorschuss.\n\nEiner der drei Gäste nahm das Collier allein an sich. Die Wache war dabei nie in der Bibliothek. Wie viel von dem, was ihr dort seht, könnt ihr glauben?",
  place:'Villa Falk · Bibliothek', alt:'Bibliothek mit leerem Etui, zerbrochener Scheibe und nassen Schuhabdrücken auf dem Teppich.',
  clues:[
  [40,67,'Fußspuren','Eine einzige Reihe nasser Abdrücke führt vom Zimmer auf die Terrasse. Vor der Tür enden sie. Dort liegen zwei feuchte Schuhsohlen aus Gummi mit Griffen auf der Rückseite. Ihr Profil passt genau zu den Abdrücken.'],
@@ -92,7 +93,7 @@ export const cases = [
 {
  id:'opera', title:'Die letzte Vorstellung', level:2, age:12, time:25,
  teaser:'Kurz vor der Premiere wird die einzige Partitur zerschnitten. Drei Menschen werden befragt. Nur eine Aussage stimmt.',
- story:'Zehn Minuten vor der Uraufführung fehlt das Finale. Jemand hat die letzten Seiten der einzigen Partitur herausgeschnitten und versteckt. Nur Sängerin Pia, Regisseur Oskar und Tänzerin Eva hatten Zutritt zur Garderobe. Eine Person handelte allein. Die Inspizientin hat alles beobachtet und gibt dir eine Chance, den Fall selbst zu lösen. Genau eine der drei Aussagen ist wahr.',
+ story:"Noch zehn Minuten bis zur Uraufführung. Im Orchestergraben schlägt der Dirigent die einzige vollständige Partitur auf. Mitten im letzten Takt vor dem Finale bricht die Musik ab. Die letzten Seiten sind sauber herausgeschnitten. Auf dem Schminktisch in der Garderobe liegt eine goldene Schere.\n\nBei der Generalprobe war der Schluss noch vollständig. Danach brachte die Inspizientin die Partitur in die Garderobe. Nur drei Personen hatten in ihrer Abwesenheit Zutritt. Pia sollte zum ersten Mal die neue Schlussarie singen. Oskar hatte den alten Schluss inszeniert. Eva stand bis vor einer Woche noch mit einem Solo auf dem Programm.\n\nEine dieser Personen schnitt die Seiten allein heraus und versteckte sie in einem von drei versiegelten Fächern der Requisitenkiste. Nur das richtige Fach darf geöffnet werden. Sonst fällt die Vorstellung aus.\n\nDie Inspizientin hat inzwischen die stumme Aufnahme der Bühnenkamera geprüft. Für euch bestätigt sie genau eine Sache. Von den drei Aussagen bei Porträt, Zylinder und Maske ist genau eine wahr. Welche ist es?",
  place:'Oper am Ring · Garderobe', alt:'Garderobe mit Kostümen, Noten, goldener Schere, Maske und Requisitenkiste.',
  clues:[
  [20,65,'Federmaske','Eva legt die Maske ab. Ihre Aussage lautet „Pia hat die Seiten herausgeschnitten.“'],
@@ -114,7 +115,7 @@ export const cases = [
 {
  id:'museum', title:'Der blaue Diamant', level:1, age:10, time:15,
  teaser:'Drei Kisten rollen aus dem Museum. In einer davon reist ein kostbarer Stein, der eigentlich hinter Glas liegen sollte.',
- story:'Am Morgen ist der blaue Diamant verschwunden. Das Aufsichtsteam hat die Ausgänge rechtzeitig gesperrt. Genau drei Transportkisten wurden kurz vorher hinausgerollt. Eine Person hat den Stein allein in genau einer Kiste versteckt. Sonst hat sich an deren Inhalt nichts geändert. Du erreichst die drei Lieferwagen gerade noch am Tor.',
+ story:"Die Klasse vor dem Stadtmuseum wartet auf die große Enthüllung. Heute soll der berühmte blaue Diamant zum letzten Mal zu sehen sein. Als der Museumsleiter das Tuch von der Vitrine zieht, liegt dort nur ein kleines Samtkissen. Selbst die goldene Fassung fehlt.\n\nKurz zuvor wurden im Westsaal drei Transportkisten für andere Ausstellungen gepackt. Jede hat eine eigene Farbe, einen Schlüssel und genau eine zuständige Person. Beim ersten Wiegen war der Diamant noch in der Vitrine. Beim zweiten Wiegen war er schon weg. Die Wachen schließen das Tor, bevor einer der drei Lieferwagen das Gelände verlassen kann.\n\nKunststudent Sami wollte gegen den Verkauf des Steins protestieren. Restauratorin Ida kennt einen reichen Sammler. Luis hat die Wagen bestellt, und seine Firma braucht dringend Geld.\n\nEine der drei Personen hat den Diamanten allein in ihrer eigenen Kiste versteckt. Zwischen den beiden Wägungen ist sonst nichts hinzugekommen und nichts entfernt worden. Jede Kiste steht noch in ihrem ursprünglich zugeteilten Wagen. Welchen müsst ihr zuerst öffnen?",
  place:'Stadtmuseum · Westsaal', alt:'Museumsraum mit leerer Glasvitrine, zwei Marmorstatuen, Gemälde und Transportwagen.',
  clues:[
  [51,49,'Vitrine','Die Karte unter dem Samtpolster gibt das Gewicht des Diamanten samt goldener Fassung mit genau 180 Gramm an. Die Fassung fehlt ebenfalls. Sie lässt sich nicht vom Stein lösen.'],
@@ -136,7 +137,7 @@ export const cases = [
 {
  id:'stars', title:'Die gestohlene Nacht', level:3, age:14, time:35,
  teaser:'Wem gehört die Entdeckung des Kometen? Vier Forschende, zwei Zeitangaben und ein gefälschter Eintrag entscheiden darüber.',
- story:'Am Morgen wird um die Entdeckung eines Kometen gestritten. In der Nacht hatten Alma, Berta, Ciro und Erik je genau eine Schicht, um 21, 22, 23 und 0 Uhr. Jede Person belichtete genau eine Platte, jede mit einem anderen Motiv. Eine Person hat im Journal genau eine Uhrzeit geändert und damit die Entdeckung für sich beansprucht. Alle anderen Quellen sind verlässlich. Rekonstruiere die Nacht.',
+ story:"Als der letzte Schnee von der Kuppel der Sternwarte Hochgrat rutscht, ruft die Akademie an. In der Nacht ist ein neuer Komet fotografiert worden. Die Entdeckung wurde schon angemeldet. Doch auf dem Tisch unter dem Fernrohr liegt ein Journal mit einem frischen Tintenklecks. Eine der vier Uhrzeiten wurde nachträglich geändert.\n\nAlma, Berta, Ciro und Erik hatten je eine Schicht. Die Schichten begannen um 21, 22, 23 und 0 Uhr nach der Uhr der Sternwarte. Jede Person fotografierte genau ein anderes Motiv. Die Platten tragen fortlaufende Nummern, aber keine Namen. Beim Schichtwechsel wurde der einzige Schlüssel persönlich weitergegeben.\n\nFür Alma geht es um den Fortbestand der Sternwarte, für die anderen um eine Bewerbung, ein Stipendium und eine feste Stelle. Eine Person hat die Uhrzeit des Fundes auf den Beginn ihrer eigenen Schicht geändert und die Entdeckung selbst angemeldet.\n\nNur dieser eine Eintrag wurde verfälscht. Die übrigen Messungen und die bestätigten Angaben zu den Schichten sind zuverlässig. Wem gebührt die Entdeckung wirklich?",
  place:'Sternwarte Hochgrat', alt:'Sternwarte mit Messwalze, Teleskop, Sternkarte und drei Fotoplatten. Eine vierte liegt im Archiv.',
  clues:[
  [24,22,'Teleskop','Am Fernrohr ist der Wechselplan eingeritzt. Ciro übernahm unmittelbar nach der Person, die den Sternhaufen aufnahm. Alma war später als die Person mit der Spiralgalaxie an der Reihe.'],
@@ -154,5 +155,6 @@ export const cases = [
  ['Wer hat den Kometen tatsächlich aufgenommen?',['Ciro','Alma','Berta','Erik'],0,'Ciro folgte unmittelbar auf den Sternhaufen um 21 Uhr. Damit war er um 22 Uhr am Fernrohr.'],
  ['Wer fälschte die Uhrzeit und wie lautete die echte Schichtfolge?',['Erik – Berta · Ciro · Erik · Alma'],0,'Da Ciro um 22 Uhr arbeitete, bleiben für Berta und Erik mit zwei Stunden Abstand nur 21 und 23 Uhr. Alma arbeitete um Mitternacht, wie verlangt nach der Galaxie. Nur der Eintrag für den Kometen weicht von der Messung ab. Erik verschob ihn von 22 Uhr auf seine eigene Schicht um 23 Uhr.',{items:['Alma','Berta','Ciro','Erik'],culprit:true}]
  ]
-}
+},
+...collection
 ]

@@ -1,5 +1,7 @@
 // A small shared set of line icons, rendered locally.
 const paths = {
+  play:'M6 4l13 8L6 20z',pause:'M6 4h4v16H6z M14 4h4v16h-4z',stop:'M5 5h14v14H5z',
+  expand:'M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6',shrink:'M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6',
   grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
   folder:'M2 7V5a1 1 0 0 1 1-1h6l3 3h9a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z M2 10h20',
   save:'M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z',

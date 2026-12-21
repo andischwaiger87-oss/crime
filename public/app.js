@@ -1,3 +1,6 @@
+import {player,listen,silence} from './player.js'
+import {rules} from './narration.js'
+import {fullscreenButton,toggleFullscreen,leaveFullscreen} from './fullscreen.js'
 import {cases,levels} from './cases.js'
 import {icon} from './icons.js'
 import {fresh,load,save,score,isRight,describe} from './state.js'
@@ -9,6 +12,7 @@ const num=i=>String(i).padStart(2,'0')
 const caseNo=c=>num(cases.indexOf(c)+1)
 const featured=['villa','opera','stars']
 let slide=0, age='', level='', page='', file, game, tab='scene', audio
+const hear=part=>player(file.id+'-'+part)
 function chime(done=false){
   if(!state.sound || !window.AudioContext) return
   audio ||= new AudioContext()
@@ -27,11 +31,11 @@ function round(action,name,label,attr='',solid=false){
 }
 function header(){
   $('header').innerHTML=`<div class="wrap bar">
-    <a class="brand" href="#archiv"><img src="mark.svg" width="44" height="44" alt="">Tatspur</a>
+    <a class="brand" href="#archiv"><img src="mark.svg" width="44" height="44" alt="">Crime</a>
     <nav aria-label="Hauptmenü">${[['archiv','folder','Fallarchiv'],['merkliste','save','Merkliste'],['bilanz','trophy','Statistik']].map(([href,i,label])=>
     `<a href="#${href}" ${page===href?'aria-current="page"':''}>${icon(i)}${label}</a>`).join('')}</nav>
     <div class="tools"><button data-act="help">${icon('book')}Spielregeln</button><i></i>
-    ${round('sound',state.sound?'sound':'mute',`Ton ${state.sound?'ausschalten':'einschalten'}`,`aria-pressed="${state.sound}"`)}</div></div>`
+    ${round('sound',state.sound?'sound':'mute',`Toneffekte ${state.sound?'ausschalten':'einschalten'}`,`aria-pressed="${state.sound}"`)}</div></div>`
 }
 function bookmark(c){
   let active=state.bookmarks.includes(c.id)
@@ -101,19 +105,21 @@ function stats(){
  const completed=cases.filter(c=>c.id in state.best)
  const total=completed.reduce((sum,c)=>sum+state.best[c.id],0)
  return `<section class="shelf stats"><h1>Deine Statistik</h1>
- <div class="summary">${icon('trophy',40)}<div><b>${completed.length} von 7</b> Fällen abgeschlossen</div><div><b>${total} von 70</b> Bestpunkten</div></div>
+ <div class="summary">${icon('trophy',40)}<div><b>${completed.length} von ${cases.length}</b> Fällen abgeschlossen</div><div><b>${total} von ${cases.length*10}</b> Bestpunkten</div></div>
  ${cases.map(c=>`<a class="stat" href="#fall/${c.id}"><img src="art/${c.id}-cover.webp" alt=""><div><h3>${c.title}</h3><small>${progress(c)}</small></div><b>${c.id in state.best?state.best[c.id]+' / 10':'–'}</b>${icon('next')}</a>`).join('')}
  <p>Die beste Wertung pro Fall zählt. Deine Daten bleiben in diesem Browser.</p></section>`
 }
 function render(){
+  silence()
   dialog.close()
   const [route,id]=location.hash.slice(1).split('/')
   file=route==='fall'?lookup(id):null
   page=file?'fall':['merkliste','bilanz'].includes(route)?route:'archiv'
+  if(!file)leaveFullscreen()
   age=level='';tab='scene'
   header()
   main.className='wrap'
-  document.title=(file?.title||({archiv:'Fallarchiv',merkliste:'Merkliste',bilanz:'Statistik'})[page])+' · Tatspur'
+  document.title=(file?.title||({archiv:'Fallarchiv',merkliste:'Merkliste',bilanz:'Statistik'})[page])+' · Crime'
   if(file){
     game=state.games[id] ||= fresh()
     save(state)
@@ -124,6 +130,10 @@ function render(){
 
 
 function face(n){
+  if(n>=25){
+   n-=25
+   return `<span class="face second" style="background-position:${n%4*100/3}% ${Math.floor(n/4)*100/3}%"></span>`
+  }
   return `<span class="face" style="background-position:${n%5*25}% ${Math.floor(n/5)*25}%"></span>`
 }
 function zoom(x,y){
@@ -131,29 +141,31 @@ function zoom(x,y){
 }
 function sectionHead(){
   return `<div class="row crumbs"><a href="#archiv">${icon('back',18)} Fallarchiv</a>
-    <div><button data-act="notes">${icon('notes',18)} Notizen</button>${bookmark(file)}</div></div>
+    <div>${fullscreenButton()}<button data-act="notes" aria-label="Notizen">${icon('notes',18)}<span>Notizen</span></button>${bookmark(file)}</div></div>
     <div class="label">Fall ${caseNo(file)} · ${file.place}</div><h1>${file.title}</h1>`
 }
 function board(){
+  silence()
   if(game.finished){result();return}
   const {id,story,clues,alt}=file
   main.innerHTML=`<section class="board">${sectionHead()}
     <div class="investigation"><div class="evidence">
-      <div class="scene">
+      <div class="scene" id="scene">
         <img src="art/${id}.webp" alt="${alt}">
         ${clues.map(([x,y,name],i)=>`<button aria-label="${name}${game.seen.includes(i)?', untersucht':''}" title="${name}" class="pin ${game.seen.includes(i)?'seen':''}" style="top:${y}%;left:${x}%" data-act="clue" data-i="${i}">${game.seen.includes(i)?icon('check',16):i+1}</button>`).join('')}
       </div>
       <div class="row evidencehead"><h2>Hinweise <span class="count">${game.seen.length} / 8</span></h2>
       <button data-act="hint">${icon('bulb',18)} Tipp</button></div>
       <p class="muted">${game.seen.length<6?'Sechs Hinweise sind frei. Jeder weitere kostet einen Punkt.':game.seen.length===6?'Jeder neue Hinweis kostet jetzt einen Punkt.':'Punktabzug für zusätzliche Hinweise: −'+(game.seen.length-6)} Erneutes Lesen ist frei.</p>
-      <div class="clues">${clues.map(([x,y,name],i)=>`<button data-act="clue" data-i="${i}" class="${game.seen.includes(i)?'read':''}">
+      ${hear('map')}<div class="clues">${clues.map(([x,y,name],i)=>`<button data-act="clue" data-i="${i}" class="${game.seen.includes(i)?'read':''}">
         <span class="crop" style="${zoom(x,y)}"><b>${game.seen.includes(i)?icon('check',15):i+1}</b></span>${name}</button>`).join('')}</div>
     </div>
     <aside><div class="tabs">${[['scene','Fallakte'],['people','Personen'],['quiz','Fragen']].map(([t,l])=>`<button data-act="tab" data-tab="${t}" aria-pressed="${t===tab}">${l}</button>`).join('')}</div>
-      <div class="panel">${tab==='scene'?`<p>${story}</p>
+      <div class="panel">${tab==='scene'?`<div class="reading">${hear('scene')}<a href="#scene" data-act="jump">Zum Tatort ${icon('down',16)}</a></div>
+        <div class="brief">${story.split('\n\n').map(p=>`<p>${p}</p>`).join('')}</div>
         <button class="faces" data-act="tab" data-tab="people"><span>${files[id].people.map(([n])=>face(n)).join('')}</span>${files[id].people.length} Verdächtige ${icon('next',16)}</button>`:
-        tab==='people'?`<div class="people">${files[id].people.map(([n,name,role,background,quote])=>`<details><summary>${face(n)}<span>${name}<small>${role}</small></span>${icon('down',16)}</summary><p>${background}</p><blockquote>„${quote}“</blockquote></details>`).join('')}</div>`:
-        `<ol>${file.questions.map(([q])=>`<li>${q}</li>`).join('')}</ol>`}</div>
+        tab==='people'?`<div class="people">${files[id].people.map(([n,name,role,background,quote],i)=>`<details><summary>${face(n)}<span>${name}<small>${role}</small></span>${icon('down',16)}</summary>${hear('person'+i)}<p>${background}</p><blockquote>„${quote}“</blockquote></details>`).join('')}</div>`:
+        `${hear('questions')}<ol>${file.questions.map(([q])=>`<li>${q}</li>`).join('')}</ol>`}</div>
       <button class="primary wide" data-act="solve">Fall lösen ${icon('arrow')}</button>
     </aside></div>
     <div class="mobileEnd"><button class="secondary" data-act="notes">${icon("notes",18)} Notizen</button><button class="primary" data-act="solve">Fall lösen ${icon("arrow",18)}</button></div>
@@ -161,6 +173,7 @@ function board(){
     </section>`
 }
 function modal(title,body,cls=''){
+  silence()
   dialog.className=cls
   dialog.innerHTML=`<div class="modalbody">${round('close','close','Schließen')}<h2 id="modalHeading">${title}</h2>${body}</div>`
   if(!dialog.open)dialog.showModal()
@@ -172,7 +185,7 @@ function showClue(i){
    modal(title,`<div class="detail" style="${zoom(x,y)}"></div>
    <p>${game.seen.length<6?`Du hast noch ${6-game.seen.length} freie Hinweise.`:'Dieser zusätzliche Hinweis kostet einen Punkt.'}</p>
    <button class="primary wide" data-act="reveal" data-i="${i}">${icon('search')} Hinweis aufdecken</button>`,'evidenceModal')
- }else modal(title,`<div class="detail" style="${zoom(x,y)}"></div><p>${body}</p><button class="secondary wide" data-act="close">Zurück zum Fall</button>`,'evidenceModal')
+ }else modal(title,`<div class="detail" style="${zoom(x,y)}"></div>${hear('clue'+i)}<p>${body}</p><button class="secondary wide" data-act="close">Zurück zum Fall</button>`,'evidenceModal')
 }
 function fields([q,options,,,timeline],i){
  const draft=game.answers[i]
@@ -188,7 +201,7 @@ function fields([q,options,,,timeline],i){
  } else {
   inputs=options.map((opt,j)=>`<label><input type="radio" name="q${i}" value="${j}" required ${draft===j?'checked':''}>${opt}</label>`).join('')
  }
- return `<fieldset><legend>${i+1}. ${q}</legend>${inputs}</fieldset>`
+ return `<fieldset><legend>${i+1}. ${q}</legend>${hear('quiz'+i)}${inputs}</fieldset>`
 }
 function validateTimeline(fieldset){
    const slots=[...fieldset.querySelectorAll('select')].slice(0,4)
@@ -208,25 +221,27 @@ function result(){
  main.innerHTML=`<section class="board outcome">${sectionHead()}
  <div class="summary">${icon('trophy',42)}<div><h2>${correct===3?'Fall gelöst!':'Fall abgeschlossen'}</h2>${correct} von 3 Antworten richtig · ${game.seen.length} Hinweise · ${cost} ${cost===1?'Punkt':'Punkte'} Abzug</div><strong>${points} / 10</strong></div>
  <div class="resolution">
- <article><img src="art/${file.id}.webp" alt="${file.alt}"><div class="label">Die Auflösung</div><h2>${d.ending}</h2>${d.story.map(p=>`<p>${p}</p>`).join('')}</article>
- <div><h2>Deine Antworten</h2>${file.questions.map(([q,options,key,why],i)=>`<div class="answer"><h3>${q}</h3>
+ <article><img src="art/${file.id}.webp" alt="${file.alt}"><div class="label">Die Auflösung</div><h2>${d.ending}</h2>${hear('ending')}${d.story.map(p=>`<p>${p}</p>`).join('')}</article>
+ <div><h2>Deine Antworten</h2>${hear('answers')}${file.questions.map(([q,options,key,why],i)=>`<div class="answer"><h3>${q}</h3>
  ${!isRight(file.questions[i],game.answers[i])?`<b class="wrong">${icon('close',17)}${describe(file.questions[i],game.answers[i])}</b>`:''}
  <b>${icon('check',18)}${options[key]}</b><p>${why}</p></div>`).join('')}
  <a class="primary wide" href="#archiv">Weitere Fälle ${icon('arrow')}</a>
  <button class="restart" data-act="reset">${icon('reset',16)} Noch einmal spielen</button></div></div></section>`
 }
 function help(){
- modal('Spielregeln',`<h3>1. Fall aussuchen</h3><p>Spiele allein oder gemeinsam an einem Gerät. Der Altersfilter zeigt alle Fälle bis zum gewählten Alter. Die Zeitangabe ist eine Orientierung, es gibt kein Zeitlimit.</p>
- <h3>2. Ermitteln</h3><p>Lies die Fallakte, vergleiche die Personen und sieh dir die drei Fragen an. Wähle eine Nummer im Bild oder eine Karte darunter. Erst „Hinweis aufdecken“ zählt. Bereits gelesene Hinweise, Notizen und Tipps sind kostenlos.</p>
- <h3>3. Fall lösen</h3><p>Wähle zu jeder Frage eine Antwort und gib deine Lösung ab. Dann liest du die vollständige Auflösung.</p>
- <h3>Wertung</h3><p>Eine richtige Antwort bringt 4 Punkte, zwei bringen 7 und drei bringen 10. Für den siebten und achten Hinweis wird je ein Punkt abgezogen. Die Wertung fällt nie unter null.</p>
- <p class="muted">Fortschritt, Bestwerte und Notizen werden nur in diesem Browser gespeichert.</p><button class="primary wide" data-act="close">Verstanden</button>`)
+ modal('Spielregeln',`${player('rules')}${rules.map(([name,body])=>`<h3>${name}</h3><p>${body}</p>`).join('')}
+ <h3>Fallarchiv</h3>${player('archive')}<button class="primary wide" data-act="close">Verstanden</button>`)
 }
+dialog.addEventListener('close',()=>{if(!dialog.open)silence()})
 document.addEventListener('click',e=>{
  const button=e.target.closest('[data-act]')
  if(!button)return
  const {act,id,i,tab:nextTab}=button.dataset
  switch(act){
+ case 'listen':listen(button);break
+ case 'stop':silence();break
+ case 'fullscreen':toggleFullscreen();break
+ case 'jump':e.preventDefault();$('.scene').scrollIntoView({block:'start'});$('.pin').focus({preventScroll:true});break
  case 'bookmark':{
    state.bookmarks=state.bookmarks.includes(id)?state.bookmarks.filter(v=>v!==id):[...state.bookmarks,id]
    save(state)
@@ -255,7 +270,7 @@ document.addEventListener('click',e=>{
     $('.tabs [data-tab='+tab+']').focus({preventScroll:true})
     if(innerWidth<901)$('aside').scrollIntoView({block:'start'})
     break
- case 'hint':modal('Ein kleiner Tipp',`<p>${file.hint}</p>`);break
+ case 'hint':modal('Ein kleiner Tipp',`${hear('hint')}<p>${file.hint}</p>`);break
  case 'clue':showClue(+i);break
  case 'reveal':
     if(!game.seen.includes(+i))game.seen.push(+i)
@@ -296,4 +311,3 @@ dialog.addEventListener('submit',e=>{
 })
 window.addEventListener('hashchange',render)
 render()
-
