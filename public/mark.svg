@@ -1,8 +1,5 @@
-<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-<circle cx="31" cy="31" r="30" fill="#ffbf3f"/>
-<g fill="#132323" transform="rotate(-9 30 29)">
-<path d="M16 26 19 13Q20 9 24 10L32 12 40 10Q44 10 45 14L47 26Q33 29 16 26M15 28Q33 31 48 28L58 32Q59 35 32 35T5 32Z"/>
-<path d="M20 35H44L43 41 38 47 32 53 24 45Z"/>
-<path d="M21 36 30 39 29 41Q22 42 21 36M42 36 33 39 34 41Q41 42 42 36" fill="#ffbf3f"/>
-<path d="m8 55 10-7-5-8 9 3 10 13 10-13 9-3-5 8 10 7Q31 71 8 55"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <title>Casewright</title>
+ <path fill="#102e35" d="M56 19 47 23A18 18 0 1 0 47 37L57 37A28 28 0 0 1 51 48L60 55A4 4 0 0 1 54 61L44 53A28 28 0 1 1 56 19Z"/>
+ <path fill="#efa619" fill-rule="evenodd" d="m18 44 5-18q7-3 11-8l9 8q-5 5-5 12l-18 7 10-12a2.8 2.8 0 1 0-2-1zM36 16l5-5q5 2 9 8l-5 5z"/>
+</svg>

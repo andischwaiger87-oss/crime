@@ -31,7 +31,7 @@ export async function toggleFullscreen(){
  if(request)try{await request.call(root)}catch{}
 }
 for(const event of ['fullscreenchange','webkitfullscreenchange']){
- document.addEventListener(event,()=>setMode(Boolean(native())))
+ document.addEventListener(event,()=>{if(!document.querySelector('.viewer[open]'))setMode(Boolean(native()))})
 }
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&enabled()&&!native()&&!document.querySelector('dialog[open]'))leaveFullscreen()

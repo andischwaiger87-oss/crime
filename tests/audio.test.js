@@ -5,7 +5,7 @@ import {scripts} from '../public/narration.js'
 import {plan,generate} from '../scripts/audio.js'
 
 test('Narration covers every section without giving away timeline answers',()=>{
- assert.equal(Object.keys(scripts).length,227)
+ assert.equal(Object.keys(scripts).length,311)
  assert.ok(Object.values(scripts).every(t=>t.length>8&&!t.includes('undefined')&&t.length<4000))
  assert.ok(!scripts['stars-quiz2'].includes('Berta · Ciro'))
  assert.ok(scripts['stars-quiz2'].includes('Aus')||scripts['stars-quiz2'].includes('Ordne'))

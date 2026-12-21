@@ -64,7 +64,7 @@ async function main(){
  const args=process.argv.slice(2)
  const selection=args.find(a=>!a.startsWith('--'))||''
  const batch=await plan('public/audio',selection)
- console.log('Crime · '+voice+' · '+model)
+ console.log('Casewright · '+voice+' · '+model)
  console.log('Offen: '+batch.jobs.length+' MP3s · '+batch.chars+' Textzeichen.')
  if(!batch.jobs.length)return
  if(args.includes('--check')){process.exitCode=1;return}

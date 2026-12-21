@@ -1,4 +1,5 @@
 // Each case travels with its own cast and epilogue. Coordinates are percentages.
+import {premieres} from './premieres.js'
 export const collection = [
 {
  id:'garden',title:'Die Königin aus Glas',age:8,level:0,time:10,
@@ -38,10 +39,10 @@ export const collection = [
  id:'ship',title:'Post für die Aurora',age:12,level:1,time:20,
  place:'Kapitänssalon der Aurora',alt:'Salon auf einem Ozeandampfer mit Seekarte, Kompass, gesiegeltem Brief und einer Reisekiste.',
  teaser:'Ein versiegelter Brief soll einen ganzen Dampfer umlenken. Wer schickt die Aurora in die falsche Bucht?',
- story:"Hinter den Bullaugen versinkt die Sonne im Meer. Noch liegt die Aurora am Kai. Ein Bote kommt auf die Brücke und reicht Kapitän Holm einen versiegelten Brief. Darin steht, dass der Dampfer heute einen anderen Hafen anlaufen soll. Unter dem Befehl steht Holms eigener Name. Er ist sicher, diese Unterschrift nie geleistet zu haben.\n\nDer Bote hat den Umschlag im Kapitänssalon persönlich entgegengenommen. Er kennt die Person vom Sehen, aber nicht mit Namen. Vier Menschen haben den Salon an diesem Abend nacheinander benutzt. Matrose Mats muss dringend einen Zug erreichen. Schmuckhändlerin Viola reist mit einer angeblich leeren Truhe. Reporterin Ada wittert eine große Geschichte. Und Holm selbst soll Geld für einen Umweg angeboten worden sein.\n\nEine dieser vier Personen hat dem Boten die Fälschung übergeben. Er erinnert sich noch daran, womit er die Wartezeit gemessen hat.\n\nDas Ziel steht in der Zeichensprache der Reederei im Brief. Von den drei möglichen Anlegern hat nur die Nebelbucht keine Zollstation. Was sollte dort geschehen?",
+ story:"Hinter den Bullaugen versinkt die Sonne im Meer. Noch liegt die Aurora am Kai. Ein Bote kommt auf die Brücke und reicht Kapitän Holm einen versiegelten Brief. Darin steht, dass der Dampfer heute einen anderen Hafen anlaufen soll. Unter dem Befehl steht Holms eigener Name. Er ist sicher, diese Unterschrift nie geleistet zu haben.\n\nDer Bote hat den Umschlag im Kapitänssalon persönlich entgegengenommen. Er kennt die Person vom Sehen, aber nicht mit Namen. Vier Menschen haben den Salon an diesem Abend nacheinander benutzt. Matrose Mats muss dringend einen Zug erreichen. Schmuckhändlerin Viola reist mit einer angeblich leeren Truhe. Reporterin Ada wittert eine große Geschichte. Und Holm selbst soll Geld für einen Umweg angeboten worden sein.\n\nEine dieser vier Personen hat dem Boten die Fälschung übergeben. Er erinnert sich noch daran, womit er die Wartezeit gemessen hat.\n\nDas Ziel steht in der Zeichensprache der Reederei im Brief. Alle drei Anleger kommen für einen Zwischenstopp infrage. Weshalb war der Umweg so wichtig, dass jemand dafür die Unterschrift des Kapitäns nachmachte?",
  clues:[
  [24,73,'Brief','Die drei Zeichen im Zielfeld sind fein ins Papier geprägt. Von links nach rechts siehst du einen Anker, eine Welle und einen Stern. Auch das rote Siegel ist eine Fälschung.'],
- [43,72,'Seekarte','Im Atlas sind die Anlegeplätze mit drei Ziffern markiert. Möwenkai hat 312, Salzpier 132 und die abgelegene Nebelbucht 321.'],
+ [43,72,'Seekarte','Im Atlas sind die Anlegeplätze mit drei Ziffern markiert. Möwenkai hat 312, Salzpier 132 und die abgelegene Nebelbucht 321. Am Möwenkai und am Salzpier kontrolliert der Zoll die Fracht. Der dritte Anleger liegt außerhalb der Kontrollzone.'],
  [14,80,'Kompass','Unter dem Deckel steht die alte Merkhilfe der Reederei. „Stern zählt eins, Welle zählt zwei, Anker zählt drei. Lies von links nach rechts.“'],
  [60,59,'Sanduhr','Der Bote musste auf den Brief warten. Er drehte die leere Fünfminutenuhr beim ersten Schlag der Sechsuhrglocke um und sofort noch einmal, als sie abgelaufen war. Genau als auch das letzte Korn zum zweiten Mal fiel, nahm er den Brief entgegen.'],
  [72,71,'Telefon','Die Hafenmeisterin führte von 18.08 bis 18.13 Uhr ein persönliches Gespräch mit Ada am Terminal an Land. Im Salon gibt es nur dieses gewöhnliche Telefon.'],
@@ -135,5 +136,6 @@ export const collection = [
  'Otto begann um 22 Uhr mit „Wind“. Ellen übernahm um 22.04 Uhr mit „Glas“. Um 22.07 Uhr legte Theo „Flut“ auf und verließ die Regie. Er erreichte das Archiv kurz vor 22.10 Uhr. Während der Chef telefonierte, erschlug ihn Theo mit dem Pokal. Um 22.13 Uhr übergab er wieder vor laufender Kamera an Luz, die „Nacht“ spielte.',
  'Die andere denkbare Reihenfolge hätte „Glas“ von 22.09 bis 22.12 Uhr platziert. Eine Minute bis zum Schlag reichte für den Hinweg nicht. In der wirklichen Reihenfolge waren Ellen und Otto vor dem Paar Theo und Luz an der Reihe. Otto konnte nur das erste Stück gehören. Alle drei anderen waren beim Schlag im Bild. Ausgerechnet die so deutliche Stimme im Radio führte zur stummen Mikrofonspur und damit zu Theos Trick.'
  ]
-}
+},
+...premieres
 ]

@@ -10,9 +10,9 @@ const answer=(id,i)=>{
  const [,options,key]=find(id).questions[i]
  return options[key]
 }
-test('Eleven playable cases, complete assets, distinct portraits and solutions',()=>{
- assert.equal(new Set(cases.map(c=>c.id)).size,11)
- assert.equal(new Set(cases.flatMap(c=>files[c.id].people.map(p=>p[0]))).size,38)
+test('Fifteen playable cases, complete assets, distinct portraits and solutions',()=>{
+ assert.equal(new Set(cases.map(c=>c.id)).size,15)
+ assert.equal(new Set(cases.flatMap(c=>files[c.id].people.map(p=>p[0]))).size,54)
  for(const c of cases){
   assert.equal(c.questions.length,3)
   assert.equal(c.clues.length,8)
@@ -134,4 +134,56 @@ test('Every case has a substantial four-paragraph opening',()=>{
   assert.ok(c.story.split(/\s+/).length>=140)
   assert.equal(c.story.split('\n\n').length,4)
  }
+})
+
+test('Salzburg: reverse the mirror, then apply only completed cues',()=>{
+ const line=['Judith','Felix','Rita','Kofi'].reverse()
+ const t=1080/24
+ assert.ok(t>36&&t<54)
+ const after=[line[1],line[0],line[3],line[2]]
+ assert.equal(after[2],answer('salzburg',1))
+ assert.equal(find('salzburg').questions[0][2],1)
+})
+test('Fortress: both legs, appointment and search must fit',()=>{
+ const at=(11*10+130)/60
+ assert.equal(answer('fort',0),'00.0'+at+' Uhr')
+ const routes=[['Anton',-3,4,2,9],['Sora',-2,2,4,11],['Max',-4,4,3,9],['Frieda',-1,3,4,12]]
+ const path=routes.filter(([,a,b,c,d])=>a+b+3<=at-1 && at+2+1+c<=d)
+ assert.deepEqual(path.map(r=>r[0]),[answer('fort',1)])
+})
+test('Market: block arithmetic, order and proceeds',()=>{
+ const sizes=permutations([12,21,23,24]).filter(([a,b,c,d])=>a+b===35&&b+c===44&&a*2===d)
+ assert.deepEqual(sizes,[[12,23,21,24]])
+ const rows=permutations(['Georg','Tessa','Nino','Leni']).filter(p=>{
+  const i=x=>p.indexOf(x)
+  return i('Georg')+1===i('Tessa')&&i('Nino')<i('Leni')&&i('Leni')!==3&&i('Nino')<i('Georg')
+ })
+ assert.equal(rows.length,1)
+ let last=100
+ const pos=sizes[0].findIndex(x=>(last+=x)>=147)
+ assert.equal(find('market').questions[0][2],pos)
+ assert.equal(rows[0][pos],answer('market',1))
+ assert.equal(sizes[0][pos]*2+' Euro',answer('market',2))
+})
+test('Area 51: one complete solution, no essential clue can be omitted',()=>{
+ const p=permutations([0,1,2,3])
+ const valid=[],missing=[0,0,0,0,0,0]
+ const order=(times,labels)=>p[0].map(t=>labels[times.indexOf(t)]).join(' · ')
+ for(const people of p)for(const calls of p)for(const sites of p)for(const pictures of p){
+  const [k,r,f,v]=people,[e,l,n,o]=calls,[h,t,w,s]=sites,[d,b,a,m]=pictures
+  const statements=[r>o,m<k,h===o,b<k]
+  const tests=[
+    Math.abs(k-n)===2&&r<e, t===l+1&&Math.abs(w-e)===1,
+    b===h+1&&s!==m, f===a+1&&o<m, d!==w&&r!==t,
+    people.every((time,i)=>statements[i]===(time!==d))
+  ]
+  const errors=tests.filter(x=>!x).length
+  if(errors===1)missing[tests.indexOf(false)]++
+  if(errors)continue
+  const names=['Knox','Reed','Ford','Vega']
+  valid.push([order(calls,['Echo','Luna','Nova','Orion']),order(sites,['Hangar','Turm','Westposten','Südposten']),
+    names[people.indexOf(d)]+' – '+order(people,names)])
+ }
+ assert.deepEqual(valid,[[0,1,2].map(i=>answer('area',i))])
+ assert.deepEqual(missing,[3,7,3,5,1,18])
 })

@@ -280,3 +280,40 @@ input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
  .immersive .crumbs{position:static}
  .immersive .scene{scroll-margin-top:0;max-width:175dvh;margin-inline:auto}
 }
+
+/* Picture inspection. The tool rail stays outside the painting. */
+.face.sheet3{background-image:url(art/people3.webp)}
+.brand img{width:42px;height:42px}
+.pictureTools,.dock{display:flex;align-items:center}
+.pictureTools{justify-content:space-between;gap:6px;margin:0 0 8px}
+.pictureTools button{font-size:14px;min-height:42px;padding:8px 13px;border-radius:22px;border:1px solid var(--line);background:white}
+.pictureTools button:last-child{background:#12373c;border-color:#12373c;color:white}
+.pictureTools button:hover,.dock button:hover:not(:disabled){background:#ffbf40;color:var(--ink)}
+.noPins .scene .pin{display:none}
+.evidence .scene img{cursor:zoom-in}
+.viewer{background:#08191f;position:fixed;inset:0;margin:0;width:100%;height:100%;height:100dvh;max-height:none;max-width:none;overflow:hidden;border-radius:0;color:#fffcf5;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.viewer[open]{display:flex;flex-direction:column}
+.viewer::backdrop{background:#08191f}
+.stage{position:relative;overflow:hidden;flex:1;touch-action:none;user-select:none;-webkit-user-select:none;overscroll-behavior:contain}
+.stage .scene{position:absolute;left:50%;top:50%;border-radius:0;max-width:none;cursor:grab}
+.stage .scene:active{cursor:grabbing}
+.stage img{width:100%;height:100%;pointer-events:none}
+.stage .pin{width:clamp(29px,5vw,43px);height:auto;aspect-ratio:1;box-shadow:0 0 0 3px #0005}
+.dock{justify-content:center;gap:8px;padding:8px;background:#10292f}
+.dock button{flex:none;padding:0 11px;height:44px;min-width:44px;font-size:14px;background:#ffffff14;border-radius:25px}
+.dock [data-view=fit]{width:75px;font-variant-numeric:tabular-nums;padding:0}
+.dock button:disabled{opacity:.42}
+.dock [data-view=close]{color:#10292f;background:var(--gold)}
+@media(orientation:landscape) and (min-aspect-ratio: 16/10){
+ .viewer[open]{flex-direction:row}
+ .dock{flex-direction:column;justify-content:space-evenly;max-width:70px;padding:5px;gap:3px}
+ .dock [data-view=fit]{width:58px;font-size:13px}
+ .dock [data-view=close]{order:-1}
+ .dock span{display:none}
+}
+@media(max-width:515px){.dock span{display:none}.dock{gap:4px}.pictureTools button{padding-inline:10px;font-size:13px;gap:5px}}
+@media(max-width:400px){.brand{font-size:21px}.brand img{width:30px;height:30px}.tools{gap:6px}.tools [data-act=help] svg{display:none}}
+@media(max-height:265px) and (orientation:landscape){.dock button{height:34px}}
+@media(min-width:901px) and (max-width:970px){.brand{font-size:26px}}
+
+@media(max-width:375px){.carousel span button{width:12px}}

@@ -1,3 +1,4 @@
+import {imageTools,closeImage} from './viewer.js'
 import {player,listen,silence} from './player.js'
 import {rules} from './narration.js'
 import {fullscreenButton,toggleFullscreen,leaveFullscreen} from './fullscreen.js'
@@ -10,7 +11,7 @@ const main=$('main'), dialog=$('dialog'), state=load()
 const lookup=id=>cases.find(c=>c.id===id)
 const num=i=>String(i).padStart(2,'0')
 const caseNo=c=>num(cases.indexOf(c)+1)
-const featured=['villa','opera','stars']
+const featured=['salzburg','fort','market','area','villa']
 let slide=0, age='', level='', page='', file, game, tab='scene', audio
 const hear=part=>player(file.id+'-'+part)
 function chime(done=false){
@@ -31,7 +32,7 @@ function round(action,name,label,attr='',solid=false){
 }
 function header(){
   $('header').innerHTML=`<div class="wrap bar">
-    <a class="brand" href="#archiv"><img src="mark.svg" width="44" height="44" alt="">Crime</a>
+    <a class="brand" href="#archiv"><img src="mark.svg" width="44" height="44" alt="">Casewright</a>
     <nav aria-label="Hauptmenü">${[['archiv','folder','Fallarchiv'],['merkliste','save','Merkliste'],['bilanz','trophy','Statistik']].map(([href,i,label])=>
     `<a href="#${href}" ${page===href?'aria-current="page"':''}>${icon(i)}${label}</a>`).join('')}</nav>
     <div class="tools"><button data-act="help">${icon('book')}Spielregeln</button><i></i>
@@ -110,6 +111,7 @@ function stats(){
  <p>Die beste Wertung pro Fall zählt. Deine Daten bleiben in diesem Browser.</p></section>`
 }
 function render(){
+  closeImage()
   silence()
   dialog.close()
   const [route,id]=location.hash.slice(1).split('/')
@@ -119,7 +121,7 @@ function render(){
   age=level='';tab='scene'
   header()
   main.className='wrap'
-  document.title=(file?.title||({archiv:'Fallarchiv',merkliste:'Merkliste',bilanz:'Statistik'})[page])+' · Crime'
+  document.title=(file?.title||({archiv:'Fallarchiv',merkliste:'Merkliste',bilanz:'Statistik'})[page])+' · Casewright'
   if(file){
     game=state.games[id] ||= fresh()
     save(state)
@@ -130,9 +132,11 @@ function render(){
 
 
 function face(n){
+  const sheet=n>=41?3:2
+  if(sheet===3)n-=16
   if(n>=25){
    n-=25
-   return `<span class="face second" style="background-position:${n%4*100/3}% ${Math.floor(n/4)*100/3}%"></span>`
+   return `<span class="face second sheet${sheet}" style="background-position:${n%4*100/3}% ${Math.floor(n/4)*100/3}%"></span>`
   }
   return `<span class="face" style="background-position:${n%5*25}% ${Math.floor(n/5)*25}%"></span>`
 }
@@ -150,7 +154,7 @@ function board(){
   const {id,story,clues,alt}=file
   main.innerHTML=`<section class="board">${sectionHead()}
     <div class="investigation"><div class="evidence">
-      <div class="scene" id="scene">
+      ${imageTools()}<div class="scene" id="scene">
         <img src="art/${id}.webp" alt="${alt}">
         ${clues.map(([x,y,name],i)=>`<button aria-label="${name}${game.seen.includes(i)?', untersucht':''}" title="${name}" class="pin ${game.seen.includes(i)?'seen':''}" style="top:${y}%;left:${x}%" data-act="clue" data-i="${i}">${game.seen.includes(i)?icon('check',16):i+1}</button>`).join('')}
       </div>
@@ -241,7 +245,7 @@ document.addEventListener('click',e=>{
  case 'listen':listen(button);break
  case 'stop':silence();break
  case 'fullscreen':toggleFullscreen();break
- case 'jump':e.preventDefault();$('.scene').scrollIntoView({block:'start'});$('.pin').focus({preventScroll:true});break
+ case 'jump':e.preventDefault();$('.scene').scrollIntoView({block:'start'});$('.pictureTools [data-view=open]').focus({preventScroll:true});break
  case 'bookmark':{
    state.bookmarks=state.bookmarks.includes(id)?state.bookmarks.filter(v=>v!==id):[...state.bookmarks,id]
    save(state)

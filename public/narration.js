@@ -4,7 +4,7 @@ import {files} from './dossiers.js'
 export const rules = [
  ['Fall aussuchen','Spiele allein oder gemeinsam an einem Gerät. Der Altersfilter zeigt alle Fälle bis zum gewählten Alter. Die Zeitangabe ist eine Orientierung, es gibt kein Zeitlimit.'],
  ['Ermitteln','Lies die Fallakte, vergleiche die Personen und sieh dir die drei Fragen an. Wähle eine Nummer im Bild oder eine Karte darunter. Erst „Hinweis aufdecken“ zählt. Bereits gelesene Hinweise, Notizen und Tipps sind kostenlos.'],
- ['Vollbild und Ton','Mit „Vollbild“ blendest du das Hauptmenü aus. Mit derselben Taste kehrst du zurück. Über „Anhören“ kannst du die Texte abspielen, pausieren und fortsetzen. Die Toneffekte lassen sich unabhängig davon ein- und ausschalten.'],
+ ['Vollbild und Ton','Mit „Vollbild“ blendest du das Hauptmenü aus. Über „Bildvollbild“ oder direkt über das Bild kannst du den Tatort vergrößern. Du kannst die Nummern ausblenden, mit zwei Fingern zoomen und den Ausschnitt verschieben. Über „Anhören“ kannst du die Texte abspielen, pausieren und fortsetzen. Die Toneffekte lassen sich unabhängig davon ein- und ausschalten.'],
  ['Fall lösen','Wähle zu jeder Frage eine Antwort und gib deine Lösung ab. Danach erfährst du den vollständigen Hergang und die Begründungen.'],
  ['Wertung','Eine richtige Antwort bringt 4 Punkte, zwei bringen 7 und drei bringen 10. Für den siebten und achten Hinweis wird je ein Punkt abgezogen. Die Wertung fällt nie unter null. Fortschritt, Bestwerte und Notizen werden nur in diesem Browser gespeichert.']
 ]
@@ -12,7 +12,7 @@ export const rules = [
 // One source for the generator and the optional device voice.
 // The timeline options contain the solution, so read only the unsorted items.
 export const scripts = {
- rules: 'Crime. Spielregeln. '+rules.map(([heading,p])=>heading+'. '+p).join(' '),
+ rules: 'Casewright. Spielregeln. '+rules.map(([heading,p])=>heading+'. '+p).join(' '),
  archive: 'Das Fallarchiv. '+cases.map(c=>[c.title,levels[c.level],'Ab '+c.age+' Jahren',c.time+' Minuten',c.teaser].join('. ')).join(' ')
 }
 for(const c of cases){
