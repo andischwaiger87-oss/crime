@@ -28,3 +28,20 @@ jobs:
           name: screenshots
           path: test-results/*.png
           retention-days: 3
+  windows-audio:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate Windows launcher and test audio with simulated responses
+        shell: pwsh
+        run: |
+          $plan = & .\Casewright-Audio.cmd --plan
+          if ($LASTEXITCODE -ne 0 -or !($plan -match "Offen: [0-9]+ MP3s")) { throw "Audio plan failed" }
+          $plan
+          node --test tests/audio.test.js

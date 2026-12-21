@@ -1,6 +1,6 @@
-# Crime
+# Casewright
 
-Elf eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem Gerät. Alle Illustrationen, Figuren und Texte wurden für dieses Spiel erstellt. Die Fotos der Spielvorlage sind nicht enthalten.
+Fünfzehn eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem Gerät. Alle Illustrationen, Figuren und Texte wurden für dieses Spiel erstellt. Die Fotos der Spielvorlage sind nicht enthalten.
 
 | Fall | Empfohlen ab | Schwierigkeit | Richtzeit |
 | --- | --- | --- | --- |
@@ -15,16 +15,24 @@ Elf eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem Ger
 | Post für die Aurora | 12 | Mittel | 20 Min. |
 | Schnee über Zimmer 13 | 14 | Schwer | 25 Min. |
 | Mord auf Sendung | 16 | Experte | 35 Min. |
+| Die stumme Zugabe | 12 | Schwer | 30 Min. |
+| Der dreizehnte Schlag | 16 | Experte | 40 Min. |
+| Ein Stern zu viel | 12 | Schwer | 30 Min. |
+| Area 51 · Das vierte Negativ | 16 | Experte | 60 Min. |
 
-Die Empfehlungen beziehen sich auf Inhalt und Knobelaufwand. Die beiden Fälle ab 16 behandeln jeweils einen Mord ohne grafische Gewaltdarstellung. Der Altersfilter zeigt alle Fälle, deren Mindestalter das ausgewählte Alter nicht übersteigt.
+Die Empfehlungen beziehen sich auf Inhalt und Knobelaufwand. Fälle mit Mord kommen ohne grafische Gewaltdarstellung aus. Der Altersfilter zeigt alle Fälle, deren Mindestalter das ausgewählte Alter nicht übersteigt.
 
 ## Vorlesen und Vollbild
+
+Ein Tipp auf das Bild oder auf „Bildvollbild“ vergrößert den Tatort. Die Nummern lassen sich mit der Augentaste oder N ausblenden. Zoome mit zwei Fingern, dem Mausrad oder den Tasten + und − und verschiebe den Ausschnitt durch Ziehen. Ein Tipp auf die Prozentzahl passt das Bild wieder ein. In der Großansicht kannst du direkt Hinweise öffnen. Auf Geräten ohne native Vollbildfunktion nutzt das Bild den verfügbaren Browserbereich.
 
 „Vollbild“ in einem Fall blendet das Hauptmenü aus und nutzt den Vollbildmodus, wenn der Browser ihn erlaubt. „Beenden“ führt zurück. Der Tonknopf im Kopfbereich regelt die Spieleffekte. „Anhören“ liest Spielregeln, Archiv, Akten, Personen, Spuren, Tipps, Fragen und Auflösungen. Wenn noch keine Aufnahme vorliegt, verwendet der Browser nach Möglichkeit seine eigene deutschsprachige Stimme. Die Anzeige nennt die Quelle.
 
 ## Einmalige MP3-Erzeugung auf dem eigenen Rechner
 
-Voraussetzungen sind Git, Node.js ab 22 und ein ElevenLabs-Schlüssel mit Zugriff auf Text to Speech und die Stimme `x4B5EcWcjHf76b1XEVT1`. Ein neues lokales Terminal öffnen. Falls bereits ein aktueller Klon vorhanden ist, die ersten beiden Befehle überspringen und im Projektordner beginnen.
+Unter Windows genügt im entpackten Projekt ein Doppelklick auf `Casewright-Audio.cmd` mit installiertem [Node.js ab Version 22](https://nodejs.org/). Option 1 erstellt eine Hörprobe mit den drei Fragen aus dem Salzburger Theater. Option 2 erzeugt die übrigen MP3s. Option 3 erstellt einen einzelnen Fall. Das Programm zeigt den Umfang an, bevor du den Auftrag mit JA bestätigst. Gib den Schlüssel erst bei der verdeckten Eingabe ein. Für die spätere Veröffentlichung kannst du den Ordner `public/audio` mit GitHub Desktop übernehmen.
+
+Für die folgenden Terminalbefehle brauchst du Git, Node.js ab 22 und ein ElevenLabs-Schlüssel mit Zugriff auf Text to Speech und die Stimme `x4B5EcWcjHf76b1XEVT1`. Ein neues lokales Terminal öffnen. Falls bereits ein aktueller Klon vorhanden ist, die ersten beiden Befehle überspringen und im Projektordner beginnen.
 
 ```sh
 git clone https://github.com/andischwaiger87-oss/crime.git
@@ -42,13 +50,13 @@ node scripts/audio.js --generate
 node scripts/audio.js --check
 ```
 
-Ein vollständiger Satz umfasst 227 Aufnahmen mit rund 62.100 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
+Ein vollständiger Satz umfasst 311 Aufnahmen mit rund 89.000 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
 
 Sobald die Prüfung null offene MP3s anzeigt, die Dateien mit dem Katalog gemeinsam veröffentlichen. Die Aufnahmen werden im öffentlichen Repository und auf der Website abspielbar. Die Nutzungsrechte für die Stimme und den Tarif vor der Veröffentlichung prüfen.
 
 ```sh
 git add public/audio
-git commit -m "Add German narration for Crime"
+git commit -m "Add German narration for Casewright"
 git push origin main
 ```
 
@@ -77,7 +85,7 @@ Alle Spielstände liegen im lokalen Browserspeicher je Website. Es gibt keine Ko
 
 ## Unabhängige Prüfung ohne Spoiler
 
-`node scripts/review.js` erstellt `Crime-Pruefauftrag.txt` für ein externes Modell. Die Datei enthält im hinteren Teil die Referenzlösungen. Direkt hochladen, wenn man selbst noch spielen will. Der Prüfauftrag verlangt ausdrücklich ein spoilerfreies Ergebnis.
+`node scripts/review.js` erstellt `Casewright-Pruefauftrag.txt` für ein externes Modell. Die Datei enthält im hinteren Teil die Referenzlösungen. Direkt hochladen, wenn man selbst noch spielen will. Der Prüfauftrag verlangt ausdrücklich ein spoilerfreies Ergebnis.
 
 ## Entwicklung
 
@@ -85,6 +93,8 @@ Mit `python3 -m http.server 8020 --directory public` lokal starten und [localhos
 
 - `public/cases.js` enthält Falltexte, Spuren mit prozentualen Bildkoordinaten, Fragen, richtige Antworten und Erklärungen.
 - `public/collection.js` ergänzt die Fälle 8 bis 11 mit ihren Figuren und Auflösungen.
+- `public/premieres.js` enthält die Fälle 12 bis 15 mit ihren Figuren und Auflösungen.
+- `public/viewer.js` stellt das Bildvollbild mit Touch-Gesten bereit.
 - `public/dossiers.js` enthält die Personen, Porträtpositionen und den Hergang.
 - `public/state.js` verwaltet Spielstände und Punkte.
 - `public/app.js` steuert Archiv, Ermittlung und Auswertung.

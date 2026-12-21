@@ -53,7 +53,7 @@ export const cases = [
  place:'Alpenexpress · Abteil 6', alt:'Leeres Zugabteil mit Geigenkasten, Koffer, Teetasse, Billets und Schaffnermütze.',
  clues:[
  [79,13,'Abteiluhr','Ein Prüfzettel der Bahn vermerkt konstante Abweichungen. Die Uhren im Musikwagen gehen sieben Minuten vor. Die Uhr des Schaffners geht drei Minuten nach. Die Uhr im Speisewagen stimmt. Abteil 6 liegt im Schlafwagen.'],
- [61,8,'Päckchen','Die Schnur ist ungeöffnet. Der Absender ist ein Geigenbauer in Innsbruck. Eine Durchleuchtung zeigt lediglich Bögen und Ersatzsaiten.'],
+ [61,8,'Päckchen','Die Schnur ist ungeöffnet. Der Absender ist ein Geigenbauer in Innsbruck. Eine Durchleuchtung zeigt lediglich Bögen und Ersatzsaiten. Unter dem Adressschild steckt eine Karte in Leos Handschrift. „Wenn du morgen sprichst, ist das dein letzter Auftritt.“ Der Poststempel ist von gestern.'],
  [52,60,'Abendblatt','Kern kündigt für morgen eine Enthüllung über schmutzige Geschäfte im Konzertbetrieb an. Noch nennt er keine Namen. Eine Tonnotiz vor dem Schlag hält die Worte des Gastes fest. „Wenn das morgen erscheint, ist meine Karriere vorbei.“'],
  [34,63,'Teetasse','Der Tee ist unauffällig. Die Kellnerin hat die Platzkarten der drei Gäste beim Abräumen unter die Untertasse gelegt. Die Namen fehlen, aber sie erinnert sich genau. Leo saß zwölf Nummern höher als Ruth. Ida hatte von den dreien die niedrigste Nummer.'],
  [16,69,'Lederkoffer','Der Befund liegt auf dem Koffer. Ein einziger Schlag gegen die Brust war tödlich. Zifferblatt und Gehäuse der Taschenuhr in Kerns Brusttasche wurden dabei von einem erhabenen, spiegelverkehrten Wappen mit drei Bergen geprägt.'],
@@ -97,9 +97,9 @@ export const cases = [
  place:'Oper am Ring · Garderobe', alt:'Garderobe mit Kostümen, Noten, goldener Schere, Maske und Requisitenkiste.',
  clues:[
  [20,65,'Federmaske','Eva legt die Maske ab. Ihre Aussage lautet „Pia hat die Seiten herausgeschnitten.“'],
- [12,46,'Rosenstrauß','Die Rosen sind für Eva bestimmt. Die Karte wünscht ihr alles Gute für die Premiere. Das rote Band wurde vor den Augen der Inspizientin schon am Vormittag durchtrennt.'],
+ [12,46,'Rosenstrauß','Die Rosen sind für Eva bestimmt. Am Griff der goldenen Schere klebt ein Stück vom roten Band des Straußes. Der Florist hat die Rosen vor der Generalprobe persönlich überreicht. Im Band fehlt ein schmaler Keil.'],
  [34,78,'Partitur','Auf dem letzten Blatt sind Druckspuren einer hastig verfassten Nachricht. Die Inspizientin bestätigt, dass die Person mit der Schere hier das Versteck notiert hat. Du entzifferst „4 – 1 – 3“.'],
- [43,61,'Parfüm','Der Flakon duftet nach Veilchen. Alle drei benutzen dasselbe Bühnenparfüm. Der Geruch an der Schere hilft dir deshalb nicht weiter.'],
+ [43,61,'Parfüm','Der Flakon duftet nach Veilchen. Alle drei benutzen dasselbe Bühnenparfüm. Unter dem Flakon steckt ein Foto vom Vormittag. Eva schneidet mit der goldenen Schere ein rotes Band entzwei. Im Hintergrund probt Pia aus der noch vollständigen Partitur.'],
  [43,27,'Kostümfundus','Auf einem Band ist der alte Bühnencode eingenäht. Jede Ziffer steht für den Anfangsbuchstaben des zugehörigen Requisits. 1 = Umhang, 2 = Geige, 3 = Trommel, 4 = Harfe, 5 = Orgel, 6 = Leiter, 7 = Engel.'],
  [30,49,'Porträt','Unter Pias Porträt steht ihre Aussage. „Ich habe die Seiten nicht herausgeschnitten.“'],
  [68,57,'Zylinder','Oskar holt seinen Hut ab. Seine Aussage lautet „Ich habe die Seiten nicht herausgeschnitten.“'],
@@ -119,11 +119,11 @@ export const cases = [
  place:'Stadtmuseum · Westsaal', alt:'Museumsraum mit leerer Glasvitrine, zwei Marmorstatuen, Gemälde und Transportwagen.',
  clues:[
  [51,49,'Vitrine','Die Karte unter dem Samtpolster gibt das Gewicht des Diamanten samt goldener Fassung mit genau 180 Gramm an. Die Fassung fehlt ebenfalls. Sie lässt sich nicht vom Stein lösen.'],
- [33,42,'Bogenfenster','Auf dem Sims glitzern blaue Splitter. Sie stammen von einer alten Fensterscheibe. Das Gitter davor ist fest verankert.'],
+ [33,42,'Bogenfenster','Auf dem Sims glitzern blaue Splitter. Dazwischen liegt ein abgerissenes Stück von Samis Protestplakat. Das Gitter am Fenster ist fest verankert.'],
  [31,85,'Schlüsselbund','Die Ausgabe ist auf den Anhängern vermerkt. Sami hat den Schlüssel für Rot. Ida betreut die Kiste mit dem kleinsten Gewicht vor dem Diebstahl. Luis ist für die übrige Kiste zuständig.'],
  [89,28,'Gemälde','Das Bild geht zusammen mit der roten Kiste zur Galerie. Auf dem Lieferschein steht auch, dass Blau zum Bahnhof fährt und der Wagen mit der gelben Kiste zum Hafen unterwegs ist.'],
  [88,65,'Transportwagen','Die geeichte Waage am Ausgang druckte die Gewichte nach dem Diebstahl aus. Blau wog 2.100 Gramm, Rot 2.000 Gramm und Gelb 1.980 Gramm.'],
- [68,36,'Marmorstatue','Auf dem Sockel der Statue entdeckst du eine Kerbe. Auf dem alten Katalogfoto sieht man dieselbe Bruchstelle. Der Schaden ist bereits seit Jahrzehnten bekannt.'],
+ [68,36,'Marmorstatue','Auf dem Sockel der Statue entdeckst du eine Kerbe. Auf dem alten Katalogfoto sieht man dieselbe Bruchstelle. Der Schaden ist bereits seit Jahrzehnten bekannt. Hinten auf dem Foto sieht man das Bogenfenster noch mit blauem Glas. Bei der Renovierung fand man Splitter genau dieses Glases auf dem Sims.'],
  [15,84,'Versandbuch','Vor dem Diebstahl wurden die fertig gepackten Kisten einzeln gewogen. Die rote wog 2.000 Gramm, die gelbe 1.800 Gramm und die blaue 2.100 Gramm.'],
  [11,10,'Überwachung','Die Kamera zeigt jede Kiste vom ersten Wiegen bis zum Tor. Nur die jeweils zuständige Person hat ihre Kiste geöffnet. Die Gesichter sind im Gegenlicht nicht erkennbar.']
  ],

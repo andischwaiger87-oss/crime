@@ -39,7 +39,7 @@ export const files={
   story:[
    'Kern wollte am nächsten Morgen offenlegen, dass Ruth Musiker für gute Kritiken zahlen ließ. Auch Ida fürchtete Ärger wegen der Abrechnungen. Sie verließ das Abteil aber nach Bahnhofszeit schon um 18.11 Uhr.',
    'Die Kellnerin liefert den Schlüssel zu den nummerierten Besuchen. Ida saß auf Platz 12, Ruth auf 21 und Leo zwölf Plätze höher auf 33. Um 18.13 Uhr trat also Ruth ein. Sie versuchte, Kern von der Veröffentlichung abzubringen. Der laufende Probenrekorder fing ihre letzten Worte vor dem Schlag ein. Um 18.15 Uhr traf sie Kern mit dem bronzenen Stempel an der Brust. Das Bergwappen prägte sich in seine Taschenuhr. Um 18.17 Uhr ging Ruth.',
-   'Leo kam erst um 18.19 Uhr und holte Hilfe. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
+   'Die Drohung in Leos Handschrift war echt. Doch er kam erst um 18.19 Uhr und holte Hilfe. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
   ]
  },
  villa:{
@@ -65,7 +65,7 @@ export const files={
   story:[
    'Mit dem neuen Finale verlor Oskar den Teil des Abends, der seinen Namen getragen hätte. Kurz vor dem ersten Auftritt nahm er die goldene Schere, schnitt die letzten Seiten heraus und legte sie in das Fach HUT. Ohne spielbares Finale hätte die Oper seine alte Fassung gebraucht.',
    'Oskar notierte das Fach im Bühnencode. Er nahm die Notiz mit, übersah aber den Durchdruck auf dem Blatt darunter. Die Zahlen führten über Harfe, Umhang und Trommel wieder zu den Noten.',
-   'Pia und Eva hätten beide von der Kürzung profitiert. Ihre Aussagen über Pia schließen einander aber aus. Damit ist die einzige wahre Aussage bereits vergeben und Oskars Leugnen muss falsch sein. Da er allein handelte, war Pia ehrlich und Eva lag mit ihrem Vorwurf daneben. Die Inspizientin öffnet das richtige Fach, der Vorhang kann aufgehen.'
+   'Der rote Faden stammte von Evas Rosen. Sie hatte die Schere schon vor der Generalprobe benutzt. Pia und Eva hätten beide von der Kürzung profitiert. Ihre Aussagen über Pia schließen einander aber aus. Damit ist die einzige wahre Aussage bereits vergeben und Oskars Leugnen muss falsch sein. Da er allein handelte, war Pia ehrlich und Eva lag mit ihrem Vorwurf daneben. Die Inspizientin öffnet das richtige Fach, der Vorhang kann aufgehen.'
   ]
  },
  museum:{
@@ -77,7 +77,7 @@ export const files={
   ending:'Ein Stein auf Reisen',
   story:[
    'Ein Sammler in Übersee bot Ida die Aussicht auf ein eigenes Atelier. Nachdem alle drei Kisten gewogen waren, nahm sie den Diamanten samt Fassung aus der Vitrine. Beim vermeintlichen Richten des Polsters schob sie ihn in ihre gelbe Kiste. Diese war für den Hafen bestimmt.',
-   'Luis hatte zwar die schwerste Fracht, doch seine blaue Kiste wog beide Male 2.100 Gramm. Auch Samis rote Kiste blieb unverändert. Nur Gelb wurde um genau 180 Gramm schwerer. Der Schlüsselzettel weist die anfangs leichteste Kiste Ida zu. Die Kamera schließt einen Tausch durch die anderen aus.',
+   'Luis hatte zwar die schwerste Fracht, doch seine blaue Kiste wog beide Male 2.100 Gramm. Samis Protestplakat am Fenster sah verdächtig aus. Die Splitter waren aber altes Fensterglas und seine rote Kiste blieb unverändert. Nur Gelb wurde um genau 180 Gramm schwerer. Der Schlüsselzettel weist die anfangs leichteste Kiste Ida zu. Die Kamera schließt einen Tausch durch die anderen aus.',
    'Am Tor öffnet ihr den Wagen zum Hafen. Unter dem Polster funkelt der Stein noch in seiner goldenen Fassung.'
   ]
  },
