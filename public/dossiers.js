@@ -1,0 +1,96 @@
+// Portrait index, name, role, background and testimony. The last two
+// strings in each file are shown only after a verdict has been submitted.
+export const files={
+ bakery:{
+  people:[
+   [0,'Mia','Rosas Nichte','Sie hat ihrer besten Freundin das erste Stück versprochen.','Ich habe nur die Erdbeeren ausgesucht. Fragt am Markt nach!'],
+   [1,'Ben','Lieferhelfer','Er soll für eine Hochzeit eine Torte abholen. Die beiden Bestellungen sehen fast gleich aus.','Ich habe heute nur den Brotkorb getragen. Da hatte die Uhr schon geschlagen.'],
+   [2,'Opa Theo','Bäcker im Ruhestand','Er hält nichts von der neuen Kuchentheke am sonnigen Fenster. Gestern ist dort schon ein Eis geschmolzen.','Bei dem Wetter muss man auf Sahne gut aufpassen.']
+  ],
+  ending:'Das Geheimnis der blauen Schleife',
+  story:[
+   'Kurz nach drei fiel die Sonne auf die Erdbeertorte. Theo wollte die Sahne retten. Im Kühlschrank war kein Platz mehr. Also hob er die Torte samt Pappscheibe in die rosa Schachtel und stellte sie auf den schattigen Stuhl. Dabei riss ein Stück vom blauen Stern ab.',
+   'Theo schrieb schnell ins Rezeptbuch, wo Rosa beim Backen immer nachsieht. Doch Rosa schaute um Viertel nach drei zuerst durchs Fenster und schlug Alarm. Zu diesem Zeitpunkt half Mia noch am Obststand. Ben war mit seinem Vater unterwegs. Keines der beiden Kinder konnte die Torte fortgetragen haben.',
+   'Als ihr den Deckel hebt, erkennt Rosa den eingerissenen Stern sofort. Theo kommt mit einem Sonnenschirm zurück, gerade rechtzeitig für das erste Stück.'
+  ]
+ },
+ light:{
+  people:[
+   [3,'Nele','Hafenmeisterin','Der Händler der grünen Tanne ist ihr Bruder. Eine Strafe könnte den Familienbetrieb ruinieren.','Ich habe den Kutter heute selbst im Dock gesehen. Er konnte unmöglich draußen sein.'],
+   [4,'Tom','Funkwart','Er hat hohe Spielschulden. Zeugen sahen ihn gestern mit einem Händler verhandeln.','Schaut auf den alten Dienstplan. Da steht mein Name an der Mole.'],
+   [5,'Jule','Bootsbauerin','Sie braucht dringend Ersatzteile aus Übersee. Der Zoll hat ihre letzte Lieferung beschlagnahmt.','Ich habe die Schicht getauscht. Die Aufsicht weiß Bescheid.']
+  ],
+  ending:'Sechs Minuten für die Tanne',
+  story:[
+   'Ein Händler suchte eine freie Einfahrt für seine unverzollten Waren. Tom ließ sich gegen die Hälfte des Gewinns darauf ein. Das Geld hätte seine Schulden getilgt. Vor der Schicht tauschte er mit Jule und übernahm den Turm.',
+   'Um 18 Uhr gab er sich als Besatzung der Möwe aus. Dass der Kutter im Dock lag, machte die Geschichte unglaubwürdig, doch die Retter durften kein Risiko eingehen. Zwei Minuten später fuhren sie zur Westklippe. Um 18.06 Uhr nutzte die grüne Tanne die Lücke im Osten.',
+   'Tom verwies auf den alten Plan. Der aufgezeichnete Puls verrät aber den Sender im Turm. Jule saß nach dem bestätigten Tausch allein an der Mole, Nele im Hafen. Beide hätten eine andere Kennung hinterlassen. Die Abmachung im Ölzeug erklärt, warum das falsche Signal ausgerechnet nach Westen führte.'
+  ]
+ },
+ train:{
+  people:[
+   [6,'Ida Winter','Agentin','Kern wollte ihren Vertrag kündigen. Er hatte verdächtige Posten in seinen Abrechnungen entdeckt.','Er war wütend. Aber als ich ging, wollte er gerade eine Probe aufnehmen.'],
+   [7,'Leo Brand','Geiger','Er verlor die Solopartie an Kern. Gerüchte über ein gekauftes Vorspiel könnten ihn endgültig aus dem Orchester drängen.','Als ich kam, saß er ganz still. Ich bin sofort auf den Gang und habe Hilfe gerufen.'],
+   [8,'Ruth Seidel','Kritikerin','Mehrere Musiker berichten, sie verlange Geld für gute Besprechungen. Kern hatte die Belege gesammelt.','Wir sprachen über die Zeitung. Er lebte, als ich ging.']
+  ],
+  ending:'Das Siegel der drei Berge',
+  story:[
+   'Kern wollte am nächsten Morgen offenlegen, dass Ruth Musiker für gute Kritiken zahlen ließ. Auch Ida fürchtete Ärger wegen der Abrechnungen. Sie verließ das Abteil aber nach Bahnhofszeit schon um 18.11 Uhr.',
+   'Um 18.13 Uhr trat Ruth ein. Sie versuchte, Kern von der Veröffentlichung abzubringen. Der laufende Probenrekorder fing ihre letzten Worte vor dem Schlag ein. Um 18.15 Uhr traf sie Kern mit dem bronzenen Stempel an der Brust. Das Bergwappen prägte sich in seine Taschenuhr. Um 18.17 Uhr ging Ruth.',
+   'Leo kam erst um 18.19 Uhr und holte Hilfe. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
+  ]
+ },
+ villa:{
+  people:[
+   [9,'Livia Falk','Nichte der Baronin','Sie betrachtet das Erbstück als ihr Eigentum. Beim Abendessen erfuhr sie, dass es versteigert werden soll.','Ich wollte meine Tante umstimmen. Als ich ging, war die Scheibe noch ganz.'],
+   [10,'Bruno Kern','Kunsthändler','Er hat einem Kunden genau dieses Collier angeboten, obwohl ihm die Baronin den Verkauf untersagte.','Ich war nur zum Telefonieren dort. Mein Bruder ist Juwelier.'],
+   [11,'Vera Lind','Gesellschafterin','Sie schuldet einem Geldgeber 4.000 Kronen. Morgen läuft die Frist ab. Auch sie kannte den Wert des Schmuckstücks.','Ich hörte Schritte auf der Terrasse. Bestimmt kam jemand aus dem Garten.']
+  ],
+  ending:'Die Spur, die niemand ging',
+  story:[
+   'Vor dem Ball versprach Vera einem Pfandhaus ein Collier, das ihr nicht gehörte. Sie brauchte bis zum nächsten Tag 4.000 Kronen. Als die Baronin nach der Präsentation das Etui zurückließ, bot sich Vera die Gelegenheit. Um 21.07 Uhr betrat sie den Westflügel.',
+   'Livia, die das Familienerbstück behalten wollte, ging um 21.08 Uhr. Zwei Minuten später hob Vera das Collier aus dem Etui. Die Druckplatte vermerkte 21.14 Uhr, weil ihre Zeit von der vorgehenden Standuhr kam. Vera schlug die Scheibe von innen ein und drückte nasse Gummisohlen auf den Boden, um einen Eindringling vorzutäuschen.',
+   'Um 21.12 Uhr war Vera fort. Bruno erschien erst eine Minute später. Sein Anruf bei einem Juwelier klingt verdächtig, aber das Etui war da schon leer. Die Scherben draußen und die Griffe an den Sohlen widerlegen Veras Geschichte vom Garten.'
+  ]
+ },
+ opera:{
+  people:[
+   [12,'Pia Bell','Sopranistin','Die letzte Arie liegt über ihrer sicheren Stimmlage. Sie bat zweimal um eine Kürzung.','Meine Aussage steht auf der Rückseite meines Porträts.'],
+   [13,'Oskar Rot','Regisseur','Das neue Finale ersetzt seine eigene Inszenierung. Bei einem Abbruch müsste das Haus auf seine alte Fassung zurückgreifen.','Meine Aussage liegt beim Zylinder.'],
+   [14,'Eva Dorn','Tänzerin','Im neuen Schluss fällt ihr großes Solo weg. Die Presse hat sich für heute angekündigt.','Meine Aussage findet ihr bei der Maske.']
+  ],
+  ending:'Eine Premiere mit falschem Schluss',
+  story:[
+   'Mit dem neuen Finale verlor Oskar den Teil des Abends, der seinen Namen getragen hätte. Kurz vor dem ersten Auftritt nahm er die goldene Schere, schnitt die letzten Seiten heraus und legte sie in das Fach HUT. Ohne spielbares Finale hätte die Oper seine alte Fassung gebraucht.',
+   'Oskar notierte das Fach im Bühnencode. Er nahm die Notiz mit, übersah aber den Durchdruck auf dem Blatt darunter. Die Zahlen führten über Harfe, Umhang und Trommel wieder zu den Noten.',
+   'Pia und Eva hätten beide von der Kürzung profitiert. Ihre Aussagen über Pia schließen einander aber aus. Damit ist die einzige wahre Aussage bereits vergeben und Oskars Leugnen muss falsch sein. Da er allein handelte, war Pia ehrlich und Eva lag mit ihrem Vorwurf daneben. Die Inspizientin öffnet das richtige Fach, der Vorhang kann aufgehen.'
+  ]
+ },
+ museum:{
+  people:[
+   [15,'Sami Noor','Kunststudent','Er will gegen den Verkauf des Steins protestieren. Gestern rief er dazu auf, das Stück verschwinden zu lassen.','In meiner Kiste sind nur Sachen für die Galerie.'],
+   [16,'Ida Blau','Restauratorin','Ein Sammler in Übersee hat ihr für den echten Stein genug Geld für ein eigenes Atelier geboten.','Meine Kiste war leicht. Ich musste unterwegs nur das Polster richten.'],
+   [17,'Luis Berger','Spediteur','Seine Firma braucht Geld. Er ist der Einzige, der den Lieferweg aller drei Wagen auswendig kennt.','Mein Paket war von Anfang an das schwerste. Wiegt es ruhig nach.']
+  ],
+  ending:'Ein Stein auf Reisen',
+  story:[
+   'Ein Sammler in Übersee bot Ida die Aussicht auf ein eigenes Atelier. Nachdem alle drei Kisten gewogen waren, nahm sie den Diamanten samt Fassung aus der Vitrine. Beim vermeintlichen Richten des Polsters schob sie ihn in ihre gelbe Kiste. Diese war für den Hafen bestimmt.',
+   'Luis hatte zwar die schwerste Fracht, doch seine blaue Kiste wog beide Male 2.100 Gramm. Auch Samis rote Kiste blieb unverändert. Nur Gelb wurde um genau 180 Gramm schwerer. Der Schlüsselzettel weist die anfangs leichteste Kiste Ida zu. Die Kamera schließt einen Tausch durch die anderen aus.',
+   'Am Tor öffnet ihr den Wagen zum Hafen. Unter dem Polster funkelt der Stein noch in seiner goldenen Fassung.'
+  ]
+ },
+ stars:{
+  people:[
+   [18,'Alma Stern','Direktorin','Der nächste Fund könnte die Schließung ihrer Sternwarte verhindern. Ihr Name steht auf dem Antrag für neue Fördergelder.','Ich war erst nach der Aufnahme der Galaxie an der Reihe.'],
+   [19,'Berta Yu','Doktorandin','Für ihre Bewerbung fehlt ihr eine eigene Entdeckung. Sie führte die Schlüsselliste.','Erik war zwei Schichten nach mir dran.'],
+   [20,'Ciro Vidal','Gastforscher','Sein Stipendium läuft aus. Die Prämie für den Fund würde ein weiteres Jahr Forschung bezahlen.','Ich löste die Person mit dem Sternhaufen ab.'],
+   [21,'Erik Frost','Assistent','Nach drei vergeblichen Jahren versprach er der Akademie einen Erfolg. Sonst verliert er seine Stelle.','Der Eintrag im Journal sollte genügen. Die Walze zeigt ohnehin eine andere Zeit.']
+  ],
+  ending:'Fünf Minuten nach zehn',
+  story:[
+   'Berta begann um 21 Uhr mit dem Sternhaufen. Um 22 Uhr übernahm Ciro. Fünf Minuten später musste er die Nachführung korrigieren. Die voreilende Messwalze schrieb diesen entscheidenden Ausschlag um 22.20 Uhr auf. Auf Ciros Platte war der Komet.',
+   'Erik übernahm um 23 Uhr und fotografierte die Spiralgalaxie. Alma schloss die Nacht um 0 Uhr mit dem Mond ab. Weil Erik seine Stelle gefährdet sah, änderte er im Journal die Zeit des Kometen auf 23 Uhr und meldete den Fund als eigenen an.',
+   'Auch ohne Namen im Journal ist die Zuordnung eindeutig. Die Galaxie folgt auf den Kometen. Nach dem Sternhaufen muss noch Ciros Schicht liegen, also scheidet Mitternacht für den Sternhaufen aus. Damit steht Ciro um 22 Uhr fest. Nur 21 und 23 Uhr erlauben noch den Abstand von zwei Stunden zwischen Berta und Erik. Alma bleibt Mitternacht. Der falsche Eintrag begünstigt allein Erik, die Entdeckung gehört Ciro.'
+  ]
+ }
+}
