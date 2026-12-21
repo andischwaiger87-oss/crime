@@ -84,7 +84,7 @@ try {
      for(const [j,value] of values.entries())await page.selectOption('select[name=q'+i+'][data-slot="'+j+'"]',value)
     }else await page.check('input[name=q'+i+'][value="'+q[2]+'"]')
    }
-   await click('form button')
+   await click('form > button.primary')
    assert.equal(await page.innerText('.summary strong'),(count===8?'8':'10')+' / 10')
    await checkWidth()
    await click('[data-act=reset]')

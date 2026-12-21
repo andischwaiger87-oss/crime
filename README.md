@@ -1,6 +1,6 @@
-# Tatspur
+# Crime
 
-Sieben eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem Gerät. Alle Illustrationen, Figuren und Texte wurden für dieses Spiel erstellt. Die Fotos der Spielvorlage sind nicht enthalten.
+Elf eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem Gerät. Alle Illustrationen, Figuren und Texte wurden für dieses Spiel erstellt. Die Fotos der Spielvorlage sind nicht enthalten.
 
 | Fall | Empfohlen ab | Schwierigkeit | Richtzeit |
 | --- | --- | --- | --- |
@@ -11,8 +11,48 @@ Sieben eigenständige Kriminalfälle für eine Person oder eine Gruppe an einem 
 | Die letzte Vorstellung | 12 | Schwer | 25 Min. |
 | Der blaue Diamant | 10 | Mittel | 15 Min. |
 | Die gestohlene Nacht | 14 | Experte | 35 Min. |
+| Die Königin aus Glas | 8 | Leicht | 10 Min. |
+| Post für die Aurora | 12 | Mittel | 20 Min. |
+| Schnee über Zimmer 13 | 14 | Schwer | 25 Min. |
+| Mord auf Sendung | 16 | Experte | 35 Min. |
 
-Die Empfehlungen beziehen sich auf Inhalt und Knobelaufwand. Der Alpenexpress behandelt einen Mord ohne grafische Gewaltdarstellung. Der Altersfilter zeigt alle Fälle, deren Mindestalter das ausgewählte Alter nicht übersteigt.
+Die Empfehlungen beziehen sich auf Inhalt und Knobelaufwand. Die beiden Fälle ab 16 behandeln jeweils einen Mord ohne grafische Gewaltdarstellung. Der Altersfilter zeigt alle Fälle, deren Mindestalter das ausgewählte Alter nicht übersteigt.
+
+## Vorlesen und Vollbild
+
+„Vollbild“ in einem Fall blendet das Hauptmenü aus und nutzt den Vollbildmodus, wenn der Browser ihn erlaubt. „Beenden“ führt zurück. Der Tonknopf im Kopfbereich regelt die Spieleffekte. „Anhören“ liest Spielregeln, Archiv, Akten, Personen, Spuren, Tipps, Fragen und Auflösungen. Wenn noch keine Aufnahme vorliegt, verwendet der Browser nach Möglichkeit seine eigene deutschsprachige Stimme. Die Anzeige nennt die Quelle.
+
+## Einmalige MP3-Erzeugung auf dem eigenen Rechner
+
+Voraussetzungen sind Git, Node.js ab 22 und ein ElevenLabs-Schlüssel mit Zugriff auf Text to Speech und die Stimme `x4B5EcWcjHf76b1XEVT1`. Ein neues lokales Terminal öffnen. Falls bereits ein aktueller Klon vorhanden ist, die ersten beiden Befehle überspringen und im Projektordner beginnen.
+
+```sh
+git clone https://github.com/andischwaiger87-oss/crime.git
+cd crime
+node scripts/audio.js
+node scripts/audio.js --generate garden-scene
+```
+
+Der erste Lauf ohne Parameter zeigt nur die Anzahl der fehlenden Dateien und die Textmenge an. Der zweite erzeugt eine kostenpflichtige Hörprobe. Nach der Bestätigung mit JA den Schlüssel verdeckt einfügen und Enter drücken. Hörprobe in `public/audio/garden-scene.mp3` prüfen. Das Skript benötigt keine npm-Pakete. Es speichert den Schlüssel weder auf der Festplatte noch im Git-Verlauf. Den Schlüssel nie in eine Datei, einen Befehl oder einen Chat schreiben.
+
+Für alle übrigen Aufnahmen anschließend im selben Verzeichnis ausführen.
+
+```sh
+node scripts/audio.js --generate
+node scripts/audio.js --check
+```
+
+Ein vollständiger Satz umfasst 227 Aufnahmen mit rund 62.100 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
+
+Sobald die Prüfung null offene MP3s anzeigt, die Dateien mit dem Katalog gemeinsam veröffentlichen. Die Aufnahmen werden im öffentlichen Repository und auf der Website abspielbar. Die Nutzungsrechte für die Stimme und den Tarif vor der Veröffentlichung prüfen.
+
+```sh
+git add public/audio
+git commit -m "Add German narration for Crime"
+git push origin main
+```
+
+Nach dem Deployment die Seite neu laden und „Anhören“ ausprobieren. Bei einer gespeicherten Aufnahme steht am Player „ElevenLabs“. Für die Wiedergabe wird kein API-Schlüssel benötigt. Der Schlüssel kann danach widerrufen werden. Bei künftigen Textänderungen vor dem Veröffentlichen erneut auf fehlende Aufnahmen prüfen.
 
 ## Cloudflare Pages
 
@@ -25,6 +65,8 @@ Das fertige Spiel liegt vollständig in `public/`. Die Bereitstellung benötigt 
 
 [Anleitung für statische HTML-Seiten bei Cloudflare](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/)
 
+Alternativ nutzt ein bestehendes Workers-Projekt namens `crime` den Befehl `npx wrangler deploy`. Die Konfiguration in `wrangler.jsonc` veröffentlicht ausschließlich `public/` als statische Website. Keine Zugangsdaten bei Cloudflare hinterlegen.
+
 ## Spielablauf
 
 Öffne eine Fallakte und vergleiche die Personen und ihre Aussagen. Acht nummerierte Spuren pro Tatort lassen sich über das Bild und über Karten öffnen. Die ersten sechs aufgedeckten Spuren sind frei. Die siebte und achte kosten je einen Punkt. Tipps und erneutes Lesen sind frei.
@@ -33,11 +75,16 @@ Für null, eine, zwei oder drei richtige Antworten gibt es 0, 4, 7 oder 10 Punkt
 
 Alle Spielstände liegen im lokalen Browserspeicher je Website. Es gibt keine Konten und keine Synchronisierung. Die Lösungen stehen wie die übrigen Spieldaten im öffentlich lesbaren Quellcode.
 
+## Unabhängige Prüfung ohne Spoiler
+
+`node scripts/review.js` erstellt `Crime-Pruefauftrag.txt` für ein externes Modell. Die Datei enthält im hinteren Teil die Referenzlösungen. Direkt hochladen, wenn man selbst noch spielen will. Der Prüfauftrag verlangt ausdrücklich ein spoilerfreies Ergebnis.
+
 ## Entwicklung
 
 Mit `python3 -m http.server 8020 --directory public` lokal starten und [localhost:8020](http://localhost:8020) öffnen. Die JavaScript-Module brauchen einen Webserver.
 
 - `public/cases.js` enthält Falltexte, Spuren mit prozentualen Bildkoordinaten, Fragen, richtige Antworten und Erklärungen.
+- `public/collection.js` ergänzt die Fälle 8 bis 11 mit ihren Figuren und Auflösungen.
 - `public/dossiers.js` enthält die Personen, Porträtpositionen und den Hergang.
 - `public/state.js` verwaltet Spielstände und Punkte.
 - `public/app.js` steuert Archiv, Ermittlung und Auswertung.
