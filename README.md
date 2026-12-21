@@ -50,7 +50,7 @@ node scripts/audio.js --generate
 node scripts/audio.js --check
 ```
 
-Ein vollständiger Satz umfasst 311 Aufnahmen mit rund 89.000 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
+Ein vollständiger Satz umfasst 311 Aufnahmen mit rund 90.000 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
 
 Sobald die Prüfung null offene MP3s anzeigt, die Dateien mit dem Katalog gemeinsam veröffentlichen. Die Aufnahmen werden im öffentlichen Repository und auf der Website abspielbar. Die Nutzungsrechte für die Stimme und den Tarif vor der Veröffentlichung prüfen.
 

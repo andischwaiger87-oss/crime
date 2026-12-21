@@ -56,8 +56,8 @@ async function prompt(label,secret=false){
  if(!process.stdin.isTTY)throw Error('Zur Eingabe bitte ein interaktives Terminal öffnen.')
  const output=secret?new Writable({write(chunk,encoding,next){next()}}):process.stdout
  const rl=createInterface({input:process.stdin,output,terminal:true,historySize:0})
- process.stdout.write(label)
- try{return (await rl.question('')).trim()}
+ if(secret)process.stdout.write(label)
+ try{return (await rl.question(secret?'':label)).trim()}
  finally{rl.close();if(secret)console.log()}
 }
 const sample='salzburg-questions'

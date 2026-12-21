@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import {strict as assert} from 'node:assert'
 import {mkdtemp,rm,writeFile} from 'node:fs/promises'
-import {scripts} from '../public/narration.js'
+import {scripts,spokenText} from '../public/narration.js'
 import {plan,generate} from '../scripts/audio.js'
 
 test('Narration covers every section without giving away timeline answers',()=>{
@@ -30,4 +30,19 @@ test('Local generator validates MP3, resumes and never puts credentials in manif
  assert.ok(!JSON.stringify(after.catalog).includes(key))
  await writeFile(initial.jobs[0].path,'bad')
  assert.equal((await batch()).jobs.length,1)
+})
+
+test('Speak German list markers without confusing dates, times, amounts or positions',()=>{
+ assert.equal(spokenText('1. A. 2. B.\n3. C.\n4. D.'),'Erstens. A. Zweitens. B.\nDrittens. C.\nViertens. D.')
+ assert.equal(spokenText('2. 3. 4.'),'Zweitens. Drittens. Viertens.')
+ const info='2. Mai. 3. Oktober. Um 18.02 Uhr. 1.080 Bilder. 2.100 Gramm. Zimmer 13.'
+ assert.equal(spokenText(info),info)
+ assert.equal(spokenText('Gehe zu Platz 3.'),'Gehe zu Platz drei.')
+ for(const [id,text] of Object.entries(scripts)){
+  assert.doesNotMatch(text,/\b(Spur|Frage) \d+\./)
+  assert.doesNotMatch(text,/(?<![\d.])\d\.(?!\d)/)
+  if(id.endsWith('-questions'))assert.match(text,/^Erstens\. .+ Zweitens\. .+ Drittens\. /)
+  if(id.endsWith('-map'))assert.match(text,/Erstens\. .+ Viertens\. .+ Achtens\. /)
+  if(id.endsWith('-quiz1'))assert.match(text,/^Zweitens\. /)
+ }
 })

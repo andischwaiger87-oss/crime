@@ -9,6 +9,13 @@ export const rules = [
  ['Wertung','Eine richtige Antwort bringt 4 Punkte, zwei bringen 7 und drei bringen 10. Für den siebten und achten Hinweis wird je ein Punkt abgezogen. Die Wertung fällt nie unter null. Fortschritt, Bestwerte und Notizen werden nur in diesem Browser gespeichert.']
 ]
 
+// Mark lists explicitly. A period in a time, weight or room number is not a list marker.
+const listWords=['Erstens','Zweitens','Drittens','Viertens','Fünftens','Sechstens','Siebtens','Achtens','Neuntens','Zehntens','Elftens','Zwölftens']
+function item(index,text){
+ if(!listWords[index])throw Error('Fehlendes Aufzählungswort für Nummer '+(index+1))
+ return listWords[index]+'. '+text
+}
+
 // One source for the generator and the optional device voice.
 // The timeline options contain the solution, so read only the unsorted items.
 export const scripts = {
@@ -20,16 +27,27 @@ for(const c of cases){
  const add=(part,text)=>{scripts[c.id+'-'+part]=text}
  add('scene',c.title+'. '+c.place+'. '+c.story)
  add('hint','Ein kleiner Tipp. '+c.hint)
- add('map',c.alt+' '+c.clues.map((a,i)=>'Spur '+(i+1)+'. '+a[2]+'.').join(' '))
+ add('map',c.alt+' '+c.clues.map((a,i)=>item(i,a[2]+'.')).join(' '))
  c.clues.forEach(([, ,name,p],i)=>add('clue'+i,name+'. '+p))
  d.people.forEach(([,name,role,p,quote],i)=>add('person'+i,name+', '+role+'. '+p+' „'+quote+'“'))
- add('questions',c.questions.map(([q],i)=>'Frage '+(i+1)+'. '+q).join(' '))
+ add('questions',c.questions.map(([q],i)=>item(i,q)).join(' '))
  c.questions.forEach(([q,options,,,timeline],i)=>{
   const choices=timeline
    ? 'Ordne die Schichten um 21, 22, 23 und 0 Uhr zu. '+(timeline.culprit?'Nenne außerdem die Person, die gefälscht hat. ':'')+timeline.items.join('. ')
    : options.join('. ')
-  add('quiz'+i,'Frage '+(i+1)+'. '+q+' '+choices+'.')
+  add('quiz'+i,item(i,q+' '+choices+'.'))
  })
  add('ending',d.ending+'. '+d.story.join(' '))
  add('answers',c.questions.map(([q,options,key,why])=>q+' '+options[key].replaceAll(' · ', ', ')+'. '+why).join(' '))
 }
+
+// Support numbered lists in authored text as well as the generated prompts.
+// Keep dates, clock times and thousands separators intact.
+const digits=['null','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun']
+export function spokenText(text){
+ return text
+  .replace(/(?:^|(?<=[.!?:][ \t]))([ \t]*)([1-9]\d?)\.(?=[ \t]+\S|$)(?![ \t]+(?:Januar|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b)/gm,
+    (match,indent,n)=>listWords[n-1]?indent+listWords[n-1]+'.':match)
+  .replace(/\b(Platz|Abteil|Beobachtungsraum|bis|und) (\d)\.(?=\s|$)/g,(_,label,n)=>label+' '+digits[n]+'.')
+}
+for(const id of Object.keys(scripts))scripts[id]=spokenText(scripts[id])
