@@ -28,20 +28,26 @@ Ein Tipp auf das Bild oder auf „Bildvollbild“ vergrößert den Tatort. Die N
 
 „Vollbild“ in einem Fall blendet das Hauptmenü aus und nutzt den Vollbildmodus, wenn der Browser ihn erlaubt. „Beenden“ führt zurück. Der Tonknopf im Kopfbereich regelt die Spieleffekte. „Anhören“ liest Spielregeln, Archiv, Akten, Personen, Spuren, Tipps, Fragen und Auflösungen. Wenn noch keine Aufnahme vorliegt, verwendet der Browser nach Möglichkeit seine eigene deutschsprachige Stimme. Die Anzeige nennt die Quelle.
 
+## Stand der Aufnahmen
+
+Die ersten acht Fälle bis einschließlich „Die Königin aus Glas“, die Spielregeln und das Archiv enthalten 164 geprüfte MP3s. Die Wiedergabe benötigt keinen ElevenLabs-Schlüssel. Für weitere Abschnitte nutzt das Spiel bis zum Ergänzen der Aufnahmen die Gerätestimme, sofern verfügbar.
+
+Zum Fortsetzen im gleichen Projektordner Option 2 wählen. Bei einem Rechnerwechsel den gesamten Ordner `public/audio` mitsamt `catalog.json` mitnehmen. Der Generator plant nur fehlende, beschädigte oder geänderte Aufnahmen ein.
+
 ## Einmalige MP3-Erzeugung auf dem eigenen Rechner
 
 Unter Windows genügt im entpackten Projekt ein Doppelklick auf `Casewright-Audio.cmd` mit installiertem [Node.js ab Version 22](https://nodejs.org/). Option 1 erstellt eine Hörprobe mit den drei Fragen aus dem Salzburger Theater. Option 2 erzeugt die übrigen MP3s. Option 3 erstellt einen einzelnen Fall. Das Programm zeigt den Umfang an, bevor du den Auftrag mit JA bestätigst. Gib den Schlüssel erst bei der verdeckten Eingabe ein. Für die spätere Veröffentlichung kannst du den Ordner `public/audio` mit GitHub Desktop übernehmen.
 
-Für die folgenden Terminalbefehle brauchst du Git, Node.js ab 22 und ein ElevenLabs-Schlüssel mit Zugriff auf Text to Speech und die Stimme `x4B5EcWcjHf76b1XEVT1`. Ein neues lokales Terminal öffnen. Falls bereits ein aktueller Klon vorhanden ist, die ersten beiden Befehle überspringen und im Projektordner beginnen.
+Für die folgenden Terminalbefehle brauchst du Git, Node.js ab 22 und einen ElevenLabs-Schlüssel mit Zugriff auf Text to Speech und die Stimme `x4B5EcWcjHf76b1XEVT1`. Ein neues lokales Terminal öffnen. Falls bereits ein aktueller Klon vorhanden ist, die ersten beiden Befehle überspringen und im Projektordner beginnen.
 
 ```sh
 git clone https://github.com/andischwaiger87-oss/crime.git
 cd crime
 node scripts/audio.js
-node scripts/audio.js --generate garden-scene
+node scripts/audio.js --generate salzburg-questions
 ```
 
-Der erste Lauf ohne Parameter zeigt nur die Anzahl der fehlenden Dateien und die Textmenge an. Der zweite erzeugt eine kostenpflichtige Hörprobe. Nach der Bestätigung mit JA den Schlüssel verdeckt einfügen und Enter drücken. Hörprobe in `public/audio/garden-scene.mp3` prüfen. Das Skript benötigt keine npm-Pakete. Es speichert den Schlüssel weder auf der Festplatte noch im Git-Verlauf. Den Schlüssel nie in eine Datei, einen Befehl oder einen Chat schreiben.
+Der erste Lauf ohne Parameter zeigt nur die Anzahl der fehlenden Dateien und die Textmenge an. Der zweite erzeugt eine kostenpflichtige Hörprobe, falls sie noch fehlt. Nach der Bestätigung mit JA den Schlüssel verdeckt einfügen und Enter drücken. Hörprobe in `public/audio/salzburg-questions.mp3` prüfen. Das Skript benötigt keine npm-Pakete. Es speichert den Schlüssel weder auf der Festplatte noch im Git-Verlauf. Den Schlüssel nie in eine Datei, einen Befehl oder einen Chat schreiben.
 
 Für alle übrigen Aufnahmen anschließend im selben Verzeichnis ausführen.
 
@@ -52,7 +58,7 @@ node scripts/audio.js --check
 
 Ein vollständiger Satz umfasst 311 Aufnahmen mit rund 90.000 Textzeichen. Je nach Tarif und Modell fallen dafür Credits an. Der Generator speichert nach jeder MP3 einen Prüfwert in `public/audio/catalog.json`. Bei Abbruch denselben Befehl wiederholen. Intakte Aufnahmen mit identischem Text, Modell, Format und Stimme werden übersprungen. Einzelne Fälle lassen sich etwa mit `node scripts/audio.js --generate radio` erzeugen. Das Skript verrät bei der Ausgabe keine Lösungen.
 
-Sobald die Prüfung null offene MP3s anzeigt, die Dateien mit dem Katalog gemeinsam veröffentlichen. Die Aufnahmen werden im öffentlichen Repository und auf der Website abspielbar. Die Nutzungsrechte für die Stimme und den Tarif vor der Veröffentlichung prüfen.
+Auch Teillieferungen sind möglich. Immer die fertigen Dateien und den dazugehörigen Katalog gemeinsam veröffentlichen. Die Aufnahmen werden im öffentlichen Repository und auf der Website abspielbar. Die Nutzungsrechte für die Stimme und den Tarif vor der Veröffentlichung prüfen.
 
 ```sh
 git add public/audio

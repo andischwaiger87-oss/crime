@@ -137,6 +137,43 @@ try {
   await page.close()
   console.log('Passed width',width)
  }
+ // Exercise actual MP3 decoding with a late catalog, then a deliberately absent track.
+ const media=await browser.newPage({viewport:{width:390,height:844},hasTouch:true})
+ media.setDefaultTimeout(10000)
+ media.on('pageerror',e=>errors.push(e.message))
+ let release
+ const hold=new Promise(resolve=>{release=resolve})
+ await media.route('**/audio/catalog.json',async route=>{
+  const response=await route.fetch()
+  const catalog=await response.json()
+  delete catalog['ship-scene']
+  await hold
+  await route.fulfill({response,json:catalog})
+ })
+ await media.addInitScript(()=>{
+  const NativeAudio=window.Audio
+  window.Audio=function(src){return window.recording=new NativeAudio(src)}
+  Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+    getVoices:()=>[],resume(){},pause(){},cancel(){},speak(msg){window.spoken=msg.text}
+  }})
+ })
+ await media.goto(url+'#fall/garden',{waitUntil:'domcontentloaded'})
+ const garden=media.locator('[data-track="garden-scene"]')
+ await garden.tap()
+ assert.equal(await garden.innerText(),'Abbrechen')
+ release()
+ await media.waitForFunction(()=>window.recording?.currentTime>0.1)
+ assert.equal(await media.innerText('.reading small'),'ElevenLabs')
+ assert.equal(await media.evaluate(()=>window.spoken),undefined)
+ await garden.tap()
+ assert.equal(await media.evaluate(()=>window.recording.paused),true)
+ await media.locator('.reading [data-act=stop]').tap()
+ await media.goto(url+'#fall/ship')
+ await media.locator('[data-track="ship-scene"]').tap()
+ await media.waitForFunction(()=>window.spoken?.includes('Aurora'))
+ assert.equal(await media.innerText('.reading small'),'Gerätestimme')
+ await media.close()
+ console.log('Passed real MP3 playback and simulated speech fallback')
  const phone=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
  phone.setDefaultTimeout(5000)
  phone.on('pageerror',e=>errors.push(e.message))

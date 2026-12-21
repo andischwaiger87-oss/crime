@@ -2,8 +2,13 @@ import {scripts} from './narration.js'
 import {icon} from './icons.js'
 
 let active
-let catalog={}
-fetch('audio/catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{catalog=data}).catch(()=>{})
+// Even the very first click should use the recording if the catalog is still loading.
+const controller=new AbortController()
+const timeout=setTimeout(()=>controller.abort(),6000)
+const catalogReady=fetch('audio/catalog.json',{cache:'no-cache',signal:controller.signal})
+ .then(r=>r.ok?r.json():{})
+ .catch(()=>({}))
+ .finally(()=>clearTimeout(timeout))
 const label=state=>({
  idle:['play','Anhören'],playing:['pause','Pause'],paused:['play','Fortsetzen'],loading:['close','Abbrechen']
 })[state]
@@ -58,7 +63,7 @@ function device(a){
  synth.resume()
  next()
 }
-export function listen(button){
+export async function listen(button){
  if(active?.button===button){
   const a=active
   if(a.state==='loading'){silence();return}
@@ -73,16 +78,23 @@ export function listen(button){
  silence()
  const id=button.dataset.track
  const a=active={id,button,source:'ElevenLabs'}
- if(!catalog[id]){device(a);return}
- const audio=a.audio=new Audio('audio/'+id+'.mp3?v='+catalog[id].sha256.slice(0,12))
  update(a,'loading','Wird geladen …')
+ const catalog=await catalogReady
+ if(active!==a)return
+ const version=catalog?.[id]?.sha256
+ if(!version){device(a);return}
+ const audio=a.audio=new Audio('audio/'+id+'.mp3?v='+version.slice(0,12))
  audio.onplaying=()=>update(a,'playing',a.source)
  audio.onended=()=>{if(active===a)silence()}
- audio.play().catch(()=>{
-  if(active!==a)return
+ const fallback=()=>{
+  if(active!==a||a.audio!==audio)return
   a.audio=null
+  audio.onplaying=audio.onended=audio.onerror=null
+  audio.pause()
   device(a)
- })
+ }
+ audio.onerror=fallback
+ audio.play().catch(fallback)
 }
 document.addEventListener('toggle',e=>{
  if(e.target.matches('details:not([open])')&&active&&e.target.contains(active.button))silence()

@@ -1,1 +1,658 @@
-{}
+{
+  "rules": {
+    "source": "218d66666e60943d87839afb0bf011360c7f375692d8c8bd1ea8c9bac1fe3515",
+    "sha256": "73af63aaea16f37e7b8f7e02702d087347ee963dc811199787ff2f3e8320afbf"
+  },
+  "archive": {
+    "source": "f1625a835a26c98b0c2186b2e92b6522a43c7ee2dd88a405d0e071c803d89bf3",
+    "sha256": "0a2766d97be4df1425a5d5cc38efe27091ffcafa44787c0f9ae070df0df9c25e"
+  },
+  "bakery-scene": {
+    "source": "31879a6a7c97bf1cc44ea7a9e7ba443c9e41f985564ab03366b46d6a3668009e",
+    "sha256": "b839ec7237cb05a4745a927e4c6aabc13407a9b9f03e89245b187ae03fd0e969"
+  },
+  "bakery-hint": {
+    "source": "f9bbab67a048d99514642a67a1ff1ce46359441fe6908450243622e81406df28",
+    "sha256": "fd720f66721a773853bbcbcf9f92daabaf9e1bc6ae2f44931b1fdb6cb86464ee"
+  },
+  "bakery-map": {
+    "source": "39352809f4b072e0a39ae8246ac116899026f49ea8a156d4daffa891f0d6d72e",
+    "sha256": "1be24725af8e47263124cfc956c6df68058c608d088d7eaf532679c519565896"
+  },
+  "bakery-clue0": {
+    "source": "9c5be7ab7e21194029f2fb464a64eae2c72d21bb63e463f9e1de43d55847b71c",
+    "sha256": "7901b030327b6158d89ea8417a2071640e64818f42d2ec359f6b580ab0aa291a"
+  },
+  "bakery-clue1": {
+    "source": "c09888c1e2190180d5dc092de6b1cdc956db1cecef2bfc1d32a27383d05a4f43",
+    "sha256": "75281a9740bc8cb1c059744a15ff7ae18d9042174ef7b95887229618a8b6315d"
+  },
+  "bakery-clue2": {
+    "source": "238e946882912fdb43e2d33bbb9a3c2c818efa8f73b5055acc2be23b477b63fa",
+    "sha256": "13234837a24b1410105ca331791e85567efd69cc3c11ba458c6f98e24414fe54"
+  },
+  "bakery-clue3": {
+    "source": "caa32414fae3165779de79429c9f6708f7d21348546755ee8c2a3b21aa560efb",
+    "sha256": "c0a36fb405e4cf71a0fbde30a15adca75f3ed685b16cd2ecaa44519ded067fe4"
+  },
+  "bakery-clue4": {
+    "source": "2288c6b68f58f18a0dbc154f5e44719b4a476e996f0b8a0fc91b28b0161fed36",
+    "sha256": "fd6239c652650c25617589951f2a41d76e6cc7b11825387571489d4d7897a104"
+  },
+  "bakery-clue5": {
+    "source": "89ef1f6b77c3df200a8c4675aa925f17f12750ee1899068add2fdfe222c4a08b",
+    "sha256": "79e5696d221005fecd9f836b8b9781dd4db6d75a128d283c0c997f0078ff57bd"
+  },
+  "bakery-clue6": {
+    "source": "75942a07e802154b94982d6dda423e388e83c5255c081e0f629bb4e2439f3918",
+    "sha256": "aef47586b1e07e5deef2d73340c9aff4ca5a4f85bcde0de24a6dbb8899bba56a"
+  },
+  "bakery-clue7": {
+    "source": "86943f832f8982e1038ff0073e35a2479777d6ec1899f6a49ae803a015d5e728",
+    "sha256": "eaf0d700f29fe891c232937aa3e3de31e521824d13e4909fa12a728f491a04c1"
+  },
+  "bakery-person0": {
+    "source": "0bd0977458c8c956b89699190f229a938c3a86f90fe7cb0ae1169aa6bfdbee2a",
+    "sha256": "d3fa946bce3a6af70c41e039ecd7b6708db61fb36cc302aaa6270405bd01812b"
+  },
+  "bakery-person1": {
+    "source": "53610f58c4d9089df550337b6075324b4eb244ccec67ac27fec38a39f2c6bb7f",
+    "sha256": "da44fb46bb040a8b2baba0dbd0149038602fe1d372cfd4875c483bb3019ead30"
+  },
+  "bakery-person2": {
+    "source": "1a5ae1faa133dc17a7209ffa32880bdbf50d78de9da333fe4604be049ad050e0",
+    "sha256": "1138d5599045601953e9d57360ff1fd603b1ebc7204af9b0e3cb146b6cb06cb7"
+  },
+  "bakery-questions": {
+    "source": "e4d71e399f040e04a662010579fca2dcd1c1a8a9222aec2fd3ee4953b74e9bbf",
+    "sha256": "9664973229fc9cdc0b7febc2c172d2198a9fbf0e7ed92f68b220e48d9899a2b7"
+  },
+  "bakery-quiz0": {
+    "source": "9abaf3592c04edd175172608e6c55f3153db1b453db68e877b1f3f60155e9f8e",
+    "sha256": "49cc1e181e75cfe0304827b6d731d1e90133fe1d6c218f09fdf02dd4e0ff9ff4"
+  },
+  "bakery-quiz1": {
+    "source": "fa57ba1b0f898e76e05b2def63e60e809287af3d2c714e579d9df5706919b76f",
+    "sha256": "d527295482d5e9a0dce3b7debf1a44d018bc887c3b80d0331548d037ca8812c3"
+  },
+  "bakery-quiz2": {
+    "source": "0f7fcbc3a7da083e1284082287d3aaab3ba89598b3f75b970a3b45947c9b63e4",
+    "sha256": "9b48438005e6891adcee1753050060bc5a3cf5990be5f1b6a776b108192d63f6"
+  },
+  "bakery-ending": {
+    "source": "f6215b61d0cf39ce2ffcb1ac4269c79f951819f07e12da286c80a03a8307b33c",
+    "sha256": "0640b5ce3f6ba75623bebe1b88d47ac996f6ab1d23ddd6caed243235aae4ae81"
+  },
+  "bakery-answers": {
+    "source": "18b134c484fddb52cb9004a328eb6ab030f3b49ac601097575508a432b0a18b6",
+    "sha256": "c6ec812879250efa72e421cdfa175a0219e735848c86c301ca3bbb068aaf6ce9"
+  },
+  "light-scene": {
+    "source": "22e8db5bfa8b53918e9e65c06b28ccdc2161604af0666975599a2d78a8c222d1",
+    "sha256": "f6da74ac879fff329747c12eddebf749fb5c9f0181cd56f4e54d10e140072b5f"
+  },
+  "light-hint": {
+    "source": "be2e3ace2d918bc0c5fd1bb3c3aff6f6cba9c988050f07b10cce6ce30b89c28d",
+    "sha256": "a59d3046390e674431738352a8b889864b3269f261f43790c45c780ba764cc6e"
+  },
+  "light-map": {
+    "source": "97e9c2f44b7e032444d0ec92b0951c964d3ecc86cfdaa76d620138cee94e6dfb",
+    "sha256": "4da42bf44fd0861c121e9d0c63fdb904faa254fb98b72505d2c455bc1cbc242a"
+  },
+  "light-clue0": {
+    "source": "4045c01314b6db83dca98c07ce48d5da4522d8cf676c53a4342aaa538d5e2cfe",
+    "sha256": "f2808424eed917b8303e4e7a656d22baf331bb0c66dbb27f5f16325eee355cff"
+  },
+  "light-clue1": {
+    "source": "93f155a3e8cd4d47a3e5bedcfca70d94ed97447980d2035d2c536deef41708d3",
+    "sha256": "6a48fea8e524530a4d658fd3feda0d830aab235f2da60baf0169bbce284df160"
+  },
+  "light-clue2": {
+    "source": "c53024d14f16f6a1657ef54d525e04a4cc7abf151984a543533ce96a59f85964",
+    "sha256": "d25bc7c886c1528a14024b03c85133f07ffe1cc9f2930092bbacc760de9769a3"
+  },
+  "light-clue3": {
+    "source": "111956b212b14ea7a96f4a96bc968de11e33df95ab670b11bedb00469d736119",
+    "sha256": "58c81f8455791cfc8b35163bd1035510d6784fda108c3a9825837903ba6c3eb5"
+  },
+  "light-clue4": {
+    "source": "59c5b07c2d43d865e504ff54a944f0eb2a9d4c9317c30d1501dde47a20add86a",
+    "sha256": "838c8c6b89c4bb735c42434094acbfa01ec7595ab2fdd57df5a7a004c6fc7507"
+  },
+  "light-clue5": {
+    "source": "ee07dd33ce9b30be0831d9e19b211b2131b3a71f070476e2eefd4dc5186eedfc",
+    "sha256": "66d5e80c133f5071a14a0712aacaf5c4d8cbefd67177d8f3ce2c145b900d8bc0"
+  },
+  "light-clue6": {
+    "source": "573fc027fc8ca74e5d331743c37d76511070f00a3c98a07875177fac43cd02d3",
+    "sha256": "b5b9e5cedf7fe65fcfe640d65c5ba6c8c084243820bf2f4cf12c191e1b7ce4a7"
+  },
+  "light-clue7": {
+    "source": "5dddd57f45680e650beace03ffffba30cc0e8d279e74fbd54940a4501439f2de",
+    "sha256": "fe262a96ef48678f1bf687e932ac1f0f9b71fa3446e33c0728c118754a4cb95d"
+  },
+  "light-person0": {
+    "source": "518fb99bfb52f307ae1be075d9d298210dc4b4e2a629fd0d5605a31078f536c7",
+    "sha256": "5cdc0b777f6a8eb7ce3049b56d8a0db349d5cec13b1bbd3d57c3dcd4ef1f0073"
+  },
+  "light-person1": {
+    "source": "7701a2e737fda5fb9dad7db7fc8cbfcbad750c654599ee8e6434cbc14d7711ab",
+    "sha256": "7c0a77d1485830077f5a043413ca8bc982618dbcd9e5abc2550e66c23f697c5b"
+  },
+  "light-person2": {
+    "source": "6bd1fb49a5496d699e7c1bf9f32e7ea65e02612bd3d42c0b3754631e35724bd0",
+    "sha256": "5206f9924dec07c1441750a382fa0c1f46c7e4eb6650f9ea21fb2a030f68950a"
+  },
+  "light-questions": {
+    "source": "79dd4f78ab0b6020ad093e570f6563f634935d2d0cf435d5d09d674d4699c858",
+    "sha256": "9ab28acf551e1634cc2a960a18bdca8f9ef447c015830e6b33f1c451dcdbc0d0"
+  },
+  "light-quiz0": {
+    "source": "0db2f461e17b9662317b04147cf72887370edb1556607821432c37a0fed46f11",
+    "sha256": "f054e065a12112c89fde200943a281b45d5897e4b3d32d2231ec1efa3d709626"
+  },
+  "light-quiz1": {
+    "source": "67e41f7529603d8b096971f1dd707c72236024ae1654b4b796c14f9e7e66609d",
+    "sha256": "35183da4e39d60032ff7c83a3c0b931b1f142a2f1e9d899ae1a981c7f923c8d3"
+  },
+  "light-quiz2": {
+    "source": "8e0e99ebd051646489732850c4436017cdf19352cf066c96462c4f51877ed43c",
+    "sha256": "962ddf4c245aae5a29d169e765d1523500d1d341011ae02104488acc223e1ad2"
+  },
+  "light-ending": {
+    "source": "8dc85018b93c1135cff11479535c203f2a0b9bca1c8b718f154f7d09987ee7c8",
+    "sha256": "385e5d2a4225e2ee32ff3213f272ee4eba3493fa060cfca8cc8c64f93a30a0eb"
+  },
+  "light-answers": {
+    "source": "2a649713c0296eaf9369e5c92e6e45c1487769b73710494cd71ea0e9e495ffad",
+    "sha256": "0e9a69640ef3949ae48389468a4bfa978b7448f646ac5a39ee9773416deaab0f"
+  },
+  "train-scene": {
+    "source": "a3f1a3b5bf8c94c23eeed9548156e2e84ad2c46283d578246006a8a60abb06c8",
+    "sha256": "cb97c4a4071ee0a8962fcbb179111e447f23d922d93c39d2c6de9915beb84634"
+  },
+  "train-hint": {
+    "source": "fc42db4dbed951e4851a9acaafc41c27a9d147b8ae9bb4b269d6f9014b55f52b",
+    "sha256": "f721a9853f5350985e7603f12f79778917824c04673335247f9a8a12a5806d60"
+  },
+  "train-map": {
+    "source": "ab9814357ea9378e50e96c82e249f33528043e7a7864cf40e4172778d494e562",
+    "sha256": "8c86460dbfab2810b4555f6c8fe4d8643937c97fb9283876361d29e22a4763fc"
+  },
+  "train-clue0": {
+    "source": "ef664bff9402c4fa39c74a09664606fea09b7c6f45dc717fd7e728990f508fe0",
+    "sha256": "c6b97d6f335383393ed410ae8d09880468a411348edd311a52f0dd691b7395c1"
+  },
+  "train-clue1": {
+    "source": "1d96ab41ef5539e1b422e3a54e55a72f6339c4585102c4be5abd0af898283cbf",
+    "sha256": "2edfb712e85d45bf070ba84192c72dc8d5ddf7fc7ade76011d9a4b733a63bd60"
+  },
+  "train-clue2": {
+    "source": "183dc068c682acfc4d105b2f77d206f26b6bf205f661f5147bce287829716971",
+    "sha256": "3c072997232bd068687d13ff09136c9decb75753d3b816d9ea68dfa3166b4087"
+  },
+  "train-clue3": {
+    "source": "c119d7ca9c4702f08aa491945ca923f715c9dfeb32465f668128608109dbcca0",
+    "sha256": "d34bacb9a799a9a3c30a9303c305179aa59d55ba7b6d7693b92d11576547f349"
+  },
+  "train-clue4": {
+    "source": "34c50af87f5e2d7376a269736057c26d003ab6d5b171e0c5cceb5a6a23cc1c50",
+    "sha256": "2add2b5853cb4b896c7a4b4962628858c794353aab6b455fe21b1bbd7645eec0"
+  },
+  "train-clue5": {
+    "source": "00e2c74f62ea20b1c9456add23aa853c0b0e971bf75000a639fdac4a07119a3c",
+    "sha256": "353ba4e74258917961673b1b3b544fc40bfb64f5a1712e5205d80d783c166993"
+  },
+  "train-clue6": {
+    "source": "f1a07409e66fe14ebd2ab111f4727defae0f36710bba2c1ae12ce1a7b0df4c30",
+    "sha256": "5980899dce6f9e87d4b3f76b350d6562fd95e216e28ec40ab620b70996c287a4"
+  },
+  "train-clue7": {
+    "source": "d8d37143949aaba68aeb97b23c34cd65c32b41671acc12c2e5acbfd00542cff8",
+    "sha256": "a4361060b6f3ea6cae7fd6952d9da5ecd601e14e6d9c283f1b57e7a0a327cba1"
+  },
+  "train-person0": {
+    "source": "23e1956663c2543736248222f3f6e380eed5a676383ca6090460292f67151bde",
+    "sha256": "02b078ac1ea2417fe948da37e6f83646c612820acc501f711399313f05c29a3b"
+  },
+  "train-person1": {
+    "source": "0103d7392e01535b99b4d84ce143055ff3142a6aebcef77c0685f6601a8f19b7",
+    "sha256": "f2f4d7ae5a897fd92191e833a14269e17bf4c6e926344a7e526614ff325d48d5"
+  },
+  "train-person2": {
+    "source": "9f220c3f3c3ba233a495f53b6f360f5d981180382c589e7283f04765e431430e",
+    "sha256": "bb3678539b92c89775c49d6f5714f545c0631a33c1f6fa85ac9fcdbd0d95b915"
+  },
+  "train-questions": {
+    "source": "3c5af1f738db90952792c6729371d46c092492da8e4544928f0ef65009104938",
+    "sha256": "951cd5b61888aeed1721efb966444eedc73a8ca1d3f31de9bb80e727efc7e290"
+  },
+  "train-quiz0": {
+    "source": "8bfbed09117e8ad402dcaefcd0b453c443e561575151b3f8ce5a726ae3a6b80e",
+    "sha256": "8d0172bcfbca356bcd9930222a82515d943bebf85a1943e65ee3678d29a8bde0"
+  },
+  "train-quiz1": {
+    "source": "c6a4bf33b2ef438d2dbf39e68009891eb301d8133a27141285fdfc8ee0573062",
+    "sha256": "f7cde3524a580addd7dd9df4f3c5d6dd458ee612b026cab439a2f5075cca90dc"
+  },
+  "train-quiz2": {
+    "source": "ec1133a03ecb0b31c84ffff5503776e681e7afe54787880894ae90ff5a11abbd",
+    "sha256": "dd354e90c606862fddd260f4fad0ff6505f9da71c0fe7daa2362467ade7a3b14"
+  },
+  "train-ending": {
+    "source": "14efd792a1648ff774aa1eb8ba99d33367fd84542a8962e4948e337703c83f3a",
+    "sha256": "3475241ae3e137d58c36942b37804879815e397353ea40fcb38ddb51ce119711"
+  },
+  "train-answers": {
+    "source": "21ee4777e562e5eecf0b96a4c482353da87522ec2c544b58fa513dfa3014a59f",
+    "sha256": "ec784b3455c8745d05a163438a4c4bd21cd5d33b47980f125ce76dc45294a557"
+  },
+  "villa-scene": {
+    "source": "660f3021eb8568b526a9203668a5c214a87d6cf15b641f4ebbd55f235943ba04",
+    "sha256": "bf54217b3117b8a60222f0d5653986cdd1cd44650509fb0769ac3dcbc696990a"
+  },
+  "villa-hint": {
+    "source": "6db10c69cceaf8e4a035fb832fa7b690a5ffa9fdbafd9707069bf7cf5015964e",
+    "sha256": "699da052492f98369d75268fe63a7288af588b09fc47b4396d89ae6b4823ce49"
+  },
+  "villa-map": {
+    "source": "e0b852ce4db30e52f46696a7bdd657a96d984a745de74f6060a63f29953e9bdc",
+    "sha256": "12216ab541eabfa3749dd04cecb6fa13cd53eaf28b54a4de7b2899c990e06181"
+  },
+  "villa-clue0": {
+    "source": "7de4d6e08bbbd3f912bdfa878c7a20dd84683ab299175f466112ca72cad6c694",
+    "sha256": "f328f5e3004e1dcf9c4aa1a339089b217d7ca5be7ec705240211d9842c4f3b7f"
+  },
+  "villa-clue1": {
+    "source": "4d56f3303a7fb173ad4a4fdcd7e8e59673df65d6ab24e179896f2cf571edee67",
+    "sha256": "5a99a9148f05256636b26daa48ac121ea448dbcc344e4a47d56b76a347b40a4b"
+  },
+  "villa-clue2": {
+    "source": "8a375787d623635eb587a369d396bbdfafff45c6ae73bc364f4e47a7a83614bb",
+    "sha256": "c080128d2e452f0614c4bdca69dc620f48ecb73947bc491771b48cde2bbc2cdd"
+  },
+  "villa-clue3": {
+    "source": "3621e63f519d2c9cec5977491cc53fcc97efe218ce23319b15a6944fefc713e9",
+    "sha256": "45b8a77e615ee3077b0b040f54791d7d951b56a49281250e4f04df5b68d2cf5b"
+  },
+  "villa-clue4": {
+    "source": "4d144c98268071ea1dd48fe0921c4781fcd369f2dff1d9acae745aa6dea19dd6",
+    "sha256": "952d6da73e255395abf987fa014c63be069dce695686aba39ef65423f2234923"
+  },
+  "villa-clue5": {
+    "source": "e54de89b25be1d6de761e60b43508d4494037d683fb91b3049b59978a7ed6496",
+    "sha256": "439f8ce19805b2d9653be63529dcf3e04e00993b4d36de63ffd19739c24910f5"
+  },
+  "villa-clue6": {
+    "source": "4795c94ccafac58785a4161aa509bd7cdca2ce5e25741f1f3e10ba2fb27881bd",
+    "sha256": "62dcab5ea872840d53fdcb900d1726f859986bbd3b59dbad943492ffb99239b6"
+  },
+  "villa-clue7": {
+    "source": "13be868e2cbd34ebe3ea978f669e32e088891108fa08f1b9f268483bdac88f4e",
+    "sha256": "e8c7361597303885fc09433dfafb5002621ce3c3ac118fd7870e7efca632ff53"
+  },
+  "villa-person0": {
+    "source": "056ef537b0160d3fae201d37b0d96859f1b0ecff0bf261344aaf4c7c6f7dbf50",
+    "sha256": "f0213d1caa8eea2307a218c0dc394521e505b3e55c2d0ee0b5aa691c5f5ed528"
+  },
+  "villa-person1": {
+    "source": "b9816b543cb0c2a7feafcc596c57bcdcec65e1b7be6efc7b451ad8d7df9a2152",
+    "sha256": "b72f7e6e12ffe80b3400a3b25fcab88d690e6169ef87db304df0735d1497e523"
+  },
+  "villa-person2": {
+    "source": "1af599d38dae571316288e5b43108a81d245c361c2936466c85ec0a61216e993",
+    "sha256": "b994b3bd180565933f9bbef6dd1874478abfd9accc159d9bacd369f40430b019"
+  },
+  "villa-questions": {
+    "source": "c764510d4c72743ab7c412d6b66015f357e49a6a847326f65d630766fab622ae",
+    "sha256": "504a194f7d9e17af42c95be2caa9713d04ca3bbafb3a5b43a2d4a9cb32bbcec3"
+  },
+  "villa-quiz0": {
+    "source": "9f6b85ee9e626553ba6f7e25cd61c9b3bb425cd9554ab23139c66303f17c9411",
+    "sha256": "4812acd02fb3c0dd944df3406bc0b2e4a5bae8e6addc4b980bd6152c96b43554"
+  },
+  "villa-quiz1": {
+    "source": "e1a79130d9e80d87006f6a401e4e5cef97bf29f89b5ffe9f0f3d241e8937137b",
+    "sha256": "c2d84c36ec3022b71337e0f4a14dab05838d3e515c881e01fc1ea92cec5f7d9b"
+  },
+  "villa-quiz2": {
+    "source": "819591c14da2fa5db5b9c9da677317bec20ac389565aea2c9538173636f54dbb",
+    "sha256": "1022cc62eba8358dbe8a439a4a0adf35a31d05a88835cc3fccc95edeef88161d"
+  },
+  "villa-ending": {
+    "source": "0bd7b24a7186a75f8e629b736f5f4043d50bceb7b5286310c0534cf44458ec13",
+    "sha256": "dc17e5c2827609e839ca0565634055cbe6cba6403f90230de7841ad91a88d82e"
+  },
+  "villa-answers": {
+    "source": "00b713d84c1d5467002af47819cd6369f18ff4ef821b08289330d8286ef8d9c7",
+    "sha256": "d7c44afc7205f1730cf6382e5474fc6dd2cd4baa23afec48c8ff45f196fe55fa"
+  },
+  "opera-scene": {
+    "source": "a8ca4de9fa645fffd499677ea5976e6f7fe6269ec896c97b6bf9fc3009f2117c",
+    "sha256": "0ffb3d700384a9e4ad3e4ae82926c36254ea84a1b94c1bf10a16e6bd0dde2b58"
+  },
+  "opera-hint": {
+    "source": "b6d1d94dbc1a37444664501367037257e5f57ffca0fdeecbcbefb5255516a221",
+    "sha256": "fd755244f271cd6e8918dca47acf052cf86b1fb90dfd4a6d4fb8d3d43a2defb7"
+  },
+  "opera-map": {
+    "source": "75e00dce7bd82c352f0dab5ed3360d8d91ef69a9c7cb3d68e4070181e73af54d",
+    "sha256": "338b08d99b43a9faf47876d7105bef26bac2a9d16e819b3eae8d5a59e0979495"
+  },
+  "opera-clue0": {
+    "source": "79272c4e0d47a12c387d3a0b71ed76595ca7c7543556e1af176d4de1a9ae5246",
+    "sha256": "136c393ab88eae3d5e23df255f8e533953968807fe4069812c6a307025b6daa2"
+  },
+  "opera-clue1": {
+    "source": "63acc2861b2b2b0960eede0cfe36c3a7aa6ff506b16c8044805174fb9e92eb29",
+    "sha256": "16975aa5cd805ef67b1c888d5fd613e1fed6e02a973ae0c7ca1923289c8b4c72"
+  },
+  "opera-clue2": {
+    "source": "45b0a017c1887adcd33484f0f52e574ae7b830280cb6a29fc79c95de86cde3f4",
+    "sha256": "b6909d5d8ebade1b0cf7e01e385d6f88fbfa41d7f4b914137cb810a6ed05fe60"
+  },
+  "opera-clue3": {
+    "source": "060af4f8ab07bf9ad8dd651857908f7e50d11042c427e017605750b22f61cdd9",
+    "sha256": "395f6897c79ea657f24eca1054821e99f7d3cd7da227e35ab67986c9b83f42cd"
+  },
+  "opera-clue4": {
+    "source": "85cbde96e704c6337670f4c5104d14e0388134247c3200d7627aeaa20782f286",
+    "sha256": "e31590865b27cfdfde38765e33e7d0672ab923dd4fb102a078850137d59c9e91"
+  },
+  "opera-clue5": {
+    "source": "5a23adec02e2ddebb7f61d4fcbbaaf3b3eeadb4bcaf08861736bc2898d24e9c3",
+    "sha256": "da8ebd13cfeb4d87de3be0588f3571016f627ce684d4d9787734b7eda5dc9a87"
+  },
+  "opera-clue6": {
+    "source": "91537f5d88870c9f01e083c41c6d6d0e397a546a5390e9fa0795ea549a85dce0",
+    "sha256": "dda1cf3a25d1621e8269801f3fd51549e57c2bc8b742eb8b9c59b16e01f26185"
+  },
+  "opera-clue7": {
+    "source": "fd3b572fb083ee685157f111d5e8d92bfbebfdac9cda64a299a60a318ecef91b",
+    "sha256": "59b4b4743e6ea591907d2856d2eaf484319196bcc433e01f1cbe4777456abc9a"
+  },
+  "opera-person0": {
+    "source": "ecbc808093eecd5ec6645c7baefdae756556688c0e8ecbec97e5ab14257915c6",
+    "sha256": "1f47b82fcae6e944abed221bf93951eb84ba2c1304d8926fd34d70dad4557fd2"
+  },
+  "opera-person1": {
+    "source": "b797082a898c09bb8f3aac7bbfaa6d9d9bb2a1e803d0c597520b49c35feba47e",
+    "sha256": "39711a5dbb6683232681248c2f45b0d97005f1f7e7edd99d25415359b8b50107"
+  },
+  "opera-person2": {
+    "source": "d810d398901aeb6e7bf22b5dffb2a2396172eb75a81bd288d8e0b0e490a89a28",
+    "sha256": "b99fc05f75b07346b21bc6fa50de9426bbda33526c6bdb3f5337f3f26e350bda"
+  },
+  "opera-questions": {
+    "source": "c4930bcce7787b5c005a71ea37dabb59dde3c4a6d1db71e709befb6ee6637afb",
+    "sha256": "6db8e87626887747c60a58eaaea9c50a6b64a4a7fad7f73e06838b4dedf5a480"
+  },
+  "opera-quiz0": {
+    "source": "3f818ee2da0333c7f13567d8b7ce70d514660e6b0131239f2c4e951526bf9c58",
+    "sha256": "d37c75f36d13868fe42fe0b3dafa1049f8530e901cf193cbbaad1b6d3996ee49"
+  },
+  "opera-quiz1": {
+    "source": "ae7c4f664a9f21fb01e531f2948003f2712f62ab7779248720ca820ae65af81c",
+    "sha256": "2057f6c4d0a9eb45f5205c91c5c2bb8c40df3616c4d1e07d4e0a795731c41d44"
+  },
+  "opera-quiz2": {
+    "source": "666330e7665d8a005081c1e89bcadca899e88103e1be650509a3b2e4375017e1",
+    "sha256": "cb4cb0dc677f110661227b710d57ad64c413384b63f81836b5f7f04fd13494d4"
+  },
+  "opera-ending": {
+    "source": "8658670cf382f07abeaf69adc77ebdc64ed0d396c48a9a338873a5dc2af74deb",
+    "sha256": "34db6f034ced6d1d5d1123d1db7e370245f5d39fd05c8843260b5d6bdaf9781c"
+  },
+  "opera-answers": {
+    "source": "acb4709a91179090d3f5f6f46c814679afea4e0c089e28c93b2d3e38a4a56d5d",
+    "sha256": "864e5b6707a19550b408705577c8ad555a646ef845b082a5d6f19f1f1cd250a8"
+  },
+  "museum-scene": {
+    "source": "9a74b80c134db2fe73b6926a98ac345e88ec054cf51d7af3b01d7196ded8d157",
+    "sha256": "f00981a54cb34a4bc974f9ede04090999b38037ad76f6b9236a2f5f7230fad96"
+  },
+  "museum-hint": {
+    "source": "baad95406e47f6acd73659b70df4e6aa6f014e2e8d9be371eac905fff7146f4d",
+    "sha256": "7f5bd7ca9828f4b9e9ed315f614bd4ad472484ea8cd9f88989fd82bd9dee1c26"
+  },
+  "museum-map": {
+    "source": "69d81418f1cb857aff28845a4f9ab0f1c943df22494bc5bef288ecebc08abcce",
+    "sha256": "bb9011d4e03544f324733371d51d897361a9881d0dc4a6c80b69e15d5709bdd1"
+  },
+  "museum-clue0": {
+    "source": "9e7c61a9e0cc0d83cdcbaff2e231aee34b1218ace57d2570e2c3eac7b9d4bea6",
+    "sha256": "03a8860a9d0e4a7dacb73c60df409f9bdbdb3df023c346913a9a17da452e43d1"
+  },
+  "museum-clue1": {
+    "source": "c06b983122b185053aefc29320a04871e5e54eadf74282460b2719a5b9bb18dc",
+    "sha256": "5a1c802ffb8eb4e4c0e5e704359295df2df4eb2c654fad43d0d33f5553fc94fc"
+  },
+  "museum-clue2": {
+    "source": "374862827f7bfc67d65efe0e66bace8ca11c695472cb1c1ec4edba9215c9dd28",
+    "sha256": "6880ce03a25710818dfe781388c12dfd4651ecd75a472a53a2b09483fd36654c"
+  },
+  "museum-clue3": {
+    "source": "d8eefd732d8151a73faf1a603971df0c608a39fc41421eac8a30171b9053ef6e",
+    "sha256": "ad452a8ae4934afb97d75d50d073579383381f3ef7e26886d759215a1867933a"
+  },
+  "museum-clue4": {
+    "source": "2306833e4a948732e00a59d3e5b1a79a8a3e7da0e825bf4ee7e1e71db7bdcaf8",
+    "sha256": "5238ccaf33737313d3f6c2410a5c28ec4716ff45f10c6ad39e7ecad69b27639e"
+  },
+  "museum-clue5": {
+    "source": "3e1e518be45edd6f393c6446d5aa9e518f7c637e75dce7e935beb90f70ccc249",
+    "sha256": "f6ecde4aa106d5128714440b6cce4f1a55d19a486bd38a0bd9e360ac2a5e15ed"
+  },
+  "museum-clue6": {
+    "source": "5f5a708ed60165cb5f09a7b161804fcb8d466ed701908358ddf50ea1aeb98cfc",
+    "sha256": "631966db8dbb29d938fd1c4816b5dd3748b4e7b07645cec17afc0dcc27b143a5"
+  },
+  "museum-clue7": {
+    "source": "565f75b2768be347168ae43484884377f50cc53824220dc066cbee81cde1bb53",
+    "sha256": "b3a33bb08fa61413c2f34132080bb1a02f2232e957ecbb41cfcf9a35a65ccf00"
+  },
+  "museum-person0": {
+    "source": "5dfb12a18a9fb92b21e9469c1a34ecaabdd941861dfb0d9b6f84e0f192d479c3",
+    "sha256": "174df3c6cab1e2cda7f9f2a01900ef29f31f106dfc2f37034056bd72d3eb7df7"
+  },
+  "museum-person1": {
+    "source": "68161de38869b63755901645eb787db8247b7d620ff32a01090d38d020ceb737",
+    "sha256": "bf7afb55959e6e3b27f729c59dc74451d0fbe213d5eab0e0f6d83b5b993c603a"
+  },
+  "museum-person2": {
+    "source": "ed86ae76af77c9f2653de07b24d27adb507a0e04ecd50e97d9285b8336658e94",
+    "sha256": "0bff506c89a42d2cb297f17ec6957bf34da376d2de4d140b122ce9cfa7cde541"
+  },
+  "museum-questions": {
+    "source": "e0b3f6e7aa52ea3079dd26d44059f165e1c4ae89c9a46f5532f89ff63af59f29",
+    "sha256": "47f901cc8a9d94093f0eabeab64c629f513d63b8584bb245b90249c5c2cae833"
+  },
+  "museum-quiz0": {
+    "source": "a1002a57cea81ea05fa4582e4455b240c11aa5d1295b95f3edc9296f6eb647e7",
+    "sha256": "c4842de3301c205d05ec3c0c2b91248c01ff4c338ab754183af440893f457546"
+  },
+  "museum-quiz1": {
+    "source": "615e75c327966afaa6f026abe31ba0c0d6b28f7f44e517ff0dfa98d926cd143f",
+    "sha256": "f352d9c3b7818bf41afc49aa7a29583e0401834435afcc868a32653d0630c5e9"
+  },
+  "museum-quiz2": {
+    "source": "5ce534da63b97da040a0cbb2760375a96c09b94dd1833f35719b9bde797474e1",
+    "sha256": "b4a61cc7de8f9580773a814b3799429f78dd0d09c814b21cfcdd000eb28cfb7b"
+  },
+  "museum-ending": {
+    "source": "31a0a330c7f009e858b1fba2b0afe3c0cbe1c8a10d1ec0ca3cb6e8a9de830827",
+    "sha256": "24b13256926fdf89bcc44e325e8afdb302337a8792ff881fa6555010a583038a"
+  },
+  "museum-answers": {
+    "source": "18cd8b73a4b18ced88c923d7385d404da8d427e474d24ff41a551335bc9d73c3",
+    "sha256": "c647202c2500ae3816856adf3597d53eaee7d846a868eb2ff9369ed4fe2a59e4"
+  },
+  "stars-scene": {
+    "source": "5d3d68caa40b300af9510dc2a68b5c74d24715bf67519de28888e900cdb409a1",
+    "sha256": "5fe0b4db4e9e265b8b652c81d9a3d6675d7edf2c2b1d49d629d17952da37708f"
+  },
+  "stars-hint": {
+    "source": "8073fa611dd9c18e68115dfa188dfb232b226c71163fc45a642950408259e0fd",
+    "sha256": "1e626bced37c1a1281d27353cb8d8b0ffd7273acf1e2b7ee6280350aa9badc9a"
+  },
+  "stars-map": {
+    "source": "25e92e7011a78df544beabbab53b3d237bfc2d028b4b98f8e8efe0cc5fab44be",
+    "sha256": "071974f483793456714096b7e5ce29b2dc34c1ae434f976dcf513977ee2f20d8"
+  },
+  "stars-clue0": {
+    "source": "b580a25d7caa773aa5d7c3f4d2e4504bc3057922367548c80814dc31b771a214",
+    "sha256": "48c94053c416410ddc8fe91fc45854acd8e6332f5f8f974bfc99bee84f6b8582"
+  },
+  "stars-clue1": {
+    "source": "469d16309eed197fbe8c1b0a117a96bc2c292d9dc4ff9582b0a82f16eae9f051",
+    "sha256": "14ab55ed22a70fc183a8776e8dcdeb7dc0cfdf6e1d50a20b10fca771b1751de8"
+  },
+  "stars-clue2": {
+    "source": "97735012a92fbc456b32675bee18b2ac8dd8f3cfafb3fc41d279867cd823aac8",
+    "sha256": "65213e374255324f71c71bb6fd62ed9769e115e1706d070d113d763731a0cb67"
+  },
+  "stars-clue3": {
+    "source": "668429689fe2061ce11c7f900fe3b9dfe8ac46879e0acb9a9f8412fec4d41065",
+    "sha256": "f55e54a6765443ac70587bd9dc335afdbf70ebfa7e754b9b992ac85a9e1f4ad0"
+  },
+  "stars-clue4": {
+    "source": "8608f8d7e16548af03217d52fbd4f5a8a61f2f38a0bf5837ca5389a26f1113cf",
+    "sha256": "7b6e074a617ce3349420fba3280fc90b0618ae6779dc6c82234643aca8632127"
+  },
+  "stars-clue5": {
+    "source": "986abbf1a47f7a4fc890b4c03dcbddcdf1197ec2fac85884dc74db559a379e70",
+    "sha256": "52a2f755a750f8be2156ba770563592179e4c8bee807e081e4e951496b6261b4"
+  },
+  "stars-clue6": {
+    "source": "6c08a92c90e211a33fd7ba39ca4ffa532099aef8b76655954f60fdee4f61acc6",
+    "sha256": "63d11d1fe93fe842a940e3263a68295e13881d9c3acd59118cd40eaf26f4e82a"
+  },
+  "stars-clue7": {
+    "source": "f189b58da1d3d890b7e76d87358bb6976b8dfbc05213f682e5cefed330fc0bd8",
+    "sha256": "470ff15fb57b5c4ba58dce37521783138d068986ad30a1fa3060472cc6edf973"
+  },
+  "stars-person0": {
+    "source": "7a0b1f17538bcb8db91b71b48e6425db9e172c777f86613158ba4a50c3d91adc",
+    "sha256": "f6e88dd18937a879a70f9e6f605f22c8af6db5a03df79d310f74d9944a9b5aef"
+  },
+  "stars-person1": {
+    "source": "fe84c3de6abbd6c6c655c9582a0c5ec45a4e67de0fe1c295e06d0797d1c9b056",
+    "sha256": "1c61caa7679893b6b3201e291fd4d0441234a092a24593d82f9786804a77581e"
+  },
+  "stars-person2": {
+    "source": "aec0fc8cf467b925ac6a089957567b3ecb396fce246a6193b1024fafd6df4d65",
+    "sha256": "ec9de105729a6140e75f4f2ce8f08f1070d23f00df11aeabc1b19065bb45c239"
+  },
+  "stars-person3": {
+    "source": "c47a59ce6371a5a7b005df6d4af287b2058e47e4bee0430849019ce3fb93acfb",
+    "sha256": "4bceb5ba472026adcd88277b1c19fb2e2310f8c8b10631e86c2e835cf5d1d9ce"
+  },
+  "stars-questions": {
+    "source": "ac3b7a896e8c562b5fe2c0bed5f2c5dc536a12901fbc19053df98c6bceed516e",
+    "sha256": "cbcd6454ce30526f7f6e29ea878cfb19925d5ff7eede05c64e9ea41ded8936f2"
+  },
+  "stars-quiz0": {
+    "source": "0cb7d3ecfda9d67946e28c879012e7a33e3d5aea1e8267e3e014bc5c97e3f36c",
+    "sha256": "f2eb173433fc5e98d633c2714eed261c35e0b0d34839e7c2a749cdb4c98014c4"
+  },
+  "stars-quiz1": {
+    "source": "2f6f5ef8e822e68f6aa3eef208167b9e7a5b1588d0b6c7f96106a7e83ecb4a9c",
+    "sha256": "7dfc98988e211965f554e8f3f8045164b6d5b3d90d910fc81a63be9a5a6ce088"
+  },
+  "stars-quiz2": {
+    "source": "5392b52525b7a1f2ade93876d9c83bdef5f8575c2682d273172fff9c6eff544f",
+    "sha256": "491ab4696b5c484cf47760473d50e1fe454866eb9e97eb03045dd9c12c26ce11"
+  },
+  "stars-ending": {
+    "source": "d3c97b0b211513eefacfcfe6eeebceaf432fd2ecfe83078c36b160b513760689",
+    "sha256": "cb866bd7e78174e9a3559ed31a58a32ec8bc4d0a4530f534605f7b3ac2c0af59"
+  },
+  "stars-answers": {
+    "source": "39e382d909ff3e993a7336eb1a52793dc6de6db9ad7fd2dcd4876bac02ae8369",
+    "sha256": "586a2b27bcba3208d993bbb64bd62ada77483bd083ea0f73c904483a6352370f"
+  },
+  "garden-scene": {
+    "source": "bc2c39412c647a1e2c29995ee8cafa5545ffc763717289a6cff73aa2e7246c1f",
+    "sha256": "26df38efe74467b4a9e429b5a658d6c3a1d779941ef36763fa2f33bc79d0a4d4"
+  },
+  "garden-hint": {
+    "source": "c88102285dacf585d523eed84a26e84820b4c5bee6976e84886332d50d527e10",
+    "sha256": "4214cf2b31f068f7eab89b0d4cf898c09d2bc5060b0cfb2cce6e28d4b41140aa"
+  },
+  "garden-map": {
+    "source": "f0dca806010cd38472c605aa73abda2bdee873cdffcae3f99f7b2a58b5a74094",
+    "sha256": "f58c8be1d43455a22fef0863cf201d9d885df00334553e6d6409c02b63d81e63"
+  },
+  "garden-clue0": {
+    "source": "4cfe72f5fb3af06100b020e14c376af47a25078a0827f9726ba724f1b092982a",
+    "sha256": "2a0bf9e42d5a03d0896d9c8f4350583d6382216aa20dcd4ccf7b05d4d98f608d"
+  },
+  "garden-clue1": {
+    "source": "9d0b7c8010d52fc0bf76089099c0721ce50948b8b3ba2407dcefcbebc293d9ac",
+    "sha256": "e3128369c7b77e72e9a07b3c4c1993c12e1c10c25a30ca0b89f904ae4cc04508"
+  },
+  "garden-clue2": {
+    "source": "878967cac301ac2f2f1ce89d6410a0e9ae531dce3fbf4d86b86e480acdc65bbe",
+    "sha256": "b5436d8a4961b7f34ec74d39878dbf4fbcc66e67f47038b1141ff9be4afaa47a"
+  },
+  "garden-clue3": {
+    "source": "82d56d77336ef8f3fa9e3d6ff348184f6623bee61f33b6e8ac1a62ec80abf2a1",
+    "sha256": "4ef147a04ba6d4c033771e4a32aa7b87949bc502b42a4a56ac3d14934375f5da"
+  },
+  "garden-clue4": {
+    "source": "c50ea7fd9051e4368d930b6809bb7c02eef63ca8125667ecfe667eee4226e0a1",
+    "sha256": "2324e447a8fba69cd4b956bdc0d428b13ec87f634bff7437b0072b9fabe2b954"
+  },
+  "garden-clue5": {
+    "source": "6ae3c5dd1a3c14ceac414224122c996c210989a57f9695e101556d0aba2f2e08",
+    "sha256": "56fd0c3a0d1d4ab075481ab03dbe71d04bcd8099c2cb4b0924ab019dc2f1b49e"
+  },
+  "garden-clue6": {
+    "source": "d406790bebee0717e82ce6b5846ff1f998f348dbf93517f109eb6e9d00f0d564",
+    "sha256": "1798c1a9cccc853674f34e2e3518ca02cb7b1fe8ed1e5b0b08dbe3be81399968"
+  },
+  "garden-clue7": {
+    "source": "990166c7a2ac5b8e30a87128ace50403fc7d6932ad4a6bb6465e3164d63a2ecb",
+    "sha256": "3a489c2e6920202ba427cf10adfa0aaeca68a589e09abce3d4172a1c6d680867"
+  },
+  "garden-person0": {
+    "source": "f61ab0b053458952370d7289221d0f36c3157152b757638f7ae7436fc95007d1",
+    "sha256": "2c7ec2a9ce42b7796c776e3fec17740c25de7143b1d289553808b466f5dd3edc"
+  },
+  "garden-person1": {
+    "source": "68192b737b9ac6b22acd637c6422e0ecc22135c469cd351d1f01951a6f21a2f8",
+    "sha256": "20d2159d0156d2fe8e5edfafbeda6658a67df30015705a80af92bfc35054f579"
+  },
+  "garden-person2": {
+    "source": "3a362bac0bec5d9f20d3198a8e4e9d4e600b3729413db806451078af7452fb81",
+    "sha256": "920870e72ed4a787d9b0daa85a8b3b4dc0f0ca85d352f574f61bfd8e7ea8a67f"
+  },
+  "garden-person3": {
+    "source": "395bf4ddb07c4a8dcfeddedc4774a8b71c6826bd95871f8e670f94b81c470fb1",
+    "sha256": "05fa1237a442ecaef850a68dfbe20cc344afc46ec279866ddc9b3e810aacb6cc"
+  },
+  "garden-questions": {
+    "source": "520330e0b38639397f13689df2d374f4d283741d5c693b5b5c23d67e4bda8d53",
+    "sha256": "377e35e51fd9fa397053985b8bec6d0cc61bd0dd4c6e49838c6e5bc543839c1f"
+  },
+  "garden-quiz0": {
+    "source": "bb208f36ac80b98b46ee38879ce4ae85223adfb91991a2d7fb851b4e4f19200b",
+    "sha256": "3a258a7b2f042cc939da6f295f49ca6a29e8ba68ea91bc39151e12400d0f3b53"
+  },
+  "garden-quiz1": {
+    "source": "990d28d16073d67bbac37cf04106818f5f63abecd34ee3b0425a354780a7bf20",
+    "sha256": "e7a11adbf968c441d3f0d7f651ca24d3b00f23cd7312f636d067088633a1ada8"
+  },
+  "garden-quiz2": {
+    "source": "037d03a932e1dc58d9ef3d47326a4d25be79c31782cfa4707003caaf45cef83d",
+    "sha256": "f38779f9d8b31cc474ab1f35fd2591f597da30dcdeb4862a23a1dbc97f2d077d"
+  },
+  "garden-ending": {
+    "source": "39a9e1104d9ea04dbbddfd4961ff4d03e7c82f7184f81d6a377c648b8b15f600",
+    "sha256": "e40df4afb3162cfbe64a2d459c84342077c3e99f35651a2b5babf7292468be23"
+  },
+  "garden-answers": {
+    "source": "98e64c3be059aacccfb367b0ccc72bc46c3a1c783152ccc6a6f01dcd1d997afe",
+    "sha256": "1dfbfa5d3b4fe312cd8d8051bb6a96bbde29354ebc0c1d5a4001635edfd751f0"
+  }
+}

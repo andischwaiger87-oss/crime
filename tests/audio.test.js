@@ -46,3 +46,15 @@ test('Speak German list markers without confusing dates, times, amounts or posit
   if(id.endsWith('-quiz1'))assert.match(text,/^Zweitens\. /)
  }
 })
+
+test('Published recordings match their text and catalog without requiring a complete set',async()=>{
+ const {jobs,catalog}=await plan()
+ const pending=new Set(jobs.map(j=>j.id))
+ for(const id of Object.keys(catalog)){
+  assert.ok(Object.hasOwn(scripts,id),'Unknown track '+id)
+  assert.ok(!pending.has(id),'Missing, damaged or outdated recording '+id)
+ }
+ const included=['rules','archive',...Object.keys(scripts).filter(id=>/^(bakery|light|train|villa|opera|museum|stars|garden)-/.test(id))]
+ for(const id of included)assert.ok(catalog[id],'Missing recording '+id)
+ assert.equal(included.length,164)
+})
