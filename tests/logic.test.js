@@ -27,7 +27,12 @@ test('All answer counts and clue deductions',()=>{
  for(const c of cases)for(let right=0;right<=3;right++)for(let n=0;n<=8;n++){
   const g=fresh()
   g.seen=Array.from({length:n},(_,i)=>i)
-  g.answers=c.questions.map(([,options,key],i)=>i<right?key:(key+1)%options.length)
+  g.answers=c.questions.map(([,options,key,,timeline],i)=>{
+    if(!timeline)return i<right?key:(key+1)%options.length
+    if(i>=right)return []
+    const [names,order]=options[key].split(' – ')
+    return order?[...order.split(' · '),names]:names.split(' · ')
+  })
   assert.equal(score(c,g).points,Math.max(0,[0,4,7,10][right]-Math.max(0,n-6)))
  }
 })
@@ -45,7 +50,10 @@ test('Lighthouse: sender and swap',()=>{
 })
 test('Train and villa: convert to the witness clock before comparing intervals',()=>{
  const matching=(t,windows)=>windows.filter(([,a,b])=>t>=a&&t<b).map(([name])=>name)
- assert.deepEqual(matching(22-7-3,[['Ruth',10,14],['Ida',3,8],['Leo',16,23]]),[answer('train',1)])
+ const seats=permutations([12,21,33]).filter(([ida,ruth,leo])=>ida===12&&leo===ruth+12)
+ assert.deepEqual(seats,[[12,21,33]])
+ const visitors=Object.fromEntries(seats[0].map((n,i)=>[n,['Ida','Ruth','Leo'][i]]))
+ assert.deepEqual(matching(22-7-3,[[visitors[21],10,14],[visitors[12],3,8],[visitors[33],16,23]]),[answer('train',1)])
  assert.deepEqual(matching(14-4,[['Vera',7,12],['Livia',3,8],['Bruno',13,18]]),[answer('villa',0)])
 })
 test('Opera: exactly one truthful witness and one culprit',()=>{

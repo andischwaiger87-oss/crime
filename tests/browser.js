@@ -42,11 +42,11 @@ try {
   await click('.faces')
   await click('details:first-child summary')
   await checkWidth()
-  await click('[data-act=notes]')
+  await click('.crumbs [data-act=notes]')
   await page.fill('textarea','Eine Notiz')
   await page.keyboard.press('Escape')
   await page.reload()
-  await click('[data-act=notes]')
+  await click('.crumbs [data-act=notes]')
   assert.equal(await page.inputValue('textarea'),'Eine Notiz')
   await page.keyboard.press('Escape')
   for(const c of width===390?cases:cases.filter(c=>c.id==='villa')){
@@ -62,8 +62,14 @@ try {
    await click('.clues button:first-child')
    await click('dialog .secondary')
    assert.equal(await page.locator('.seen').count(),count)
-   await click('[data-act=solve]')
-   for(const [i,q] of c.questions.entries())await page.check('input[name=q'+i+'][value="'+q[2]+'"]')
+   await click('aside [data-act=solve]')
+   for(const [i,q] of c.questions.entries()){
+    if(q[4]){
+     const [first,rest]=q[1][q[2]].split(' – ')
+     const values=rest?[...rest.split(' · '),first]:first.split(' · ')
+     for(const [j,value] of values.entries())await page.selectOption('select[name=q'+i+'][data-slot="'+j+'"]',value)
+    }else await page.check('input[name=q'+i+'][value="'+q[2]+'"]')
+   }
    await click('form button')
    assert.equal(await page.innerText('.summary strong'),(count===8?'8':'10')+' / 10')
    await checkWidth()

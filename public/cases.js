@@ -54,16 +54,16 @@ export const cases = [
  [79,13,'Abteiluhr','Ein Prüfzettel der Bahn vermerkt konstante Abweichungen. Die Uhren im Musikwagen gehen sieben Minuten vor. Die Uhr des Schaffners geht drei Minuten nach. Die Uhr im Speisewagen stimmt. Abteil 6 liegt im Schlafwagen.'],
  [61,8,'Päckchen','Die Schnur ist ungeöffnet. Der Absender ist ein Geigenbauer in Innsbruck. Eine Durchleuchtung zeigt lediglich Bögen und Ersatzsaiten.'],
  [52,60,'Abendblatt','Kern kündigt für morgen eine Enthüllung über schmutzige Geschäfte im Konzertbetrieb an. Noch nennt er keine Namen. Eine Tonnotiz vor dem Schlag hält die Worte des Gastes fest. „Wenn das morgen erscheint, ist meine Karriere vorbei.“'],
- [34,63,'Teetasse','Der Tee ist kalt, der Bodensatz besteht aus schwarzen Teeblättern und Zucker. Die Untersuchung findet keinerlei Fremdstoffe.'],
+ [34,63,'Teetasse','Der Tee ist unauffällig. Die Kellnerin hat die Platzkarten der drei Gäste beim Abräumen unter die Untertasse gelegt. Die Namen fehlen, aber sie erinnert sich genau. Leo saß zwölf Nummern höher als Ruth. Ida hatte von den dreien die niedrigste Nummer.'],
  [16,69,'Lederkoffer','Der Befund liegt auf dem Koffer. Ein einziger Schlag gegen die Brust war tödlich. Zifferblatt und Gehäuse der Taschenuhr in Kerns Brusttasche wurden dabei von einem erhabenen, spiegelverkehrten Wappen mit drei Bergen geprägt.'],
  [43,69,'Fahrkarten','Eine Inventarliste steckt zwischen den Billets. In Reichweite waren drei schwere Gegenstände. Der Briefbeschwerer hat einen glatten Boden, der Pokal trägt einen Stern. Nur der bronzene Siegelstempel hat ein erhabenes, spiegelverkehrtes Bergwappen.'],
  [74,85,'Geigenkasten','Ein Probenrekorder im Kasten lief durch. Auf der ungeschnittenen Aufnahme ist ein Schlag zu hören. Kerns Taschenuhr zerbricht dabei. Das Gerät datiert den Schlag auf 18.22 Uhr nach der Uhr des Musikwagens, mit der der Rekorder synchron läuft.'],
- [71,52,'Schaffnermütze','Der Schaffner hat die Tür ohne Unterbrechung beobachtet und alle Besuche nach seiner eigenen Uhr notiert. Ida von 18.03 bis 18.08 Uhr, Ruth von 18.10 bis 18.14 Uhr, Leo von 18.16 bis 18.23 Uhr.']
+ [71,52,'Schaffnermütze','Der Schaffner hat die Tür ohne Unterbrechung beobachtet und alle Besuche nach seiner eigenen Uhr notiert. Er notierte die Platznummern der Gäste. Platz 12 von 18.03 bis 18.08 Uhr, Platz 21 von 18.10 bis 18.14 Uhr, Platz 33 von 18.16 bis 18.23 Uhr.']
  ],
- hint:'Ziehe zuerst den Vorlauf des Rekorders ab. Welche Zeit zeigte dann die nachgehende Uhr des Schaffners?',
+ hint:'Ziehe zuerst den Vorlauf des Rekorders ab. Welche Zeit zeigte dann die nachgehende Uhr des Schaffners? Die Kellnerin kann bei der Zuordnung der Plätze helfen.',
  questions:[
  ['Wann erfolgte der Schlag nach Bahnhofszeit?',['18.12 Uhr','18.15 Uhr','18.29 Uhr'],1,'Der Rekorder lief wie der Musikwagen sieben Minuten voraus. 18.22 Uhr minus sieben Minuten ergibt 18.15 Uhr.'],
- ['Wer war in diesem Moment bei Kern?',['Leo','Ida','Ruth'],2,'Um 18.15 Uhr zeigte die Uhr des Schaffners 18.12 Uhr. Nur Ruth war dann im Abteil. Kern wollte ihre Bestechlichkeit aufdecken.'],
+ ['Wer war in diesem Moment bei Kern?',['Leo','Ida','Ruth'],2,'Um 18.15 Uhr zeigte die Uhr des Schaffners 18.12 Uhr. Dann war Platz 21 im Abteil. Ida hatte die niedrigste Nummer 12. Leo saß zwölf Nummern über Ruth, also auf 33 und Ruth auf 21. Kern wollte ihre Bestechlichkeit aufdecken.'],
  ['Womit wurde Kern erschlagen?',['Mit dem Siegelstempel','Mit dem Pokal','Mit dem Briefbeschwerer'],0,'Die zerbrochene Taschenuhr trägt das Gegenstück zum Relief des Stempels. Die beiden anderen Gegenstände können diesen Abdruck nicht erzeugen.']
  ]
 },
@@ -122,7 +122,7 @@ export const cases = [
  [31,85,'Schlüsselbund','Die Ausgabe ist auf den Anhängern vermerkt. Sami hat den Schlüssel für Rot. Ida betreut die Kiste mit dem kleinsten Gewicht vor dem Diebstahl. Luis ist für die übrige Kiste zuständig.'],
  [89,28,'Gemälde','Das Bild geht zusammen mit der roten Kiste zur Galerie. Auf dem Lieferschein steht auch, dass Blau zum Bahnhof fährt und der Wagen mit der gelben Kiste zum Hafen unterwegs ist.'],
  [88,65,'Transportwagen','Die geeichte Waage am Ausgang druckte die Gewichte nach dem Diebstahl aus. Blau wog 2.100 Gramm, Rot 2.000 Gramm und Gelb 1.980 Gramm.'],
- [68,36,'Marmorstatue','Die Hand der Statue fehlt. Auf dem alten Katalogfoto sieht man dieselbe Bruchstelle. Der Schaden ist bereits seit Jahrzehnten bekannt.'],
+ [68,36,'Marmorstatue','Auf dem Sockel der Statue entdeckst du eine Kerbe. Auf dem alten Katalogfoto sieht man dieselbe Bruchstelle. Der Schaden ist bereits seit Jahrzehnten bekannt.'],
  [15,84,'Versandbuch','Vor dem Diebstahl wurden die fertig gepackten Kisten einzeln gewogen. Die rote wog 2.000 Gramm, die gelbe 1.800 Gramm und die blaue 2.100 Gramm.'],
  [11,10,'Überwachung','Die Kamera zeigt jede Kiste vom ersten Wiegen bis zum Tor. Nur die jeweils zuständige Person hat ihre Kiste geöffnet. Die Gesichter sind im Gegenlicht nicht erkennbar.']
  ],
@@ -150,9 +150,9 @@ export const cases = [
  ],
  hint:'Korrigiere erst die Walzenzeit. Trage Komet und Galaxie ein. Für den Sternhaufen bleibt nur eine Position, nach der noch Ciros Schicht möglich ist.',
  questions:[
- ['Wie lautet die Reihenfolge der Motive ab 21 Uhr?',['Mond · Komet · Galaxie · Sternhaufen','Sternhaufen · Komet · Galaxie · Mond','Sternhaufen · Mond · Komet · Galaxie'],1,'Die Walze geht der Sternwarte um 15 Minuten voraus. 22.20 Uhr auf der Walze entspricht 22.05 Uhr. Also wurde um 22 Uhr der Komet und direkt danach die Galaxie belichtet. Auf den Sternhaufen folgte noch eine Schicht. Er muss daher an erster Stelle stehen, der Mond an letzter.'],
+ ['Wie lautet die Reihenfolge der Motive ab 21 Uhr?',['Sternhaufen · Komet · Galaxie · Mond'],0,'Die Walze geht der Sternwarte um 15 Minuten voraus. 22.20 Uhr auf der Walze entspricht 22.05 Uhr. Also wurde um 22 Uhr der Komet und direkt danach die Galaxie belichtet. Auf den Sternhaufen folgte noch eine Schicht. Er muss daher an erster Stelle stehen, der Mond an letzter.',{items:['Galaxie','Komet','Mond','Sternhaufen']}],
  ['Wer hat den Kometen tatsächlich aufgenommen?',['Ciro','Alma','Berta','Erik'],0,'Ciro folgte unmittelbar auf den Sternhaufen um 21 Uhr. Damit war er um 22 Uhr am Fernrohr.'],
- ['Wer fälschte die Uhrzeit und wie lautete die echte Schichtfolge?',['Alma – Berta · Ciro · Alma · Erik','Ciro – Alma · Berta · Ciro · Erik','Erik – Berta · Ciro · Erik · Alma','Berta – Alma · Ciro · Berta · Erik'],2,'Da Ciro um 22 Uhr arbeitete, bleiben für Berta und Erik mit zwei Stunden Abstand nur 21 und 23 Uhr. Alma arbeitete um Mitternacht, wie verlangt nach der Galaxie. Nur der Eintrag für den Kometen weicht von der Messung ab. Erik verschob ihn von 22 Uhr auf seine eigene Schicht um 23 Uhr.']
+ ['Wer fälschte die Uhrzeit und wie lautete die echte Schichtfolge?',['Erik – Berta · Ciro · Erik · Alma'],0,'Da Ciro um 22 Uhr arbeitete, bleiben für Berta und Erik mit zwei Stunden Abstand nur 21 und 23 Uhr. Alma arbeitete um Mitternacht, wie verlangt nach der Galaxie. Nur der Eintrag für den Kometen weicht von der Messung ab. Erik verschob ihn von 22 Uhr auf seine eigene Schicht um 23 Uhr.',{items:['Alma','Berta','Ciro','Erik'],culprit:true}]
  ]
 }
 ]

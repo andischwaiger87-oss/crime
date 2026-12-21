@@ -36,7 +36,7 @@ export const files={
   ending:'Das Siegel der drei Berge',
   story:[
    'Kern wollte am nächsten Morgen offenlegen, dass Ruth Musiker für gute Kritiken zahlen ließ. Auch Ida fürchtete Ärger wegen der Abrechnungen. Sie verließ das Abteil aber nach Bahnhofszeit schon um 18.11 Uhr.',
-   'Um 18.13 Uhr trat Ruth ein. Sie versuchte, Kern von der Veröffentlichung abzubringen. Der laufende Probenrekorder fing ihre letzten Worte vor dem Schlag ein. Um 18.15 Uhr traf sie Kern mit dem bronzenen Stempel an der Brust. Das Bergwappen prägte sich in seine Taschenuhr. Um 18.17 Uhr ging Ruth.',
+   'Die Kellnerin liefert den Schlüssel zu den nummerierten Besuchen. Ida saß auf Platz 12, Ruth auf 21 und Leo zwölf Plätze höher auf 33. Um 18.13 Uhr trat also Ruth ein. Sie versuchte, Kern von der Veröffentlichung abzubringen. Der laufende Probenrekorder fing ihre letzten Worte vor dem Schlag ein. Um 18.15 Uhr traf sie Kern mit dem bronzenen Stempel an der Brust. Das Bergwappen prägte sich in seine Taschenuhr. Um 18.17 Uhr ging Ruth.',
    'Leo kam erst um 18.19 Uhr und holte Hilfe. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
   ]
  },

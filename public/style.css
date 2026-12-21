@@ -218,3 +218,13 @@ input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
  .scene .pin{max-width:9%;aspect-ratio:1;height:auto}
 }
 @media(max-width:340px){.hero .primary{padding:10px 12px}.hero .actions .round{height:42px;width:42px}}
+.slot{justify-content:space-between;font-size:15px;flex-wrap:wrap}
+.slot select{background:white;border:1px solid #c8c8c1;border-radius:6px;padding:8px;min-width:50%;font-weight:700}
+.mobileEnd{display:none}
+@media(max-width:900px){
+ .mobileEnd{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:22px 0}
+ .mobileEnd button{gap:7px;padding:10px 14px}
+}
+.hero[hidden]{display:none}
+.hero[hidden]+.shelf{margin-top:5px}
+.heading{scroll-margin:20px}

@@ -1,6 +1,6 @@
 import {cases,levels} from './cases.js'
 import {icon} from './icons.js'
-import {fresh,load,save,score} from './state.js'
+import {fresh,load,save,score,isRight,describe} from './state.js'
 import {files} from './dossiers.js'
 const $=q=>document.querySelector(q)
 const main=$('main'), dialog=$('dialog'), state=load()
@@ -76,6 +76,13 @@ function card(c){
 function filter(key,label,items,value,symbol){
  return `<label class="filter">${icon(symbol,18)}<select aria-label="${label}" data-filter="${key}"><option value="">${label}</option>${items.map(([v,t])=>`<option value="${v}" ${value===String(v)?'selected':''}>${t}</option>`).join('')}</select>${icon('down',17)}</label>`
 }
+function refreshList(){
+  $('.shelf').outerHTML=list()
+  if($('.hero')){
+    $('.hero').hidden=Boolean(age||level)
+    if($('.heading').getBoundingClientRect().top<0) $('.heading').scrollIntoView()
+  }
+}
 function list(){
  const saved=page==='merkliste'
  const all=cases.filter(c=>!saved||state.bookmarks.includes(c.id))
@@ -149,6 +156,7 @@ function board(){
         `<ol>${file.questions.map(([q])=>`<li>${q}</li>`).join('')}</ol>`}</div>
       <button class="primary wide" data-act="solve">Fall lösen ${icon('arrow')}</button>
     </aside></div>
+    <div class="mobileEnd"><button class="secondary" data-act="notes">${icon("notes",18)} Notizen</button><button class="primary" data-act="solve">Fall lösen ${icon("arrow",18)}</button></div>
     <button class="restart" data-act="reset">${icon('reset',16)} Neu beginnen</button>
     </section>`
 }
@@ -166,10 +174,34 @@ function showClue(i){
    <button class="primary wide" data-act="reveal" data-i="${i}">${icon('search')} Hinweis aufdecken</button>`,'evidenceModal')
  }else modal(title,`<div class="detail" style="${zoom(x,y)}"></div><p>${body}</p><button class="secondary wide" data-act="close">Zurück zum Fall</button>`,'evidenceModal')
 }
+function fields([q,options,,,timeline],i){
+ const draft=game.answers[i]
+ let inputs
+ if(timeline){
+   const times=['21 Uhr','22 Uhr','23 Uhr','0 Uhr']
+   if(timeline.culprit)times.push('Fälschung durch')
+   inputs=times.map((label,j)=>`<label class="slot">${label}
+    <select name="q${i}" data-slot="${j}" aria-label="${q} – ${label}" required>
+     <option value="">Auswählen</option>
+     ${timeline.items.map(item=>`<option ${draft?.[j]===item?'selected':''}>${item}</option>`).join('')}
+    </select></label>`).join('')
+ } else {
+  inputs=options.map((opt,j)=>`<label><input type="radio" name="q${i}" value="${j}" required ${draft===j?'checked':''}>${opt}</label>`).join('')
+ }
+ return `<fieldset><legend>${i+1}. ${q}</legend>${inputs}</fieldset>`
+}
+function validateTimeline(fieldset){
+   const slots=[...fieldset.querySelectorAll('select')].slice(0,4)
+   for(const slot of slots){
+     const conflict=slot.value && slots.some(other=>other!==slot&&other.value===slot.value)
+     slot.setCustomValidity(conflict?'Jeder Eintrag darf nur einmal im Zeitplan stehen.':'')
+   }
+}
 function solve(){
   modal('Deine Lösung',`<p>Du kannst deine Auswahl bis zur Abgabe ändern. Danach erfährst du den gesamten Hergang.</p>
-    <form>${file.questions.map(([q,options],i)=>`<fieldset><legend>${i+1}. ${q}</legend>${options.map((opt,j)=>`<label><input type="radio" name="q${i}" value="${j}" required ${game.answers[i]===j?'checked':''}>${opt}</label>`).join('')}</fieldset>`).join('')}
+    <form>${file.questions.map(fields).join('')}
     <button class="primary wide">Lösung abgeben ${icon('arrow')}</button></form>`,'quiz')
+  dialog.querySelectorAll('fieldset').forEach(validateTimeline)
 }
 function result(){
  const {correct,cost,points}=score(file,game), d=files[file.id]
@@ -178,7 +210,7 @@ function result(){
  <div class="resolution">
  <article><img src="art/${file.id}.webp" alt="${file.alt}"><div class="label">Die Auflösung</div><h2>${d.ending}</h2>${d.story.map(p=>`<p>${p}</p>`).join('')}</article>
  <div><h2>Deine Antworten</h2>${file.questions.map(([q,options,key,why],i)=>`<div class="answer"><h3>${q}</h3>
- ${game.answers[i]!==key?`<b class="wrong">${icon('close',17)}${options[game.answers[i]]}</b>`:''}
+ ${!isRight(file.questions[i],game.answers[i])?`<b class="wrong">${icon('close',17)}${describe(file.questions[i],game.answers[i])}</b>`:''}
  <b>${icon('check',18)}${options[key]}</b><p>${why}</p></div>`).join('')}
  <a class="primary wide" href="#archiv">Weitere Fälle ${icon('arrow')}</a>
  <button class="restart" data-act="reset">${icon('reset',16)} Noch einmal spielen</button></div></div></section>`
@@ -208,7 +240,7 @@ document.addEventListener('click',e=>{
  case 'sound':state.sound=!state.sound;save(state);header();chime();break
  case 'help':help();break
  case 'close':dialog.close();break
- case 'clear':level=age='';$('.shelf').outerHTML=list();break
+ case 'clear':level=age='';refreshList();break
  case 'slide':case 'prev':case 'next':
     slide=act==='slide'?+i:(slide+(act==='next'?1:-1)+featured.length)%featured.length
     $('.hero').outerHTML=hero()
@@ -244,8 +276,14 @@ document.addEventListener('change',({target})=>{
  if(target.dataset.filter){
     if(target.dataset.filter==='age')age=target.value
     else level=target.value
-    $('.shelf').outerHTML=list()
+    refreshList()
     $('[data-filter='+target.dataset.filter+']').focus({preventScroll:true})
+ }else if(target.hasAttribute('data-slot')){
+   const i=+target.name.slice(1)
+   game.answers[i] ||= []
+   game.answers[i][+target.dataset.slot]=target.value
+   save(state)
+   validateTimeline(target.closest('fieldset'))
  }else if(target.type==='radio'){game.answers[+target.name.slice(1)]=+target.value;save(state)}
 })
 dialog.addEventListener('input',e=>{if(e.target.matches('textarea')){game.notes=e.target.value;save(state)}})
