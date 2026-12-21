@@ -1,0 +1,30 @@
+name: Test Tatspur
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - name: Test archive, clues and solutions on five viewport sizes
+        run: |
+          python3 -m http.server 8020 --directory public --bind 127.0.0.1 &
+          CHROME_CHANNEL=chrome npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: test-results/*.png
+          retention-days: 3
