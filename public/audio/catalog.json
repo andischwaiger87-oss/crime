@@ -259,10 +259,6 @@
     "source": "e0b852ce4db30e52f46696a7bdd657a96d984a745de74f6060a63f29953e9bdc",
     "sha256": "12216ab541eabfa3749dd04cecb6fa13cd53eaf28b54a4de7b2899c990e06181"
   },
-  "villa-clue0": {
-    "source": "7de4d6e08bbbd3f912bdfa878c7a20dd84683ab299175f466112ca72cad6c694",
-    "sha256": "f328f5e3004e1dcf9c4aa1a339089b217d7ca5be7ec705240211d9842c4f3b7f"
-  },
   "villa-clue1": {
     "source": "4d56f3303a7fb173ad4a4fdcd7e8e59673df65d6ab24e179896f2cf571edee67",
     "sha256": "5a99a9148f05256636b26daa48ac121ea448dbcc344e4a47d56b76a347b40a4b"
@@ -318,14 +314,6 @@
   "villa-quiz2": {
     "source": "819591c14da2fa5db5b9c9da677317bec20ac389565aea2c9538173636f54dbb",
     "sha256": "1022cc62eba8358dbe8a439a4a0adf35a31d05a88835cc3fccc95edeef88161d"
-  },
-  "villa-ending": {
-    "source": "0bd7b24a7186a75f8e629b736f5f4043d50bceb7b5286310c0534cf44458ec13",
-    "sha256": "dc17e5c2827609e839ca0565634055cbe6cba6403f90230de7841ad91a88d82e"
-  },
-  "villa-answers": {
-    "source": "00b713d84c1d5467002af47819cd6369f18ff4ef821b08289330d8286ef8d9c7",
-    "sha256": "d7c44afc7205f1730cf6382e5474fc6dd2cd4baa23afec48c8ff45f196fe55fa"
   },
   "opera-scene": {
     "source": "a8ca4de9fa645fffd499677ea5976e6f7fe6269ec896c97b6bf9fc3009f2117c",

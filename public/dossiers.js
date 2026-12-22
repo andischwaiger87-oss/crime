@@ -48,11 +48,11 @@ export const files={
    [10,'Bruno Kern','Kunsthändler','Er hat einem Kunden genau dieses Collier angeboten, obwohl ihm die Baronin den Verkauf untersagte.','Ich war nur zum Telefonieren dort. Mein Bruder ist Juwelier.'],
    [11,'Vera Lind','Gesellschafterin','Sie schuldet einem Geldgeber 4.000 Kronen. Morgen läuft die Frist ab. Auch sie kannte den Wert des Schmuckstücks.','Ich hörte Schritte auf der Terrasse. Bestimmt kam jemand aus dem Garten.']
   ],
-  ending:'Die Spur, die niemand ging',
+  ending:'Der Rückweg',
   story:[
    'Vor dem Ball versprach Vera einem Pfandhaus ein Collier, das ihr nicht gehörte. Sie brauchte bis zum nächsten Tag 4.000 Kronen. Als die Baronin nach der Präsentation das Etui zurückließ, bot sich Vera die Gelegenheit. Um 21.07 Uhr betrat sie den Westflügel.',
-   'Livia, die das Familienerbstück behalten wollte, ging um 21.08 Uhr. Zwei Minuten später hob Vera das Collier aus dem Etui. Die Druckplatte vermerkte 21.14 Uhr, weil ihre Zeit von der vorgehenden Standuhr kam. Vera schlug die Scheibe von innen ein und drückte nasse Gummisohlen auf den Boden, um einen Eindringling vorzutäuschen.',
-   'Um 21.12 Uhr war Vera fort. Bruno erschien erst eine Minute später. Sein Anruf bei einem Juwelier klingt verdächtig, aber das Etui war da schon leer. Die Scherben draußen und die Griffe an den Sohlen widerlegen Veras Geschichte vom Garten.'
+   'Livia wollte das Erbstück in der Familie halten. Als sie um 21.08 Uhr ging, lag es noch im Etui. Zwei Minuten später nahm Vera das Collier. Die Druckplatte vermerkte 21.14 Uhr nach der vorgehenden Standuhr. Vera wollte den Schmuck im Garten verstecken, bevor sie wieder an der Wache vorbei musste. Mit trockenen Schuhen ging sie hinaus. Gleich hinter der Hecke versperrte ihr das sonst offene Gitter den Weg. Sie kehrte um. Erst jetzt hinterließen ihre regennassen Sohlen eine Spur ins Zimmer.',
+   'Als Vera sich am Schreibtisch umdrehte, sah sie die Abdrücke. Wenn die Wache zuerst im Garten suchte, könnte sie das Collier noch aus dem Haus schaffen. Vom Zimmer aus schlug sie ein Loch in die Scheibe des geschlossenen Türflügels. Es sollte aussehen, als hätte jemand von draußen den Griff durch das Loch erreicht. Sie ließ den anderen Flügel offen und ging um 21.12 Uhr an der Wache vorbei. Bruno kam erst eine Minute später zum Telefonieren. Als er seinen Bruder anrief, war das Etui längst leer. Mit ihrer Aussage lenkte Vera den Verdacht auf einen Fremden im Garten. Doch der Schlag kam von innen, und das Gitter war zu. Die Schritte auf der Terrasse waren ihre eigenen.'
   ]
  },
  opera:{

@@ -30,7 +30,7 @@ Ein Tipp auf das Bild oder auf „Bildvollbild“ vergrößert den Tatort. Die N
 
 ## Stand der Aufnahmen
 
-Die ersten acht Fälle bis einschließlich „Die Königin aus Glas“, die Spielregeln und das Archiv enthalten 164 geprüfte MP3s. Die Wiedergabe benötigt keinen ElevenLabs-Schlüssel. Für weitere Abschnitte nutzt das Spiel bis zum Ergänzen der Aufnahmen die Gerätestimme, sofern verfügbar.
+Die ersten acht Fälle bis einschließlich „Die Königin aus Glas“, die Spielregeln und das Archiv enthalten zusammen 161 aktuelle MP3s. Für „Die Villa im Nebel“ sind seit der Überarbeitung drei neue Aufnahmen offen (villa-clue0, villa-ending und villa-answers). Ältere Dateien ohne Eintrag im Katalog werden nicht abgespielt. Zur Nachproduktion bitte mit der aktuellen Projektversion arbeiten und in Option 3 „Die Villa im Nebel“ auswählen. Die Wiedergabe benötigt keinen ElevenLabs-Schlüssel. Für weitere Abschnitte nutzt das Spiel bis zum Ergänzen der Aufnahmen die Gerätestimme, sofern verfügbar.
 
 Zum Fortsetzen im gleichen Projektordner Option 2 wählen. Bei einem Rechnerwechsel den gesamten Ordner `public/audio` mitsamt `catalog.json` mitnehmen. Der Generator plant nur fehlende, beschädigte oder geänderte Aufnahmen ein.
 
