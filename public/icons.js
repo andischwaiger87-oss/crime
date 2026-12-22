@@ -1,5 +1,7 @@
 // A small shared set of line icons, rendered locally.
 const paths = {
+  music:'M9 17V5l12-2v12M9 9l12-2M9 17a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0M21 15a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0',
+  musicOff:'M3 3l18 18M9 17v-6M11 5l10-2v11M14 8l7-1M9 17a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0',
   eye:'M2 12Q12 -3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0',
   eyeOff:'M3 3l18 18M10 5Q17 4 22 12L19 16M5 8L2 12Q8 21 16 18M9 10Q8 15 14 15',
   minus:'M5 12h14',plus:'M5 12h14M12 5v14',

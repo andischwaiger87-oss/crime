@@ -1,3 +1,4 @@
+import {musicControls,selectMusic} from './music.js'
 import {imageTools,closeImage} from './viewer.js'
 import {player,listen,silence} from './player.js'
 import {rules} from './narration.js'
@@ -117,6 +118,7 @@ function render(){
   const [route,id]=location.hash.slice(1).split('/')
   file=route==='fall'?lookup(id):null
   page=file?'fall':['merkliste','bilanz'].includes(route)?route:'archiv'
+  selectMusic(file?.id)
   if(!file)leaveFullscreen()
   age=level='';tab='scene'
   header()
@@ -146,7 +148,7 @@ function zoom(x,y){
 function sectionHead(){
   return `<div class="row crumbs"><a href="#archiv">${icon('back',18)} Fallarchiv</a>
     <div>${fullscreenButton()}<button data-act="notes" aria-label="Notizen">${icon('notes',18)}<span>Notizen</span></button>${bookmark(file)}</div></div>
-    <div class="label">Fall ${caseNo(file)} · ${file.place}</div><h1>${file.title}</h1>`
+    <div class="label">Fall ${caseNo(file)} · ${file.place}</div><div class="caseTitle"><h1>${file.title}</h1>${musicControls()}</div>`
 }
 function board(){
   silence()
@@ -238,6 +240,12 @@ function help(){
 }
 dialog.addEventListener('close',()=>{if(!dialog.open)silence()})
 document.addEventListener('click',e=>{
+ // Start inside the link gesture to satisfy mobile autoplay policies.
+ const link=e.target.closest('a[href^="#fall/"]')
+ if(link&&!e.defaultPrevented&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+   const next=lookup(link.hash.slice(6))
+   if(next)selectMusic(next.id,true)
+ }
  const button=e.target.closest('[data-act]')
  if(!button)return
  const {act,id,i,tab:nextTab}=button.dataset

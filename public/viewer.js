@@ -1,3 +1,4 @@
+import {musicButton} from './music.js'
 import {icon} from './icons.js'
 
 const root=document.documentElement
@@ -98,7 +99,7 @@ function openImage(trigger){
  scene.before(position)
  viewer.innerHTML='<div class="stage"></div><div class="dock">'+markers()+
  control('out','minus','Verkleinern')+'<button data-view="fit" title="Ganzes Bild" aria-label="Ganzes Bild"></button>'+
- control('in','plus','Vergrößern')+control('close','close','Bild schließen')+'</div>'
+ control('in','plus','Vergrößern')+musicButton()+control('close','close','Bild schließen')+'</div>'
  stage=viewer.querySelector('.stage')
  zoomLabel=viewer.querySelector('[data-view=fit]')
  stage.append(scene)

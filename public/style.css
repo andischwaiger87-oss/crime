@@ -311,7 +311,7 @@ input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
  .dock [data-view=close]{order:-1}
  .dock span{display:none}
 }
-@media(max-width:515px){.dock span{display:none}.dock{gap:4px}.pictureTools button{padding-inline:10px;font-size:13px;gap:5px}}
+@media(max-width:570px){.dock span{display:none}.dock{gap:4px}.pictureTools button{padding-inline:10px;font-size:13px;gap:5px}}
 @media(max-width:400px){.brand{font-size:21px}.brand img{width:30px;height:30px}.tools{gap:6px}.tools [data-act=help] svg{display:none}}
 @media(max-height:265px) and (orientation:landscape){.dock button{height:34px}}
 @media(min-width:901px) and (max-width:970px){.brand{font-size:26px}}
@@ -330,4 +330,30 @@ input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
 @media(min-width:535px) and (max-width:900px){
  .people details[open] summary{flex-direction:row;text-align:left;gap:22px;padding-left:4px}
  .people details[open] .reader{justify-content:flex-start}
+}
+
+/* Music is independent of the narration and the feedback chimes. */
+.caseTitle,.soundtrack{display:flex;align-items:center}
+.caseTitle{justify-content:space-between;flex-wrap:wrap;gap:12px}
+.soundtrack{background:#fffefa;border:1px solid var(--line);border-radius:28px;padding:3px 14px 3px 3px;gap:12px;max-width:100%}
+.soundtrack button{background:#e8f3ef;color:#135b50;padding:0 14px;min-height:40px;border-radius:22px;font-size:14px;gap:7px;white-space:nowrap}
+.soundtrack button[aria-pressed=false]{background:#eeeee9;color:#495252}
+.soundtrack button:hover{background:#ffedc5;color:var(--ink)}
+.soundtrack input{width:112px;min-width:45px;height:40px;cursor:pointer;accent-color:var(--green);margin:0}
+.soundtrack output{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;min-width:42px;text-align:right}
+.dock [data-music][aria-pressed=true]{color:var(--gold)}
+.dock [data-music]:hover{color:var(--ink)}
+.dock [data-music] span{display:none}
+@media(max-width:690px){
+ .soundtrack{width:100%;gap:10px}
+ .soundtrack input{flex:1}
+ .caseTitle+.investigation{margin-top:16px}
+}
+@media(max-width:370px){
+ .dock button{padding:0 8px;min-width:40px}
+ .dock [data-view=fit]{width:60px}
+ .soundtrack button{padding-inline:10px}
+}
+@media(orientation:landscape) and (max-height:300px){
+ .dock button{height:34px}
 }

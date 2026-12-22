@@ -1,3 +1,4 @@
+import {setNarrating} from './music.js'
 import {scripts} from './narration.js'
 import {icon} from './icons.js'
 
@@ -23,6 +24,7 @@ export function player(id){
 function update(a,state,message=''){
  if(active!==a)return
  a.state=state
+ setNarrating(state==='playing'||state==='loading')
  a.button.innerHTML=caption(state)
  a.button.nextElementSibling.hidden=!['paused','playing'].includes(state)
  a.button.parentElement.querySelector('small').textContent=message

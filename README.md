@@ -22,6 +22,12 @@ Fünfzehn eigenständige Kriminalfälle für eine Person oder eine Gruppe an ein
 
 Die Empfehlungen beziehen sich auf Inhalt und Knobelaufwand. Fälle mit Mord kommen ohne grafische Gewaltdarstellung aus. Der Altersfilter zeigt alle Fälle, deren Mindestalter das ausgewählte Alter nicht übersteigt.
 
+## Hintergrundmusik
+
+Jeder Fall verwendet seine eigene MP3 unter `public/music/<Fall-ID>.mp3`. Der Klick auf einen Fall startet die Musik mit 28 % Lautstärke. Bei einem direkten Link lässt sie sich über „Musik starten“ aktivieren. Der Regler neben dem Titel und die Notentaste im Bildvollbild steuern nur die Musik. Lautstärke und Stummschaltung bleiben im Browser gespeichert.
+
+Beim Vorlesen sinkt die Musik auf 18 % des eingestellten Pegels. Beim Verlassen des Falls klingt sie aus. Andere Tabs, das Archiv und pausierte Fälle laden keine neuen Titel im Voraus. Die 15 Stücke sind in Stereo mit 160 kbit/s gespeichert. Der Sprachgenerator und der Sprachkatalog bleiben davon unabhängig.
+
 ## Vorlesen und Vollbild
 
 Ein Tipp auf das Bild oder auf „Bildvollbild“ vergrößert den Tatort. Die Nummern lassen sich mit der Augentaste oder N ausblenden. Zoome mit zwei Fingern, dem Mausrad oder den Tasten + und − und verschiebe den Ausschnitt durch Ziehen. Ein Tipp auf die Prozentzahl passt das Bild wieder ein. In der Großansicht kannst du direkt Hinweise öffnen. Auf Geräten ohne native Vollbildfunktion nutzt das Bild den verfügbaren Browserbereich.

@@ -161,6 +161,15 @@ try {
   await route.fulfill({response,json:catalog})
  })
  await media.addInitScript(()=>{
+  // Inspect the actual music stream and gain without mocking the browser mixer.
+  const link=AudioContext.prototype.createMediaElementSource
+  AudioContext.prototype.createMediaElementSource=function(audio){
+    const node=link.call(this,audio)
+    const connect=node.connect.bind(node)
+    node.connect=dest=>{window.musicGain=dest.gain;return connect(dest)}
+    window.musicTrack=audio
+    return node
+  }
   const NativeAudio=window.Audio
   window.Audio=function(src){return window.recording=new NativeAudio(src)}
   Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
@@ -175,13 +184,33 @@ try {
  await media.waitForFunction(()=>window.recording?.currentTime>0.1)
  assert.equal(await media.innerText('.reading small'),'ElevenLabs')
  assert.equal(await media.evaluate(()=>window.spoken),undefined)
+ await media.waitForFunction(()=>window.musicTrack?.currentTime>0.1&&window.musicGain?.value>0&&window.musicGain.value<.06)
+ assert.ok(await media.evaluate(()=>musicTrack.loop&&musicTrack.src.endsWith('/music/garden.mp3')))
  await garden.tap()
  assert.equal(await media.evaluate(()=>window.recording.paused),true)
+ await media.waitForFunction(()=>musicGain.value>.27)
  await media.locator('.reading [data-act=stop]').tap()
  await media.goto(url+'#fall/ship')
  await media.locator('[data-track="ship-scene"]').tap()
  await media.waitForFunction(()=>window.spoken?.includes('Aurora'))
  assert.equal(await media.innerText('.reading small'),'Gerätestimme')
+ await media.waitForFunction(()=>musicTrack.src.endsWith('/music/ship.mp3')&&musicTrack.currentTime>.2&&musicGain.value>0&&musicGain.value<.06)
+ await media.locator('.reading [data-act=stop]').tap()
+ const volume=media.locator('.soundtrack input')
+ await volume.fill('42')
+ await media.waitForFunction(()=>musicGain.value>.41)
+ await media.evaluate(()=>{musicTrack.currentTime=musicTrack.duration-.35})
+ await media.waitForFunction(()=>musicTrack.currentTime<2&&!musicTrack.paused)
+ await media.locator('.soundtrack [data-music]').tap()
+ await media.waitForFunction(()=>musicTrack.paused)
+ await media.reload()
+ assert.equal(await volume.inputValue(),'0')
+ await media.locator('.soundtrack [data-music]').tap()
+ assert.equal(await volume.inputValue(),'42')
+ await media.waitForFunction(()=>window.musicTrack?.currentTime>.1)
+ await media.locator('.crumbs a').tap()
+ await media.waitForFunction(()=>musicTrack.paused&&!musicTrack.hasAttribute('src'))
+ console.log('Passed case music looping, speech ducking, mute, persistence and cleanup')
  await media.close()
  console.log('Passed real MP3 playback and simulated speech fallback')
  const phone=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
@@ -194,6 +223,10 @@ try {
  for(const [width,height] of [[844,390],[667,375],[568,320],[390,844]]){
    await phone.setViewportSize({width,height})
    await phone.waitForFunction(()=>document.querySelector('[data-view=fit]').innerText==='100 %')
+   const music=phone.locator('.dock [data-music]')
+   await music.tap()
+   assert.equal(await music.getAttribute('aria-pressed'),'false')
+   await music.tap()
    await phone.locator('.dock [data-view=markers]').tap()
    assert.equal(await phone.locator('.pin:visible').count(),0)
    await phone.locator('.dock [data-view=markers]').tap()
