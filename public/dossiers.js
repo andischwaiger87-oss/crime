@@ -24,35 +24,35 @@ export const files={
   ],
   ending:'Sechs Minuten für die Tanne',
   story:[
-   'Ein Händler suchte eine freie Einfahrt für seine unverzollten Waren. Tom ließ sich gegen die Hälfte des Gewinns darauf ein. Das Geld hätte seine Schulden getilgt. Vor der Schicht tauschte er mit Jule und übernahm den Turm.',
-   'Um 18 Uhr gab er sich als Besatzung der Möwe aus. Dass der Kutter im Dock lag, machte die Geschichte unglaubwürdig, doch die Retter durften kein Risiko eingehen. Zwei Minuten später fuhren sie zur Westklippe. Um 18.06 Uhr nutzte die grüne Tanne die Lücke im Osten.',
-   'Tom verwies auf den alten Plan. Der aufgezeichnete Puls verrät aber den Sender im Turm. Jule saß nach dem bestätigten Tausch allein an der Mole, Nele im Hafen. Beide hätten eine andere Kennung hinterlassen. Die Abmachung im Ölzeug erklärt, warum das falsche Signal ausgerechnet nach Westen führte.'
+   'Ein Händler suchte eine freie Einfahrt für seine unverzollten Waren. Tom ließ sich gegen die Hälfte des Gewinns darauf ein. Das Geld hätte seine Schulden getilgt. Vom Turm aus konnte er beide Buchten einsehen und den richtigen Moment abpassen. Er tauschte mit Jule. Dass die Aufsicht den Tausch schon bestätigt hatte, erfuhr er erst später.',
+   'Um 18 Uhr gab er sich als Besatzung der Möwe aus. Er kannte den Kutter von seiner üblichen Abendfahrt. Dass der Kutter inzwischen im Dock lag, wusste er nicht. Die Retter liefen aus, noch bevor die Hafenmeisterin die Meldung prüfen konnte. Zwei Minuten später fuhren sie zur Westklippe. Um 18.06 Uhr nutzte die grüne Tanne die Lücke im Osten.',
+   'Tom verwies auf den alten Plan. Er rechnete damit, dass die kurze Kennung im Sturm unterging. Die neue Aufzeichnung verrät aber den Turm. Jule saß nach dem bestätigten Tausch allein an der Mole, Nele im Hafen. Beide hätten eine andere Kennung hinterlassen. Die Abmachung im Ölzeug erklärt, warum das falsche Signal ausgerechnet nach Westen führte.'
   ]
  },
  train:{
   people:[
    [6,'Ida Winter','Agentin','Kern wollte ihren Vertrag kündigen. Er hatte verdächtige Posten in seinen Abrechnungen entdeckt.','Er war wütend. Aber als ich ging, wollte er gerade eine Probe aufnehmen.'],
-   [7,'Leo Brand','Geiger','Er verlor die Solopartie an Kern. Gerüchte über ein gekauftes Vorspiel könnten ihn endgültig aus dem Orchester drängen.','Als ich kam, saß er ganz still. Ich bin sofort auf den Gang und habe Hilfe gerufen.'],
+   [7,'Leo Brand','Geiger','Er verlor die Solopartie an Kern. Gerüchte über ein gekauftes Vorspiel könnten ihn endgültig aus dem Orchester drängen.','Er saß mit geschlossenen Augen da. Ich dachte, er schläft. Ich habe ein paar Minuten gewartet. Als er auf mein Rütteln nicht reagierte, rief ich den Schaffner.'],
    [8,'Ruth Seidel','Kritikerin','Mehrere Musiker berichten, sie verlange Geld für gute Besprechungen. Kern hatte die Belege gesammelt.','Wir sprachen über die Zeitung. Er lebte, als ich ging.']
   ],
   ending:'Das Siegel der drei Berge',
   story:[
    'Kern wollte am nächsten Morgen offenlegen, dass Ruth Musiker für gute Kritiken zahlen ließ. Auch Ida fürchtete Ärger wegen der Abrechnungen. Sie verließ das Abteil aber nach Bahnhofszeit schon um 18.11 Uhr.',
    'Die Kellnerin liefert den Schlüssel zu den nummerierten Besuchen. Ida saß auf Platz 12, Ruth auf 21 und Leo zwölf Plätze höher auf 33. Um 18.13 Uhr trat also Ruth ein. Sie versuchte, Kern von der Veröffentlichung abzubringen. Der laufende Probenrekorder fing ihre letzten Worte vor dem Schlag ein. Um 18.15 Uhr traf sie Kern mit dem bronzenen Stempel an der Brust. Das Bergwappen prägte sich in seine Taschenuhr. Um 18.17 Uhr ging Ruth.',
-   'Die Drohung in Leos Handschrift war echt. Doch er kam erst um 18.19 Uhr und holte Hilfe. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
+   'Die Drohung in Leos Handschrift war echt. Leo trat erst um 18.19 Uhr ein und hielt Kern für eingeschlafen. Nach sieben Minuten rief er den Schaffner. Dessen Uhr zeigte da 18.23 Uhr, die Bahnhofsuhr 18.26 Uhr. Ruths Behauptung, Kern habe beim Abschied gelebt, scheitert an der Zeitrechnung. Die scheinbar späte Aufnahme um 18.22 Uhr lag auf der Uhr des Schaffners zehn Minuten früher und damit mitten in ihrem Besuch.'
   ]
  },
  villa:{
   people:[
    [9,'Livia Falk','Nichte der Baronin','Sie betrachtet das Erbstück als ihr Eigentum. Beim Abendessen erfuhr sie, dass es versteigert werden soll.','Ich wollte meine Tante umstimmen. Als ich ging, war die Scheibe noch ganz.'],
-   [10,'Bruno Kern','Kunsthändler','Er hat einem Kunden genau dieses Collier angeboten, obwohl ihm die Baronin den Verkauf untersagte.','Ich war nur zum Telefonieren dort. Mein Bruder ist Juwelier.'],
+   [10,'Bruno Kern','Kunsthändler','Er hat einem Kunden genau dieses Collier angeboten, obwohl ihm die Baronin den Verkauf untersagte.','Das Etui war leer, die Scheibe kaputt. Ich bat meinen Bruder am Telefon, den Käufer zu vertrösten. Ich hatte Angst, man würde mir den Diebstahl anhängen. Deshalb schwieg ich.'],
    [11,'Vera Lind','Gesellschafterin','Sie schuldet einem Geldgeber 4.000 Kronen. Morgen läuft die Frist ab. Auch sie kannte den Wert des Schmuckstücks.','Ich hörte Schritte auf der Terrasse. Bestimmt kam jemand aus dem Garten.']
   ],
   ending:'Der Rückweg',
   story:[
    'Vor dem Ball versprach Vera einem Pfandhaus ein Collier, das ihr nicht gehörte. Sie brauchte bis zum nächsten Tag 4.000 Kronen. Als die Baronin nach der Präsentation das Etui zurückließ, bot sich Vera die Gelegenheit. Um 21.07 Uhr betrat sie den Westflügel.',
    'Livia wollte das Erbstück in der Familie halten. Als sie um 21.08 Uhr ging, lag es noch im Etui. Zwei Minuten später nahm Vera das Collier. Die Druckplatte vermerkte 21.14 Uhr nach der vorgehenden Standuhr. Vera wollte den Schmuck im Garten verstecken, bevor sie wieder an der Wache vorbei musste. Mit trockenen Schuhen ging sie hinaus. Gleich hinter der Hecke versperrte ihr das sonst offene Gitter den Weg. Sie kehrte um. Erst jetzt hinterließen ihre regennassen Sohlen eine Spur ins Zimmer.',
-   'Als Vera sich am Schreibtisch umdrehte, sah sie die Abdrücke. Wenn die Wache zuerst im Garten suchte, könnte sie das Collier noch aus dem Haus schaffen. Vom Zimmer aus schlug sie ein Loch in die Scheibe des geschlossenen Türflügels. Es sollte aussehen, als hätte jemand von draußen den Griff durch das Loch erreicht. Sie ließ den anderen Flügel offen und ging um 21.12 Uhr an der Wache vorbei. Bruno kam erst eine Minute später zum Telefonieren. Als er seinen Bruder anrief, war das Etui längst leer. Mit ihrer Aussage lenkte Vera den Verdacht auf einen Fremden im Garten. Doch der Schlag kam von innen, und das Gitter war zu. Die Schritte auf der Terrasse waren ihre eigenen.'
+   'Auf dem Teppich bemerkte Vera die nasse Spur. Im Ballsaal setzte der nächste Tanz ein. Die Musik würde das Klirren übertönen. Wenn die Wache zuerst im Garten suchte, könnte sie das Collier noch aus dem Haus schaffen. Vom Zimmer aus schlug sie ein Loch in die Scheibe des geschlossenen Türflügels. Es sollte aussehen, als hätte jemand von draußen den Griff durch das Loch erreicht. Den anderen Flügel ließ sie offen. Bis zur Wache an der Flurtür waren es nur ein paar Schritte. Um 21.12 Uhr passierte sie den Posten mit dem Collier in der Tasche. Bruno kam erst eine Minute später zum Telefonieren. Er schlug keinen Alarm. Jeder hätte ihn gefragt, warum er schon einen Käufer für das Collier hatte. Mit ihrer Aussage lenkte Vera den Verdacht auf einen Fremden im Garten. Doch der Schlag kam von innen, und das Gitter war zu. Die Schritte auf der Terrasse waren ihre eigenen.'
   ]
  },
  opera:{
@@ -63,9 +63,9 @@ export const files={
   ],
   ending:'Eine Premiere mit falschem Schluss',
   story:[
-   'Mit dem neuen Finale verlor Oskar den Teil des Abends, der seinen Namen getragen hätte. Kurz vor dem ersten Auftritt nahm er die goldene Schere, schnitt die letzten Seiten heraus und legte sie in das Fach HUT. Ohne spielbares Finale hätte die Oper seine alte Fassung gebraucht.',
-   'Oskar notierte das Fach im Bühnencode. Er nahm die Notiz mit, übersah aber den Durchdruck auf dem Blatt darunter. Die Zahlen führten über Harfe, Umhang und Trommel wieder zu den Noten.',
-   'Der rote Faden stammte von Evas Rosen. Sie hatte die Schere schon vor der Generalprobe benutzt. Pia und Eva hätten beide von der Kürzung profitiert. Ihre Aussagen über Pia schließen einander aber aus. Damit ist die einzige wahre Aussage bereits vergeben und Oskars Leugnen muss falsch sein. Da er allein handelte, war Pia ehrlich und Eva lag mit ihrem Vorwurf daneben. Die Inspizientin öffnet das richtige Fach, der Vorhang kann aufgehen.'
+   'Mit dem neuen Finale verlor Oskar den Teil des Abends, der seinen Namen getragen hätte. Kurz vor dem ersten Auftritt nahm er die goldene Schere, schnitt die letzten Seiten heraus und schob sie in ein Kostümpaket im Fach HUT. Ohne spielbares Finale hätte die Oper seine alte Fassung gebraucht.',
+   'Oskar wollte die Noten nach der Premiere zurücklegen und alles wie eine Verwechslung aussehen lassen. Für die Abholung des Pakets aus dem Lager brauchte er einen Schein mit dem Fachcode. Er nahm ihn mit und übersah den Durchdruck auf der Partitur. Die Zahlen führten über Harfe, Umhang und Trommel wieder zu den Noten.',
+   'Der rote Bandrest stammte von Evas Rosen. Sie hatte die Schere schon vor der Generalprobe benutzt. Pia und Eva hätten beide von der Kürzung profitiert. Ihre Aussagen über Pia schließen einander aber aus. Damit ist die einzige wahre Aussage bereits vergeben und Oskars Leugnen muss falsch sein. Da er allein handelte, war Pia ehrlich und Eva lag mit ihrem Vorwurf daneben. Die Inspizientin bringt die Seiten in den Graben. Der Vorhang kann aufgehen.'
   ]
  },
  museum:{
@@ -91,7 +91,7 @@ export const files={
   ending:'Fünf Minuten nach zehn',
   story:[
    'Berta begann um 21 Uhr mit dem Sternhaufen. Um 22 Uhr übernahm Ciro. Fünf Minuten später musste er die Nachführung korrigieren. Die voreilende Messwalze schrieb diesen entscheidenden Ausschlag um 22.20 Uhr auf. Auf Ciros Platte war der Komet.',
-   'Erik übernahm um 23 Uhr und fotografierte die Spiralgalaxie. Alma schloss die Nacht um 0 Uhr mit dem Mond ab. Weil Erik seine Stelle gefährdet sah, änderte er im Journal die Zeit des Kometen auf 23 Uhr und meldete den Fund als eigenen an.',
+   'Erik übernahm um 23 Uhr und fotografierte die Spiralgalaxie. Alma schloss die Nacht um 0 Uhr mit dem Mond ab. Erik erkannte Ciros Fund beim Entwickeln der Platten. Aus Angst um seine Stelle änderte er im Journal die Zeit des Kometen auf 23 Uhr. Ein Klecks verdeckte den konkurrierenden Eintrag der Galaxie. Erik schickte der Akademie nur einen Ausschnitt der Seite. Er hoffte, seine Stelle zu sichern, bevor jemand die Messwalze prüfte.',
    'Auch ohne Namen im Journal ist die Zuordnung eindeutig. Die Galaxie folgt auf den Kometen. Nach dem Sternhaufen muss noch Ciros Schicht liegen, also scheidet Mitternacht für den Sternhaufen aus. Damit steht Ciro um 22 Uhr fest. Nur 21 und 23 Uhr erlauben noch den Abstand von zwei Stunden zwischen Berta und Erik. Alma bleibt Mitternacht. Der falsche Eintrag begünstigt allein Erik, die Entdeckung gehört Ciro.'
   ]
  }

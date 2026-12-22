@@ -9,3 +9,5 @@ test-results/
 public/audio/*.part
 Crime-Pruefauftrag.txt
 Casewright-Pruefauftrag.txt
+*-A-Blindpruefung.txt
+*-B-Referenz.txt

@@ -3,10 +3,6 @@
     "source": "218d66666e60943d87839afb0bf011360c7f375692d8c8bd1ea8c9bac1fe3515",
     "sha256": "73af63aaea16f37e7b8f7e02702d087347ee963dc811199787ff2f3e8320afbf"
   },
-  "archive": {
-    "source": "f1625a835a26c98b0c2186b2e92b6522a43c7ee2dd88a405d0e071c803d89bf3",
-    "sha256": "0a2766d97be4df1425a5d5cc38efe27091ffcafa44787c0f9ae070df0df9c25e"
-  },
   "bakery-scene": {
     "source": "31879a6a7c97bf1cc44ea7a9e7ba443c9e41f985564ab03366b46d6a3668009e",
     "sha256": "b839ec7237cb05a4745a927e4c6aabc13407a9b9f03e89245b187ae03fd0e969"
@@ -99,17 +95,9 @@
     "source": "97e9c2f44b7e032444d0ec92b0951c964d3ecc86cfdaa76d620138cee94e6dfb",
     "sha256": "4da42bf44fd0861c121e9d0c63fdb904faa254fb98b72505d2c455bc1cbc242a"
   },
-  "light-clue0": {
-    "source": "4045c01314b6db83dca98c07ce48d5da4522d8cf676c53a4342aaa538d5e2cfe",
-    "sha256": "f2808424eed917b8303e4e7a656d22baf331bb0c66dbb27f5f16325eee355cff"
-  },
   "light-clue1": {
     "source": "93f155a3e8cd4d47a3e5bedcfca70d94ed97447980d2035d2c536deef41708d3",
     "sha256": "6a48fea8e524530a4d658fd3feda0d830aab235f2da60baf0169bbce284df160"
-  },
-  "light-clue2": {
-    "source": "c53024d14f16f6a1657ef54d525e04a4cc7abf151984a543533ce96a59f85964",
-    "sha256": "d25bc7c886c1528a14024b03c85133f07ffe1cc9f2930092bbacc760de9769a3"
   },
   "light-clue3": {
     "source": "111956b212b14ea7a96f4a96bc968de11e33df95ab670b11bedb00469d736119",
@@ -159,17 +147,9 @@
     "source": "8e0e99ebd051646489732850c4436017cdf19352cf066c96462c4f51877ed43c",
     "sha256": "962ddf4c245aae5a29d169e765d1523500d1d341011ae02104488acc223e1ad2"
   },
-  "light-ending": {
-    "source": "8dc85018b93c1135cff11479535c203f2a0b9bca1c8b718f154f7d09987ee7c8",
-    "sha256": "385e5d2a4225e2ee32ff3213f272ee4eba3493fa060cfca8cc8c64f93a30a0eb"
-  },
   "light-answers": {
     "source": "2a649713c0296eaf9369e5c92e6e45c1487769b73710494cd71ea0e9e495ffad",
     "sha256": "0e9a69640ef3949ae48389468a4bfa978b7448f646ac5a39ee9773416deaab0f"
-  },
-  "train-scene": {
-    "source": "a3f1a3b5bf8c94c23eeed9548156e2e84ad2c46283d578246006a8a60abb06c8",
-    "sha256": "cb97c4a4071ee0a8962fcbb179111e447f23d922d93c39d2c6de9915beb84634"
   },
   "train-hint": {
     "source": "fc42db4dbed951e4851a9acaafc41c27a9d147b8ae9bb4b269d6f9014b55f52b",
@@ -178,10 +158,6 @@
   "train-map": {
     "source": "ab9814357ea9378e50e96c82e249f33528043e7a7864cf40e4172778d494e562",
     "sha256": "8c86460dbfab2810b4555f6c8fe4d8643937c97fb9283876361d29e22a4763fc"
-  },
-  "train-clue0": {
-    "source": "ef664bff9402c4fa39c74a09664606fea09b7c6f45dc717fd7e728990f508fe0",
-    "sha256": "c6b97d6f335383393ed410ae8d09880468a411348edd311a52f0dd691b7395c1"
   },
   "train-clue1": {
     "source": "1d96ab41ef5539e1b422e3a54e55a72f6339c4585102c4be5abd0af898283cbf",
@@ -194,10 +170,6 @@
   "train-clue3": {
     "source": "c119d7ca9c4702f08aa491945ca923f715c9dfeb32465f668128608109dbcca0",
     "sha256": "d34bacb9a799a9a3c30a9303c305179aa59d55ba7b6d7693b92d11576547f349"
-  },
-  "train-clue4": {
-    "source": "34c50af87f5e2d7376a269736057c26d003ab6d5b171e0c5cceb5a6a23cc1c50",
-    "sha256": "2add2b5853cb4b896c7a4b4962628858c794353aab6b455fe21b1bbd7645eec0"
   },
   "train-clue5": {
     "source": "00e2c74f62ea20b1c9456add23aa853c0b0e971bf75000a639fdac4a07119a3c",
@@ -214,10 +186,6 @@
   "train-person0": {
     "source": "23e1956663c2543736248222f3f6e380eed5a676383ca6090460292f67151bde",
     "sha256": "02b078ac1ea2417fe948da37e6f83646c612820acc501f711399313f05c29a3b"
-  },
-  "train-person1": {
-    "source": "0103d7392e01535b99b4d84ce143055ff3142a6aebcef77c0685f6601a8f19b7",
-    "sha256": "f2f4d7ae5a897fd92191e833a14269e17bf4c6e926344a7e526614ff325d48d5"
   },
   "train-person2": {
     "source": "9f220c3f3c3ba233a495f53b6f360f5d981180382c589e7283f04765e431430e",
@@ -238,10 +206,6 @@
   "train-quiz2": {
     "source": "ec1133a03ecb0b31c84ffff5503776e681e7afe54787880894ae90ff5a11abbd",
     "sha256": "dd354e90c606862fddd260f4fad0ff6505f9da71c0fe7daa2362467ade7a3b14"
-  },
-  "train-ending": {
-    "source": "14efd792a1648ff774aa1eb8ba99d33367fd84542a8962e4948e337703c83f3a",
-    "sha256": "3475241ae3e137d58c36942b37804879815e397353ea40fcb38ddb51ce119711"
   },
   "train-answers": {
     "source": "21ee4777e562e5eecf0b96a4c482353da87522ec2c544b58fa513dfa3014a59f",
@@ -291,10 +255,6 @@
     "source": "056ef537b0160d3fae201d37b0d96859f1b0ecff0bf261344aaf4c7c6f7dbf50",
     "sha256": "f0213d1caa8eea2307a218c0dc394521e505b3e55c2d0ee0b5aa691c5f5ed528"
   },
-  "villa-person1": {
-    "source": "b9816b543cb0c2a7feafcc596c57bcdcec65e1b7be6efc7b451ad8d7df9a2152",
-    "sha256": "b72f7e6e12ffe80b3400a3b25fcab88d690e6169ef87db304df0735d1497e523"
-  },
   "villa-person2": {
     "source": "1af599d38dae571316288e5b43108a81d245c361c2936466c85ec0a61216e993",
     "sha256": "b994b3bd180565933f9bbef6dd1874478abfd9accc159d9bacd369f40430b019"
@@ -315,14 +275,6 @@
     "source": "819591c14da2fa5db5b9c9da677317bec20ac389565aea2c9538173636f54dbb",
     "sha256": "1022cc62eba8358dbe8a439a4a0adf35a31d05a88835cc3fccc95edeef88161d"
   },
-  "opera-scene": {
-    "source": "a8ca4de9fa645fffd499677ea5976e6f7fe6269ec896c97b6bf9fc3009f2117c",
-    "sha256": "0ffb3d700384a9e4ad3e4ae82926c36254ea84a1b94c1bf10a16e6bd0dde2b58"
-  },
-  "opera-hint": {
-    "source": "b6d1d94dbc1a37444664501367037257e5f57ffca0fdeecbcbefb5255516a221",
-    "sha256": "fd755244f271cd6e8918dca47acf052cf86b1fb90dfd4a6d4fb8d3d43a2defb7"
-  },
   "opera-map": {
     "source": "75e00dce7bd82c352f0dab5ed3360d8d91ef69a9c7cb3d68e4070181e73af54d",
     "sha256": "338b08d99b43a9faf47876d7105bef26bac2a9d16e819b3eae8d5a59e0979495"
@@ -335,10 +287,6 @@
     "source": "63acc2861b2b2b0960eede0cfe36c3a7aa6ff506b16c8044805174fb9e92eb29",
     "sha256": "16975aa5cd805ef67b1c888d5fd613e1fed6e02a973ae0c7ca1923289c8b4c72"
   },
-  "opera-clue2": {
-    "source": "45b0a017c1887adcd33484f0f52e574ae7b830280cb6a29fc79c95de86cde3f4",
-    "sha256": "b6909d5d8ebade1b0cf7e01e385d6f88fbfa41d7f4b914137cb810a6ed05fe60"
-  },
   "opera-clue3": {
     "source": "060af4f8ab07bf9ad8dd651857908f7e50d11042c427e017605750b22f61cdd9",
     "sha256": "395f6897c79ea657f24eca1054821e99f7d3cd7da227e35ab67986c9b83f42cd"
@@ -347,17 +295,9 @@
     "source": "85cbde96e704c6337670f4c5104d14e0388134247c3200d7627aeaa20782f286",
     "sha256": "e31590865b27cfdfde38765e33e7d0672ab923dd4fb102a078850137d59c9e91"
   },
-  "opera-clue5": {
-    "source": "5a23adec02e2ddebb7f61d4fcbbaaf3b3eeadb4bcaf08861736bc2898d24e9c3",
-    "sha256": "da8ebd13cfeb4d87de3be0588f3571016f627ce684d4d9787734b7eda5dc9a87"
-  },
   "opera-clue6": {
     "source": "91537f5d88870c9f01e083c41c6d6d0e397a546a5390e9fa0795ea549a85dce0",
     "sha256": "dda1cf3a25d1621e8269801f3fd51549e57c2bc8b742eb8b9c59b16e01f26185"
-  },
-  "opera-clue7": {
-    "source": "fd3b572fb083ee685157f111d5e8d92bfbebfdac9cda64a299a60a318ecef91b",
-    "sha256": "59b4b4743e6ea591907d2856d2eaf484319196bcc433e01f1cbe4777456abc9a"
   },
   "opera-person0": {
     "source": "ecbc808093eecd5ec6645c7baefdae756556688c0e8ecbec97e5ab14257915c6",
@@ -387,17 +327,9 @@
     "source": "666330e7665d8a005081c1e89bcadca899e88103e1be650509a3b2e4375017e1",
     "sha256": "cb4cb0dc677f110661227b710d57ad64c413384b63f81836b5f7f04fd13494d4"
   },
-  "opera-ending": {
-    "source": "8658670cf382f07abeaf69adc77ebdc64ed0d396c48a9a338873a5dc2af74deb",
-    "sha256": "34db6f034ced6d1d5d1123d1db7e370245f5d39fd05c8843260b5d6bdaf9781c"
-  },
   "opera-answers": {
     "source": "acb4709a91179090d3f5f6f46c814679afea4e0c089e28c93b2d3e38a4a56d5d",
     "sha256": "864e5b6707a19550b408705577c8ad555a646ef845b082a5d6f19f1f1cd250a8"
-  },
-  "museum-scene": {
-    "source": "9a74b80c134db2fe73b6926a98ac345e88ec054cf51d7af3b01d7196ded8d157",
-    "sha256": "f00981a54cb34a4bc974f9ede04090999b38037ad76f6b9236a2f5f7230fad96"
   },
   "museum-hint": {
     "source": "baad95406e47f6acd73659b70df4e6aa6f014e2e8d9be371eac905fff7146f4d",
@@ -410,10 +342,6 @@
   "museum-clue0": {
     "source": "9e7c61a9e0cc0d83cdcbaff2e231aee34b1218ace57d2570e2c3eac7b9d4bea6",
     "sha256": "03a8860a9d0e4a7dacb73c60df409f9bdbdb3df023c346913a9a17da452e43d1"
-  },
-  "museum-clue1": {
-    "source": "c06b983122b185053aefc29320a04871e5e54eadf74282460b2719a5b9bb18dc",
-    "sha256": "5a1c802ffb8eb4e4c0e5e704359295df2df4eb2c654fad43d0d33f5553fc94fc"
   },
   "museum-clue2": {
     "source": "374862827f7bfc67d65efe0e66bace8ca11c695472cb1c1ec4edba9215c9dd28",
@@ -434,10 +362,6 @@
   "museum-clue6": {
     "source": "5f5a708ed60165cb5f09a7b161804fcb8d466ed701908358ddf50ea1aeb98cfc",
     "sha256": "631966db8dbb29d938fd1c4816b5dd3748b4e7b07645cec17afc0dcc27b143a5"
-  },
-  "museum-clue7": {
-    "source": "565f75b2768be347168ae43484884377f50cc53824220dc066cbee81cde1bb53",
-    "sha256": "b3a33bb08fa61413c2f34132080bb1a02f2232e957ecbb41cfcf9a35a65ccf00"
   },
   "museum-person0": {
     "source": "5dfb12a18a9fb92b21e9469c1a34ecaabdd941861dfb0d9b6f84e0f192d479c3",
@@ -487,10 +411,6 @@
     "source": "25e92e7011a78df544beabbab53b3d237bfc2d028b4b98f8e8efe0cc5fab44be",
     "sha256": "071974f483793456714096b7e5ce29b2dc34c1ae434f976dcf513977ee2f20d8"
   },
-  "stars-clue0": {
-    "source": "b580a25d7caa773aa5d7c3f4d2e4504bc3057922367548c80814dc31b771a214",
-    "sha256": "48c94053c416410ddc8fe91fc45854acd8e6332f5f8f974bfc99bee84f6b8582"
-  },
   "stars-clue1": {
     "source": "469d16309eed197fbe8c1b0a117a96bc2c292d9dc4ff9582b0a82f16eae9f051",
     "sha256": "14ab55ed22a70fc183a8776e8dcdeb7dc0cfdf6e1d50a20b10fca771b1751de8"
@@ -510,10 +430,6 @@
   "stars-clue5": {
     "source": "986abbf1a47f7a4fc890b4c03dcbddcdf1197ec2fac85884dc74db559a379e70",
     "sha256": "52a2f755a750f8be2156ba770563592179e4c8bee807e081e4e951496b6261b4"
-  },
-  "stars-clue6": {
-    "source": "6c08a92c90e211a33fd7ba39ca4ffa532099aef8b76655954f60fdee4f61acc6",
-    "sha256": "63d11d1fe93fe842a940e3263a68295e13881d9c3acd59118cd40eaf26f4e82a"
   },
   "stars-clue7": {
     "source": "f189b58da1d3d890b7e76d87358bb6976b8dfbc05213f682e5cefed330fc0bd8",
@@ -551,10 +467,6 @@
     "source": "5392b52525b7a1f2ade93876d9c83bdef5f8575c2682d273172fff9c6eff544f",
     "sha256": "491ab4696b5c484cf47760473d50e1fe454866eb9e97eb03045dd9c12c26ce11"
   },
-  "stars-ending": {
-    "source": "d3c97b0b211513eefacfcfe6eeebceaf432fd2ecfe83078c36b160b513760689",
-    "sha256": "cb866bd7e78174e9a3559ed31a58a32ec8bc4d0a4530f534605f7b3ac2c0af59"
-  },
   "stars-answers": {
     "source": "39e382d909ff3e993a7336eb1a52793dc6de6db9ad7fd2dcd4876bac02ae8369",
     "sha256": "586a2b27bcba3208d993bbb64bd62ada77483bd083ea0f73c904483a6352370f"
@@ -570,22 +482,6 @@
   "garden-map": {
     "source": "f0dca806010cd38472c605aa73abda2bdee873cdffcae3f99f7b2a58b5a74094",
     "sha256": "f58c8be1d43455a22fef0863cf201d9d885df00334553e6d6409c02b63d81e63"
-  },
-  "garden-clue0": {
-    "source": "4cfe72f5fb3af06100b020e14c376af47a25078a0827f9726ba724f1b092982a",
-    "sha256": "2a0bf9e42d5a03d0896d9c8f4350583d6382216aa20dcd4ccf7b05d4d98f608d"
-  },
-  "garden-clue1": {
-    "source": "9d0b7c8010d52fc0bf76089099c0721ce50948b8b3ba2407dcefcbebc293d9ac",
-    "sha256": "e3128369c7b77e72e9a07b3c4c1993c12e1c10c25a30ca0b89f904ae4cc04508"
-  },
-  "garden-clue2": {
-    "source": "878967cac301ac2f2f1ce89d6410a0e9ae531dce3fbf4d86b86e480acdc65bbe",
-    "sha256": "b5436d8a4961b7f34ec74d39878dbf4fbcc66e67f47038b1141ff9be4afaa47a"
-  },
-  "garden-clue3": {
-    "source": "82d56d77336ef8f3fa9e3d6ff348184f6623bee61f33b6e8ac1a62ec80abf2a1",
-    "sha256": "4ef147a04ba6d4c033771e4a32aa7b87949bc502b42a4a56ac3d14934375f5da"
   },
   "garden-clue4": {
     "source": "c50ea7fd9051e4368d930b6809bb7c02eef63ca8125667ecfe667eee4226e0a1",
@@ -634,10 +530,6 @@
   "garden-quiz2": {
     "source": "037d03a932e1dc58d9ef3d47326a4d25be79c31782cfa4707003caaf45cef83d",
     "sha256": "f38779f9d8b31cc474ab1f35fd2591f597da30dcdeb4862a23a1dbc97f2d077d"
-  },
-  "garden-ending": {
-    "source": "39a9e1104d9ea04dbbddfd4961ff4d03e7c82f7184f81d6a377c648b8b15f600",
-    "sha256": "e40df4afb3162cfbe64a2d459c84342077c3e99f35651a2b5babf7292468be23"
   },
   "garden-answers": {
     "source": "98e64c3be059aacccfb367b0ccc72bc46c3a1c783152ccc6a6f01dcd1d997afe",

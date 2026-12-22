@@ -187,3 +187,32 @@ test('Area 51: one complete solution, no essential clue can be omitted',()=>{
  assert.deepEqual(valid,[[0,1,2].map(i=>answer('area',i))])
  assert.deepEqual(missing,[3,7,3,5,1,18])
 })
+
+test('Review: ordered events stay consistent across time bases',()=>{
+ const train=files.train.story.join(' ')
+ assert.match(train,/18\.19 Uhr.*sieben Minuten.*18\.23 Uhr.*18\.26 Uhr/)
+ assert.equal(19+7,23+3)
+ assert.match(find('villa').clues[0][3],/von der Tür ins Zimmer/)
+ assert.match(files.villa.people[1][4],/Etui war leer/)
+ assert.equal(find('opera').level,1)
+ assert.match(find('opera').story,/Spielregel/)
+ assert.match(find('ship').story,/Unterschrift der Direktorin/)
+ assert.doesNotMatch(JSON.stringify([find('alps'),files.alps]),/Negativ/)
+ assert.match(find('fort').story,/sechs Minuten/)
+ const arrival=(11*10+130)/60+6
+ assert.ok(arrival>4+2+1,'Watchman arrives after the descent')
+})
+
+test('Review: scene landmarks and individual portrait features',()=>{
+ const point=(id,n)=>find(id).clues[n-1].slice(0,2)
+ assert.deepEqual(point('radio',2),[77,29])
+ assert.deepEqual(point('radio',8),[22,42])
+ const [box,trail,pot]=[1,3,8].map(n=>point('garden',n))
+ assert.ok(box[0]<trail[0]&&trail[0]<pot[0]&&trail[1]>70)
+ assert.deepEqual(point('fort',6),[93,49])
+ const people=files.salzburg.people
+ for(const term of ['Fliege','Maßband','Barett','Knoten']){
+  assert.equal(people.filter(p=>p[3].includes(term)).length,1)
+ }
+ assert.match(find('salzburg').clues[2][3],/hochgestecktem Haar/)
+})

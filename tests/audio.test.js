@@ -54,12 +54,21 @@ test('Published recordings match their text and catalog without requiring a comp
   assert.ok(Object.hasOwn(scripts,id),'Unknown track '+id)
   assert.ok(!pending.has(id),'Missing, damaged or outdated recording '+id)
  }
- const included=['rules','archive',...Object.keys(scripts).filter(id=>/^(bakery|light|train|villa|opera|museum|stars|garden)-/.test(id))]
- // These three scripts changed after the first recording session. A new
- // recording is eligible as soon as its text and file pass plan() above.
- const revised=new Set(['villa-clue0','villa-ending','villa-answers'])
- const unchanged=included.filter(id=>!revised.has(id))
- assert.equal(unchanged.length,161)
+ // Require every unchanged track from the first session, even if a future
+ // recording replaces an outdated one and the total catalog size increases.
+ const replaced={
+  light:['clue0','clue2','ending'],
+  train:['scene','clue0','clue4','person1','ending'],
+  villa:['clue0','person1','ending','answers'],
+  opera:['scene','hint','clue2','clue5','clue7','ending'],
+  museum:['scene','clue1','clue7'],
+  stars:['clue0','clue6','ending'],
+  garden:['clue0','clue1','clue2','clue3','ending']
+ }
+ const unchanged=Object.keys(scripts).filter(id=>{
+  const [name,part]=id.split('-')
+  return id==='rules'||name==='bakery'||(Object.hasOwn(replaced,name)&&!replaced[name].includes(part))
+ })
+ assert.equal(unchanged.length,134)
  for(const id of unchanged)assert.ok(catalog[id],'Missing recording '+id)
- for(const id of revised)assert.ok(catalog[id]||pending.has(id))
 })

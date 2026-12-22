@@ -8,7 +8,7 @@ Fünfzehn eigenständige Kriminalfälle für eine Person oder eine Gruppe an ein
 | Das falsche Signal | 10 | Mittel | 15 Min. |
 | Tod im Alpenexpress | 16 | Schwer | 25 Min. |
 | Die Villa im Nebel | 12 | Mittel | 20 Min. |
-| Die letzte Vorstellung | 12 | Schwer | 25 Min. |
+| Die letzte Vorstellung | 12 | Mittel | 25 Min. |
 | Der blaue Diamant | 10 | Mittel | 15 Min. |
 | Die gestohlene Nacht | 14 | Experte | 35 Min. |
 | Die Königin aus Glas | 8 | Leicht | 10 Min. |
@@ -30,7 +30,7 @@ Ein Tipp auf das Bild oder auf „Bildvollbild“ vergrößert den Tatort. Die N
 
 ## Stand der Aufnahmen
 
-Die ersten acht Fälle bis einschließlich „Die Königin aus Glas“, die Spielregeln und das Archiv enthalten zusammen 161 aktuelle MP3s. Für „Die Villa im Nebel“ sind seit der Überarbeitung drei neue Aufnahmen offen (villa-clue0, villa-ending und villa-answers). Ältere Dateien ohne Eintrag im Katalog werden nicht abgespielt. Zur Nachproduktion bitte mit der aktuellen Projektversion arbeiten und in Option 3 „Die Villa im Nebel“ auswählen. Die Wiedergabe benötigt keinen ElevenLabs-Schlüssel. Für weitere Abschnitte nutzt das Spiel bis zum Ergänzen der Aufnahmen die Gerätestimme, sofern verfügbar.
+134 Aufnahmen passen weiterhin zu den aktuellen Texten. 30 der ursprünglich 164 Aufnahmen wurden durch Textänderungen ungültig. Sie bleiben auf der Festplatte und sind aus dem Wiedergabekatalog ausgetragen. Bei fehlenden Aufnahmen wird die Gerätestimme verwendet, sofern der Browser sie anbietet. Die Wiedergabe benötigt keinen ElevenLabs-Schlüssel. Im Tonstudio lässt sich mit Option 3 gezielt ein Fall nachproduzieren. Verwende dafür die aktuelle Projektversion mit dem zugehörigen Audiokatalog.
 
 Zum Fortsetzen im gleichen Projektordner Option 2 wählen. Bei einem Rechnerwechsel den gesamten Ordner `public/audio` mitsamt `catalog.json` mitnehmen. Der Generator plant nur fehlende, beschädigte oder geänderte Aufnahmen ein.
 
@@ -91,7 +91,7 @@ Alle Spielstände liegen im lokalen Browserspeicher je Website. Es gibt keine Ko
 
 ## Unabhängige Prüfung ohne Spoiler
 
-`node scripts/review.js` erstellt `Casewright-Pruefauftrag.txt` für ein externes Modell. Die Datei enthält im hinteren Teil die Referenzlösungen. Direkt hochladen, wenn man selbst noch spielen will. Der Prüfauftrag verlangt ausdrücklich ein spoilerfreies Ergebnis.
+`node scripts/review.js` schreibt zwei Textdateien aus demselben Spielstand. Nur `Casewright-A-Blindpruefung.txt` in einen neuen Chat hochladen. Für die Bildprüfung die Illustrationen mitgeben. Erst nach der ersten Antwort `Casewright-B-Referenz.txt` ungeöffnet im selben Chat nachreichen. Beide Teile verlangen eine spoilerfreie Tabelle. Die Textdateien werden außerhalb von `public` erzeugt.
 
 ## Entwicklung
 
