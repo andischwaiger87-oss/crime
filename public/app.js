@@ -32,7 +32,7 @@ function round(action,name,label,attr='',solid=false){
 }
 function header(){
   $('header').innerHTML=`<div class="wrap bar">
-    <a class="brand" href="#archiv"><img src="mark.svg" width="44" height="44" alt="">Casewright</a>
+    <a class="brand" href="#archiv"><img src="seal.webp" width="44" height="44" alt="">Casewright</a>
     <nav aria-label="Hauptmenü">${[['archiv','folder','Fallarchiv'],['merkliste','save','Merkliste'],['bilanz','trophy','Statistik']].map(([href,i,label])=>
     `<a href="#${href}" ${page===href?'aria-current="page"':''}>${icon(i)}${label}</a>`).join('')}</nav>
     <div class="tools"><button data-act="help">${icon('book')}Spielregeln</button><i></i>

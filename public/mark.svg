@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
  <title>Casewright</title>
- <path fill="#102e35" d="M56 19 47 23A18 18 0 1 0 47 37L57 37A28 28 0 0 1 51 48L60 55A4 4 0 0 1 54 61L44 53A28 28 0 1 1 56 19Z"/>
- <path fill="#efa619" fill-rule="evenodd" d="m18 44 5-18q7-3 11-8l9 8q-5 5-5 12l-18 7 10-12a2.8 2.8 0 1 0-2-1zM36 16l5-5q5 2 9 8l-5 5z"/>
+ <defs><linearGradient id="gold" x2=".35" y2="1"><stop stop-color="#ffe690"/><stop offset="1" stop-color="#e79a12"/></linearGradient></defs>
+ <path fill="url(#gold)" stroke="#ab6711" stroke-width="1.5" d="M25 4Q32-2 39 4Q42 6 46 6Q56 6 58 18Q58 22 60 25Q66 32 60 39Q58 42 58 46Q56 58 46 58Q42 58 39 60Q32 66 25 60Q22 58 18 58Q6 58 6 46Q6 42 4 39Q-2 32 4 25Q6 22 6 18Q6 6 18 6Q22 6 25 4Z"/>
+ <circle cx="32" cy="32" r="24" fill="none" stroke="#ad6508" stroke-width="1.6"/>
+ <path fill="#061f25" d="M27 32a10 10 0 1 1 10 0l6 17H21Z"/>
+ <path fill="#ffe38b" d="m27 17 1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
 </svg>
