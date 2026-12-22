@@ -11,7 +11,7 @@ const main=$('main'), dialog=$('dialog'), state=load()
 const lookup=id=>cases.find(c=>c.id===id)
 const num=i=>String(i).padStart(2,'0')
 const caseNo=c=>num(cases.indexOf(c)+1)
-const featured=['salzburg','fort','market','area','villa']
+const featured=['villa','salzburg','fort','market','area']
 let slide=0, age='', level='', page='', file, game, tab='scene', audio
 const hear=part=>player(file.id+'-'+part)
 function chime(done=false){
